@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-11-28 21:35 UTC
+> **Last Generated:** 2026-11-28 22:56 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -183,7 +183,7 @@ Showing latest 10 of 846 credentials. View full dataset via [Platform Archive In
 
 | Metric | Count |
 | :--- | :--- |
-| **Total External Certifications Verified** | 2,151 |
+| **Total External Certifications Verified** | 2,165 |
 
 #### Recent Certifications
 
@@ -4678,13 +4678,13 @@ This document represents a unified, verifiable list of all 445 records.
 
 # Complete LinkedIn Certifications Archive
 
-This document represents a unified, verifiable list of all 2151 records.
+This document represents a unified, verifiable list of all 2165 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-11-28T20:24:25.449996+00:00 -->
+<!-- retrieved_at: 2026-11-28T22:56:30.940409+00:00 -->
 
 ## Verified Records Archive
 
@@ -4875,6 +4875,20 @@ This document represents a unified, verifiable list of all 2151 records.
 | 2026-11 | **Positioning Solutions for Planning in SAP Supply Chain Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyron-fylib-nutin-vorer-deryg) |
 | 2026-11 | **Search Ads 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) |
 | 2026-11 | **Grow Your Monetization with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) |
+| 2026-11 | **Drive Advertising Revenue with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4) |
+| 2026-11 | **Optimize Google Ad Manager to Meet Objectives** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf) |
+| 2026-11 | **Explaining the Basics of Overhead Cost Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyreh-vesub-vegoh-tanyh-dorep) |
+| 2026-11 | **Explaining Cost Center Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuter-pydov-vonam-tisir-secip) |
+| 2026-11 | **Explaining Project Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig) |
+| 2026-11 | **Managing Clean Core for SAP Cloud ERP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeris-civop-selog-legab-nevun) |
+| 2026-11 | **Get Started with Google AdMob** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) |
+| 2026-11 | **Discovering  Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
+| 2026-11 | **Positioning Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolir-luloh-nunan-comyb-kidug) |
+| 2026-11 | **Exploring Fundamentals of SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal) |
+| 2026-11 | **Managing Projects and Resources in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xihab-pusup-micih-socup-tufoh) |
+| 2026-11 | **Exploring Procurement Processes in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xarur-larug-luceg-nynyn-rofer) |
+| 2026-11 | **Exploring Sales** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavam-cefid-vidup-fomir-gehig) |
+| 2026-11 | **Implementing SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xerok-bokig-fisem-hybev-vamyd) |
 | 2026-10 | **Store, Process, and Manage Data on Google Cloud - Command Line Skill Badge** | Google | [Verify Record](https://www.credly.com/badges/2a078194-1314-4aa9-8bf7-4cd16dfba18c/linked_in_profile) |
 | 2026-10 | **Google Cloud VMware Engine Fundamentals** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28588789?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-10 | **AI Efficiencies and Governance** | IBM | [Verify Record](https://www.credly.com/badges/ce9972ff-0858-463a-82b5-1dc3d2913242/linked_in_profile) |

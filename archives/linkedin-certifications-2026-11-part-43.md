@@ -15,20 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-11 | **Experiencing SAP AI** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepop-melyt-fekab-rocys-bateb) |
-| 2026-11 | **Boosting AI-driven Business Transformation with Joule Agents - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivug-pekut-hidat-vaguf-nevid) |
-| 2026-11 | **C++ Essentials 1** | Cisco | [Verify Record](https://www.credly.com/badges/857ca4f8-cd5b-4a84-8c47-831c1bb6efab/linked_in_profile) |
-| 2026-11 | **Digital Safety and Security Awareness** | Cisco | [Verify Record](https://www.credly.com/badges/8321a421-1066-4a4b-b151-a5d5de345a46/linked_in_profile) |
-| 2026-11 | **Developing with SAP Customer Data Platform - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhog-lydov-himab-byket-pocov) |
-| 2026-11 | **Applying SAP S/4HANA Quality Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyh-gedis-tinyh-gibed-menyt) |
-| 2026-11 | **Implementing SAP S/4HANA Quality Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykad-pylov-veveh-kupys-nidob) |
-| 2026-11 | **Performing Quality Management in Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/ximes-pimol-mokeh-medev-gyvag) |
-| 2026-11 | **AWS Knowledge: Amazon WorkSpaces Operations at Scale - Training Badge** | Amazon Web Services (AWS) | [Verify Record](https://www.credly.com/badges/6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54/linked_in_profile) |
-| 2026-11 | **Performing Quality Management at Goods Receipt and during Goods Movement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybis-susuc-mogys-mecil-fubab) |
-| 2026-11 | **Performing Quality Management in Sales and Distribution** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xupuk-gutyn-hisuc-tiduc-muvaf) |
-| 2026-11 | **Performing Quality Management in Production** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoluc-hynug-gekas-risum-sydeb) |
-| 2026-11 | **Performing Quality Management in Production using inspection points and samples** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xylak-hecat-povup-nasef-rihuk) |
-| 2026-11 | **Positioning SAP Taulia Working Capital Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelev-cunih-ferok-tucak-rahyb) |
 | 2026-11 | **Google Ads Video Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/25cff18e-4dc3-4d65-aaf5-335992a6d29b) |
 | 2026-11 | **Campaign manager 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/ab09b555-47f4-4d26-9197-e1c6e2113de6) |
 | 2026-11 | **Display & Video 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/22d872d3-a573-4ca0-b4d4-02aab9193c4a) |
@@ -40,6 +26,20 @@ artifacts: complete, index
 | 2026-11 | **Positioning Solutions for Planning in SAP Supply Chain Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyron-fylib-nutin-vorer-deryg) |
 | 2026-11 | **Search Ads 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) |
 | 2026-11 | **Grow Your Monetization with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) |
+| 2026-11 | **Drive Advertising Revenue with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4) |
+| 2026-11 | **Optimize Google Ad Manager to Meet Objectives** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf) |
+| 2026-11 | **Explaining the Basics of Overhead Cost Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyreh-vesub-vegoh-tanyh-dorep) |
+| 2026-11 | **Explaining Cost Center Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuter-pydov-vonam-tisir-secip) |
+| 2026-11 | **Explaining Project Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig) |
+| 2026-11 | **Managing Clean Core for SAP Cloud ERP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeris-civop-selog-legab-nevun) |
+| 2026-11 | **Get Started with Google AdMob** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) |
+| 2026-11 | **Discovering  Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
+| 2026-11 | **Positioning Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolir-luloh-nunan-comyb-kidug) |
+| 2026-11 | **Exploring Fundamentals of SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal) |
+| 2026-11 | **Managing Projects and Resources in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xihab-pusup-micih-socup-tufoh) |
+| 2026-11 | **Exploring Procurement Processes in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xarur-larug-luceg-nynyn-rofer) |
+| 2026-11 | **Exploring Sales** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavam-cefid-vidup-fomir-gehig) |
+| 2026-11 | **Implementing SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xerok-bokig-fisem-hybev-vamyd) |
 | 2026-10 | **Store, Process, and Manage Data on Google Cloud - Command Line Skill Badge** | Google | [Verify Record](https://www.credly.com/badges/2a078194-1314-4aa9-8bf7-4cd16dfba18c/linked_in_profile) |
 | 2026-10 | **Google Cloud VMware Engine Fundamentals** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28588789?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-10 | **AI Efficiencies and Governance** | IBM | [Verify Record](https://www.credly.com/badges/ce9972ff-0858-463a-82b5-1dc3d2913242/linked_in_profile) |

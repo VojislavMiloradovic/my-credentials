@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 44 of 47
 date_range: 2026-11 to 2026-11
-total_entries: 51
+total_entries: 55
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-11-part-44.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,16 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-11 | **Customer Experience Agent Studio: Design and Test Solutions** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29713164?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Agentic Engineering: Build and Ship** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714099?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Use Gemini for Legal Regulatory Horizon Scanning** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714184?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Use Gemini for Legal Data and DSAR Responses** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714214?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Use Gemini to Redact Legal Documents** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714245?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Draft NDA Documents with Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714329?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Google Cloud Architecture: Design Principles** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29734400?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Exploring SAP Business AI Platform Architecture** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xopos-pagom-hyvas-nocok-taduk) |
-| 2026-11 | **Introducing the Architectural Methodologies** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xagod-kyfen-gudet-luguf-mesim) |
-| 2026-11 | **Exploring End-to-End Business Processes in SAP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabut-vykeg-batin-cered-dutob) |
 | 2026-11 | **SAP Ariba Contracts Overview - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigyk-nanit-kidop-roham-masit) |
 | 2026-11 | **Contract Workspace Creation - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocuc-redif-volim-dakap-nopit) |
 | 2026-11 | **Contract Amendments - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiner-cerut-fadus-cyvef-balec) |
@@ -66,6 +56,20 @@ artifacts: complete, index
 | 2026-11 | **SAP BTP Fundamentals - Level 3: Advanced Services, Integration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xidud-sibil-vodut-cilob-vurig) |
 | 2026-11 | **SAP Build Work Zone - Implementation and Administration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xicyv-nakis-cecem-gudup-suruv) |
 | 2026-11 | **Applying SAP S/4HANA Product Engineering** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xaryv-kygih-berec-cisyc-takym) |
+| 2026-11 | **Experiencing SAP AI** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepop-melyt-fekab-rocys-bateb) |
+| 2026-11 | **Boosting AI-driven Business Transformation with Joule Agents - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivug-pekut-hidat-vaguf-nevid) |
+| 2026-11 | **C++ Essentials 1** | Cisco | [Verify Record](https://www.credly.com/badges/857ca4f8-cd5b-4a84-8c47-831c1bb6efab/linked_in_profile) |
+| 2026-11 | **Digital Safety and Security Awareness** | Cisco | [Verify Record](https://www.credly.com/badges/8321a421-1066-4a4b-b151-a5d5de345a46/linked_in_profile) |
+| 2026-11 | **Developing with SAP Customer Data Platform - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhog-lydov-himab-byket-pocov) |
+| 2026-11 | **Applying SAP S/4HANA Quality Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyh-gedis-tinyh-gibed-menyt) |
+| 2026-11 | **Implementing SAP S/4HANA Quality Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykad-pylov-veveh-kupys-nidob) |
+| 2026-11 | **Performing Quality Management in Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/ximes-pimol-mokeh-medev-gyvag) |
+| 2026-11 | **AWS Knowledge: Amazon WorkSpaces Operations at Scale - Training Badge** | Amazon Web Services (AWS) | [Verify Record](https://www.credly.com/badges/6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54/linked_in_profile) |
+| 2026-11 | **Performing Quality Management at Goods Receipt and during Goods Movement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybis-susuc-mogys-mecil-fubab) |
+| 2026-11 | **Performing Quality Management in Sales and Distribution** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xupuk-gutyn-hisuc-tiduc-muvaf) |
+| 2026-11 | **Performing Quality Management in Production** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoluc-hynug-gekas-risum-sydeb) |
+| 2026-11 | **Performing Quality Management in Production using inspection points and samples** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xylak-hecat-povup-nasef-rihuk) |
+| 2026-11 | **Positioning SAP Taulia Working Capital Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelev-cunih-ferok-tucak-rahyb) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-11-part-43.md](./linkedin-certifications-2026-11-part-43.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md)
