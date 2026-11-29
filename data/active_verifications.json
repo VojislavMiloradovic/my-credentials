@@ -281,6 +281,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xarur-larug-luceg-nynyn-rofer": {
+    "last_verified_at": "2026-11-29T11:28:33.294029+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xaryv-kygih-berec-cisyc-takym": {
     "last_verified_at": "2026-11-27T11:29:18.908473+00:00",
     "http_status": 200,
@@ -301,6 +307,12 @@
   },
   "https://badger.learning.sap.com/verify/xavab-dikip-hered-ricem-memep": {
     "last_verified_at": "2026-11-27T11:28:57.394687+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xavam-cefid-vidup-fomir-gehig": {
+    "last_verified_at": "2026-11-29T11:28:33.544292+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -461,6 +473,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xeris-civop-selog-legab-nevun": {
+    "last_verified_at": "2026-11-29T11:28:32.042551+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xerok-bokig-fisem-hybev-vamyd": {
+    "last_verified_at": "2026-11-29T11:28:33.794546+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xesad-dikes-vepem-sedik-cosis": {
     "last_verified_at": "2026-11-27T11:28:58.396958+00:00",
     "http_status": 200,
@@ -571,6 +595,12 @@
   },
   "https://badger.learning.sap.com/verify/xigyk-nanit-kidop-roham-masit": {
     "last_verified_at": "2026-11-27T11:29:12.643773+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xihab-pusup-micih-socup-tufoh": {
+    "last_verified_at": "2026-11-29T11:28:33.043742+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -689,6 +719,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig": {
+    "last_verified_at": "2026-11-29T11:28:31.792374+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xolag-katug-gehif-bisyh-kydaf": {
     "last_verified_at": "2026-11-27T11:32:31.511881+00:00",
     "http_status": 200,
@@ -697,6 +733,12 @@
   },
   "https://badger.learning.sap.com/verify/xolik-bigop-misuf-doduh-bagen": {
     "last_verified_at": "2026-11-27T11:32:32.513546+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xolir-luloh-nunan-comyb-kidug": {
+    "last_verified_at": "2026-11-29T11:28:32.543185+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -941,6 +983,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xuter-pydov-vonam-tisir-secip": {
+    "last_verified_at": "2026-11-29T11:28:31.299917+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav": {
+    "last_verified_at": "2026-11-29T11:28:32.292861+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xutup-cafoc-delit-hosut-cepot": {
     "last_verified_at": "2026-11-27T11:32:31.261617+00:00",
     "http_status": 200,
@@ -1003,6 +1057,12 @@
   },
   "https://badger.learning.sap.com/verify/xykad-pylov-veveh-kupys-nidob": {
     "last_verified_at": "2026-11-27T11:29:20.161442+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal": {
+    "last_verified_at": "2026-11-29T11:28:32.793451+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1093,6 +1153,12 @@
   },
   "https://badger.learning.sap.com/verify/xypuf-lypuh-monev-bifas-terup": {
     "last_verified_at": "2026-11-27T11:29:13.645883+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xyreh-vesub-vegoh-tanyh-dorep": {
+    "last_verified_at": "2026-11-29T11:28:31.049739+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1475,6 +1541,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://skillshop.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4": {
+    "last_verified_at": "2026-11-29T11:28:31.049135+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://skillshop.credential.net/22d872d3-a573-4ca0-b4d4-02aab9193c4a": {
     "last_verified_at": "2026-11-27T14:29:21.003408+00:00",
     "http_status": 200,
@@ -1529,6 +1601,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://skillshop.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf": {
+    "last_verified_at": "2026-11-29T11:28:31.287047+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://skillshop.credential.net/5b477ad2-43c6-4789-af30-137f9f87f4c6": {
     "last_verified_at": "2026-11-27T11:32:57.172846+00:00",
     "http_status": 200,
@@ -1543,6 +1621,12 @@
   },
   "https://skillshop.credential.net/72c8a75b-85e1-4619-b34b-61adaa5a68c9": {
     "last_verified_at": "2026-11-27T11:32:35.585516+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://skillshop.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2": {
+    "last_verified_at": "2026-11-29T11:28:31.537330+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
