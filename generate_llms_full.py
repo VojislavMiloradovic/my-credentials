@@ -23,6 +23,8 @@ ARCHIVE_DIR = "archives"
 JSONLD_PATH = "credentials.jsonld"
 FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
+FEED_SCHEMA_PATH = "credentials.feed.schema.json"
+FEED_DELTA_PATH = "credentials.delta.json"
 LLMS_FULL_PATH = "llms-full.txt"
 
 
@@ -143,6 +145,8 @@ def generate_llms_full():
     jsonld_name = os.path.basename(JSONLD_PATH)
     feed_json_name = os.path.basename(FEED_JSON_PATH)
     feed_ndjson_name = os.path.basename(FEED_NDJSON_PATH)
+    feed_schema_name = os.path.basename(FEED_SCHEMA_PATH)
+    feed_delta_name = os.path.basename(FEED_DELTA_PATH)
 
     content_parts.append(
         "--- BEGIN SECTION: STRUCTURED DATA & COMPACT MACHINE FEEDS ---"
@@ -150,8 +154,9 @@ def generate_llms_full():
     content_parts.append("")
     content_parts.append(
         "All structured outputs below are generated directly from normalized L1 records (`for_validation/*.json`) "
-        "and preserve stable `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates, retirement metadata, "
-        "`evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` timestamps. "
+        "and preserve globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, "
+        "ISO-8601 dates + `datePrecision`, retirement metadata, `evidenceLevel`, `verificationStatus`, "
+        "`verificationUrlKind`, deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps. "
         "They are referenced here rather than embedded verbatim to avoid duplicating the markdown archive tables above."
     )
     content_parts.append("")
@@ -161,11 +166,19 @@ def generate_llms_full():
     )
     content_parts.append(
         f"- **Compact JSON Machine Feed (`{feed_json_name}`)**: Available at [{feed_json_name}]({raw_base}/{feed_json_name}). "
-        "Minified, token-optimized single-file JSON with `countsByPlatform` and lean records (no repeated `@context`/`@type` boilerplate)."
+        "Minified, token-optimized single-file JSON with `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean records."
     )
     content_parts.append(
         f"- **Streaming NDJSON Machine Feed (`{feed_ndjson_name}`)**: Available at [{feed_ndjson_name}]({raw_base}/{feed_ndjson_name}). "
         "Newline-delimited JSON with one compact credential record per line for streaming parsers, `jq`, and RAG chunking."
+    )
+    content_parts.append(
+        f"- **Feed JSON Schema & Compatibility Contract (`{feed_schema_name}`)**: Available at [{feed_schema_name}]({raw_base}/{feed_schema_name}). "
+        "Published Draft-07 schema and SemVer compatibility rules for external consumers."
+    )
+    content_parts.append(
+        f"- **Incremental Delta & Changelog Feed (`{feed_delta_name}`)**: Available at [{feed_delta_name}]({raw_base}/{feed_delta_name}). "
+        "Incremental diff (`added`, `updated`, `removed`) between snapshots so clients can sync without fetching the full feed."
     )
     content_parts.append("")
     content_parts.append("--- END SECTION: STRUCTURED DATA & COMPACT MACHINE FEEDS ---")
@@ -185,6 +198,8 @@ def main(argv: list[str] | None = None) -> None:
         JSONLD_PATH, \
         FEED_JSON_PATH, \
         FEED_NDJSON_PATH, \
+        FEED_SCHEMA_PATH, \
+        FEED_DELTA_PATH, \
         LLMS_FULL_PATH
     parser = argparse.ArgumentParser(description="Generate llms-full.txt export.")
     parser.add_argument("--readme", default=None)
@@ -192,6 +207,8 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--jsonld", default=None)
     parser.add_argument("--feed-json", default=None)
     parser.add_argument("--feed-ndjson", default=None)
+    parser.add_argument("--feed-schema", default=None)
+    parser.add_argument("--feed-delta", default=None)
     parser.add_argument("--output", default=None)
     args = parser.parse_args([] if argv is None else argv)
 
@@ -205,6 +222,10 @@ def main(argv: list[str] | None = None) -> None:
         FEED_JSON_PATH = args.feed_json
     if args.feed_ndjson:
         FEED_NDJSON_PATH = args.feed_ndjson
+    if args.feed_schema:
+        FEED_SCHEMA_PATH = args.feed_schema
+    if args.feed_delta:
+        FEED_DELTA_PATH = args.feed_delta
     if args.output:
         LLMS_FULL_PATH = args.output
 
