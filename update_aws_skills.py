@@ -933,9 +933,11 @@ class AWSSkillsPipeline(PipelineBase):
     def format_for_archive(self, record: dict) -> tuple[str, str]:
         """Format single record for markdown table: (row_text, date)."""
 
-        # Date is now guaranteed to be set (with fallback in parser)
-
-        date_str = str(record.get("issued_at") or "2026-01-01").strip()
+        raw_date = record.get("issued_at")
+        if raw_date is None or str(raw_date).strip().lower() in ("", "none", "null", "n/a"):
+            date_str = "null"
+        else:
+            date_str = str(raw_date).strip()
 
         title = str(record.get("title") or "Unknown Credential").strip()
 
