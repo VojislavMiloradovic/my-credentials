@@ -938,6 +938,30 @@ class CrossArtifactValidator:
                         severity=severity,
                     )
                 )
+                feed_id_counts = Counter(
+                    str(item.get("id") or "").strip()
+                    for item in feed_creds
+                    if isinstance(item, dict)
+                )
+                empty_feed_ids = feed_id_counts.get("", 0)
+                dup_feed_ids = {
+                    k: v for k, v in feed_id_counts.items() if k and v > 1
+                }
+                self.add_result(
+                    ValidationResult(
+                        check_name="feed_json_unique_ids",
+                        platform=None,
+                        passed=(empty_feed_ids == 0 and len(dup_feed_ids) == 0),
+                        expected="0 empty ids and 0 duplicate id groups",
+                        actual=f"empty={empty_feed_ids}, duplicate_groups={len(dup_feed_ids)}",
+                        message=(
+                            f"credentials.feed.json has {len(feed_creds)} globally unique ids"
+                            if empty_feed_ids == 0 and len(dup_feed_ids) == 0
+                            else f"credentials.feed.json id collision detected (duplicate_groups={len(dup_feed_ids)}, sample={list(dup_feed_ids)[:3]})"
+                        ),
+                        severity=severity,
+                    )
+                )
             except json.JSONDecodeError as e:
                 self.add_result(
                     ValidationResult(
@@ -1017,6 +1041,28 @@ class CrossArtifactValidator:
                     expected=expected_total,
                     actual=len(ndjson_records),
                     message=f"credentials.ndjson has {len(ndjson_records)} records matching JSON-LD",
+                    severity=severity,
+                )
+            )
+            ndjson_id_counts = Counter(
+                str(item.get("id") or "").strip() for item in ndjson_records
+            )
+            empty_ndjson_ids = ndjson_id_counts.get("", 0)
+            dup_ndjson_ids = {
+                k: v for k, v in ndjson_id_counts.items() if k and v > 1
+            }
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_ndjson_unique_ids",
+                    platform=None,
+                    passed=(empty_ndjson_ids == 0 and len(dup_ndjson_ids) == 0),
+                    expected="0 empty ids and 0 duplicate id groups",
+                    actual=f"empty={empty_ndjson_ids}, duplicate_groups={len(dup_ndjson_ids)}",
+                    message=(
+                        f"credentials.ndjson has {len(ndjson_records)} globally unique ids"
+                        if empty_ndjson_ids == 0 and len(dup_ndjson_ids) == 0
+                        else f"credentials.ndjson id collision detected (duplicate_groups={len(dup_ndjson_ids)}, sample={list(dup_ndjson_ids)[:3]})"
+                    ),
                     severity=severity,
                 )
             )
