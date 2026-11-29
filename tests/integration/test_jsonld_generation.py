@@ -537,6 +537,14 @@ class TestJsonLdMain:
                 "retrievedAt": "2026-11-01T00:00:00+00:00",
             },
             {
+                "platform": "linkedin-certifications",
+                "name": "Duplicate CSV Row",
+                "sourceRecordId": "stgugigxajbf",
+                "sourceHash": "bf61beabebd7f062b609e3df2f36a0d8",
+                "dateCreated": "Jul 2026",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
                 "platform": "aws-skills",
                 "name": "Unknown Date AWS Badge",
                 "sourceRecordId": "aws-unknown-1",
@@ -550,23 +558,25 @@ class TestJsonLdMain:
 
         items = feed_payload["credentials"]
         ids = [item["id"] for item in items]
-        assert len(ids) == len(set(ids)) == 5
+        assert len(ids) == len(set(ids)) == 6
         assert ids[0] == "credly:6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
         assert ids[1] == "linkedin-certifications:6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
         assert ids[2] == "linkedin-certifications:stgugigxajbf"
-        assert ids[3] == "linkedin-certifications:stgugigxajbf#2"
-        assert ids[4] == "aws-skills:aws-unknown-1"
+        assert ids[3] == "linkedin-certifications:stgugigxajbf:bf61beab"
+        assert ids[4] == "linkedin-certifications:stgugigxajbf#2"
+        assert ids[5] == "aws-skills:aws-unknown-1"
 
         # sourceRecordId preserved untouched as provider-native identifier
         assert items[0]["sourceRecordId"] == "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
         assert items[1]["sourceRecordId"] == "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
         assert items[3]["sourceRecordId"] == "stgugigxajbf"
+        assert items[4]["sourceRecordId"] == "stgugigxajbf"
 
         # Explicit datePrecision classification
         assert items[0]["datePrecision"] == "day"
         assert items[1]["datePrecision"] == "month"
-        assert items[4]["datePrecision"] == "unknown"
-        assert "dateCreated" not in items[4]
+        assert items[5]["datePrecision"] == "unknown"
+        assert "dateCreated" not in items[5]
         assert _infer_date_precision("2026") == "year"
 
         # validate_feed_payload rejects duplicate IDs
