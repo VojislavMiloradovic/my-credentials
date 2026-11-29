@@ -944,9 +944,7 @@ class CrossArtifactValidator:
                     if isinstance(item, dict)
                 )
                 empty_feed_ids = feed_id_counts.get("", 0)
-                dup_feed_ids = {
-                    k: v for k, v in feed_id_counts.items() if k and v > 1
-                }
+                dup_feed_ids = {k: v for k, v in feed_id_counts.items() if k and v > 1}
                 self.add_result(
                     ValidationResult(
                         check_name="feed_json_unique_ids",
