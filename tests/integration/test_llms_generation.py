@@ -165,6 +165,10 @@ class TestLlmsTxtGeneration:
         feed_json.write_text("{}")
         feed_ndjson = temp_dir / "credentials.ndjson"
         feed_ndjson.write_text("")
+        feed_schema = temp_dir / "credentials.feed.schema.json"
+        feed_schema.write_text("{}")
+        feed_delta = temp_dir / "credentials.delta.json"
+        feed_delta.write_text("{}")
 
         with (
             patch("generate_llms_txt.README_PATH", str(readme)),
@@ -173,6 +177,8 @@ class TestLlmsTxtGeneration:
             patch("generate_llms_txt.JSONLD_PATH", str(jsonld)),
             patch("generate_llms_txt.FEED_JSON_PATH", str(feed_json)),
             patch("generate_llms_txt.FEED_NDJSON_PATH", str(feed_ndjson)),
+            patch("generate_llms_txt.FEED_SCHEMA_PATH", str(feed_schema)),
+            patch("generate_llms_txt.FEED_DELTA_PATH", str(feed_delta)),
             patch(
                 "generate_llms_txt.RAW_BASE_URL",
                 "https://raw.githubusercontent.com/test/test/main/archives",
@@ -219,6 +225,8 @@ class TestLlmsTxtGeneration:
             assert "credentials.jsonld" in content
             assert "credentials.feed.json" in content
             assert "credentials.ndjson" in content
+            assert "credentials.feed.schema.json" in content
+            assert "credentials.delta.json" in content
 
 
 class TestLlmsFullGeneration:
@@ -269,3 +277,5 @@ class TestLlmsFullGeneration:
             assert "credentials.jsonld" in content
             assert "credentials.feed.json" in content
             assert "credentials.ndjson" in content
+            assert "credentials.feed.schema.json" in content
+            assert "credentials.delta.json" in content
