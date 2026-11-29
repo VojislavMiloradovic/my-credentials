@@ -14,11 +14,15 @@ sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 from generate_jsonld import (
     MARKER_END,
     MARKER_START,
+    _infer_date_precision,
+    build_compact_feed_payload,
     clean_str,
     cleanup_readme,
     extract_table_data_rows,
     main,
     parse_archive_monoliths,
+    to_compact_record,
+    validate_feed_payload,
     validate_jsonld,
 )
 
@@ -486,3 +490,94 @@ class TestJsonLdMain:
         assert {item["sourceHash"] for item in ndjson_lines} == {
             c["sourceHash"] for c in creds
         }
+        assert [item["id"] for item in feed_data["credentials"]] == [
+            item["id"] for item in ndjson_lines
+        ]
+        assert len({item["id"] for item in feed_data["credentials"]}) == 3
+        credly_compact = next(
+            i for i in feed_data["credentials"] if i["platform"] == "credly"
+        )
+        assert credly_compact["id"] == "credly:credly-abc-123"
+        assert credly_compact["sourceRecordId"] == "credly-abc-123"
+        assert credly_compact["datePrecision"] == "day"
+
+    def test_compact_feed_global_id_uniqueness_and_date_precision(self):
+        """Compact feed IDs must be globally unique across cross-platform & same-platform duplicates."""
+        creds = [
+            {
+                "platform": "credly",
+                "name": "Shared Badge",
+                "sourceRecordId": "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54",
+                "sourceHash": "aaaa1111bbbb2222cccc3333dddd4444",
+                "dateCreated": "2026-07-15T10:00:00+00:00",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "linkedin-certifications",
+                "name": "Shared Badge",
+                "sourceRecordId": "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54",
+                "sourceHash": "eeee5555ffff66667777888899990000",
+                "dateCreated": "Jul 2026",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "linkedin-certifications",
+                "name": "Duplicate CSV Row",
+                "sourceRecordId": "stgugigxajbf",
+                "sourceHash": "bf61beabebd7f062b609e3df2f36a0d8",
+                "dateCreated": "Jul 2026",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "linkedin-certifications",
+                "name": "Duplicate CSV Row",
+                "sourceRecordId": "stgugigxajbf",
+                "sourceHash": "bf61beabebd7f062b609e3df2f36a0d8",
+                "dateCreated": "Jul 2026",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "aws-skills",
+                "name": "Unknown Date AWS Badge",
+                "sourceRecordId": "aws-unknown-1",
+                "sourceHash": "1234567890abcdef1234567890abcdef",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+        ]
+
+        feed_payload = build_compact_feed_payload(creds)
+        validate_feed_payload(feed_payload)
+
+        items = feed_payload["credentials"]
+        ids = [item["id"] for item in items]
+        assert len(ids) == len(set(ids)) == 5
+        assert ids[0] == "credly:6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
+        assert ids[1] == "linkedin-certifications:6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
+        assert ids[2] == "linkedin-certifications:stgugigxajbf"
+        assert ids[3] == "linkedin-certifications:stgugigxajbf#2"
+        assert ids[4] == "aws-skills:aws-unknown-1"
+
+        # sourceRecordId preserved untouched as provider-native identifier
+        assert items[0]["sourceRecordId"] == "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
+        assert items[1]["sourceRecordId"] == "6629cd5b-ff2d-4fda-bea0-55ca9a4f0b54"
+        assert items[3]["sourceRecordId"] == "stgugigxajbf"
+
+        # Explicit datePrecision classification
+        assert items[0]["datePrecision"] == "day"
+        assert items[1]["datePrecision"] == "month"
+        assert items[4]["datePrecision"] == "unknown"
+        assert "dateCreated" not in items[4]
+        assert _infer_date_precision("2026") == "year"
+
+        # validate_feed_payload rejects duplicate IDs
+        bad_record = to_compact_record(creds[0])
+        bad_payload = {
+            "schemaVersion": "1.0",
+            "generatedAt": "2026-11-01T00:00:00+00:00",
+            "owner": {"name": "Test", "url": "https://example.com"},
+            "totalCount": 2,
+            "countsByPlatform": {"credly": 2},
+            "credentials": [bad_record, dict(bad_record)],
+        }
+        with pytest.raises(SystemExit):
+            validate_feed_payload(bad_payload)
