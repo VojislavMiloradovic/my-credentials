@@ -22,6 +22,7 @@ CI fails when:
 """
 
 import glob
+import hashlib
 import json
 import logging
 import os
@@ -31,6 +32,8 @@ from collections import Counter
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from typing import Any
+
+import jsonschema
 
 # Layer manifest integration
 from layer_manifest import LayerManifest, get_artifact_layer_mapping, load_manifest
@@ -51,6 +54,8 @@ README_PATH = "README.md"
 JSONLD_PATH = "credentials.jsonld"
 FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
+FEED_SCHEMA_PATH = "credentials.feed.schema.json"
+FEED_DELTA_PATH = "credentials.delta.json"
 LLMS_PATH = "llms.txt"
 LLMS_FULL_PATH = "llms-full.txt"
 VALIDATION_DIR = "for_validation"
@@ -836,8 +841,16 @@ class CrossArtifactValidator:
         feed_ndjson_path = self._resolve_companion_path(
             JSONLD_PATH, FEED_NDJSON_PATH, "credentials.ndjson"
         )
+        feed_schema_path = self._resolve_companion_path(
+            JSONLD_PATH, FEED_SCHEMA_PATH, "credentials.feed.schema.json"
+        )
+        feed_delta_path = self._resolve_companion_path(
+            JSONLD_PATH, FEED_DELTA_PATH, "credentials.delta.json"
+        )
 
         # 1. Validate credentials.feed.json
+        feed_data: Any = None
+        feed_creds: list[dict[str, Any]] = []
         feed_content = self._read_file_safe(feed_json_path)
         if feed_content is None:
             self.add_result(
@@ -1058,6 +1071,201 @@ class CrossArtifactValidator:
                         f"credentials.ndjson has {len(ndjson_records)} globally unique ids"
                         if empty_ndjson_ids == 0 and len(dup_ndjson_ids) == 0
                         else f"credentials.ndjson id collision detected (duplicate_groups={len(dup_ndjson_ids)}, sample={list(dup_ndjson_ids)[:3]})"
+                    ),
+                    severity=severity,
+                )
+            )
+
+        # 3. Validate published feed schema & snapshot integrity
+        schema_content = self._read_file_safe(feed_schema_path)
+        schema_obj: dict[str, Any] | None = None
+        if schema_content is None:
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_schema_exists",
+                    platform=None,
+                    passed=False,
+                    expected="file exists",
+                    actual="missing",
+                    message=f"Feed JSON Schema file missing: {feed_schema_path}",
+                    severity=severity,
+                )
+            )
+        else:
+            schema_valid = False
+            schema_detail = "valid"
+            try:
+                parsed_schema = json.loads(schema_content)
+                if not isinstance(parsed_schema, dict):
+                    schema_detail = "schema root is not an object"
+                else:
+                    schema_obj = parsed_schema
+                    if isinstance(feed_data, dict):
+                        jsonschema.validate(instance=feed_data, schema=schema_obj)
+                    schema_valid = True
+            except (
+                json.JSONDecodeError,
+                jsonschema.exceptions.ValidationError,
+                jsonschema.exceptions.SchemaError,
+            ) as e:
+                schema_detail = str(e)
+
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_schema_valid",
+                    platform=None,
+                    passed=schema_valid,
+                    expected="valid JSON Schema matching credentials.feed.json",
+                    actual=schema_detail,
+                    message=(
+                        "credentials.feed.json validates against published credentials.feed.schema.json"
+                        if schema_valid
+                        else f"Schema validation failed: {schema_detail}"
+                    ),
+                    severity=severity,
+                )
+            )
+
+        # 4. Validate snapshot hash and credentials.delta.json parity
+        expected_content_hash = None
+        if isinstance(feed_data, dict) and isinstance(feed_creds, list):
+            canonical_items = json.dumps(
+                feed_creds, sort_keys=True, separators=(",", ":"), ensure_ascii=False
+            )
+            expected_content_hash = hashlib.sha256(
+                canonical_items.encode("utf-8")
+            ).hexdigest()
+            declared_hash = str(feed_data.get("contentHash") or "")
+            declared_snapshot = str(feed_data.get("snapshotId") or "")
+            has_policy = isinstance(feed_data.get("compatibilityPolicy"), dict)
+            snapshot_ok = (
+                declared_hash == expected_content_hash
+                and declared_snapshot.endswith(expected_content_hash[:16])
+                and has_policy
+            )
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_snapshot_integrity",
+                    platform=None,
+                    passed=snapshot_ok,
+                    expected=f"contentHash={expected_content_hash[:16]}... with compatibilityPolicy",
+                    actual=f"snapshotId={declared_snapshot}, contentHash={declared_hash[:16]}..., hasPolicy={has_policy}",
+                    message=(
+                        f"credentials.feed.json snapshotId ({declared_snapshot}) and contentHash verified"
+                        if snapshot_ok
+                        else "credentials.feed.json snapshotId/contentHash/compatibilityPolicy mismatch or missing"
+                    ),
+                    severity=severity,
+                )
+            )
+
+        delta_content = self._read_file_safe(feed_delta_path)
+        if delta_content is None:
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_delta_exists",
+                    platform=None,
+                    passed=False,
+                    expected="file exists",
+                    actual="missing",
+                    message=f"Delta feed missing: {feed_delta_path}",
+                    severity=severity,
+                )
+            )
+        else:
+            delta_ok = False
+            delta_detail = "ok"
+            try:
+                delta_data = json.loads(delta_content)
+                if not isinstance(delta_data, dict):
+                    delta_detail = "delta root is not an object"
+                else:
+                    added = delta_data.get("added", [])
+                    updated = delta_data.get("updated", [])
+                    removed = delta_data.get("removed", [])
+                    counts_obj = delta_data.get("counts", {})
+                    unchanged_cnt = delta_data.get("unchangedCount")
+                    feed_ids_set = {
+                        str(item.get("id") or "")
+                        for item in feed_creds
+                        if isinstance(item, dict) and item.get("id")
+                    }
+                    added_ids = {
+                        str(x.get("id") or "")
+                        for x in added
+                        if isinstance(x, dict) and x.get("id")
+                    }
+                    updated_ids = {
+                        str(x.get("id") or "")
+                        for x in updated
+                        if isinstance(x, dict) and x.get("id")
+                    }
+                    removed_ids = {
+                        str(x.get("id") or "")
+                        for x in removed
+                        if isinstance(x, dict) and x.get("id")
+                    }
+                    sets_disjoint = (
+                        added_ids.isdisjoint(updated_ids)
+                        and added_ids.isdisjoint(removed_ids)
+                        and updated_ids.isdisjoint(removed_ids)
+                    )
+                    in_feed_added = added_ids.issubset(feed_ids_set)
+                    in_feed_updated = updated_ids.issubset(feed_ids_set)
+                    present_in_feed = in_feed_added and in_feed_updated
+                    delta_total = (
+                        unchanged_cnt + len(added) + len(updated)
+                        if isinstance(unchanged_cnt, int)
+                        else -1
+                    )
+                    counts_match = (
+                        isinstance(counts_obj, dict)
+                        and counts_obj.get("added") == len(added)
+                        and counts_obj.get("updated") == len(updated)
+                        and counts_obj.get("removed") == len(removed)
+                        and delta_total == len(feed_creds)
+                    )
+                    feed_hash = (
+                        feed_data.get("contentHash")
+                        if isinstance(feed_data, dict)
+                        else None
+                    )
+                    feed_snap = (
+                        feed_data.get("snapshotId")
+                        if isinstance(feed_data, dict)
+                        else None
+                    )
+                    hash_match = (
+                        isinstance(feed_data, dict)
+                        and delta_data.get("contentHash") == feed_hash
+                        and delta_data.get("snapshotId") == feed_snap
+                        and delta_data.get("totalCount") == len(feed_creds)
+                    )
+                    delta_ok = (
+                        sets_disjoint
+                        and present_in_feed
+                        and counts_match
+                        and hash_match
+                    )
+                    if not delta_ok:
+                        delta_detail = (
+                            f"disjoint={sets_disjoint}, in_feed={present_in_feed}, "
+                            f"counts={counts_match}, hash={hash_match}"
+                        )
+            except json.JSONDecodeError as e:
+                delta_detail = f"parse error: {e}"
+
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_delta_parity",
+                    platform=None,
+                    passed=delta_ok,
+                    expected="valid credentials.delta.json matching feed snapshot and counts",
+                    actual=delta_detail,
+                    message=(
+                        "credentials.delta.json matches feed snapshot and counts"
+                        if delta_ok
+                        else f"credentials.delta.json validation failed: {delta_detail}"
                     ),
                     severity=severity,
                 )
