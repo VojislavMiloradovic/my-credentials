@@ -665,4 +665,6 @@ Active Course,Digital course,Completed,100,-,"February 15, 2026","February 15, 2
 
         assert date_str == "null"
         assert "2026-01-01" not in row_text
-        assert row_text.startswith("| null | [Unknown Date Course](https://example.com/null) |")
+        assert row_text.startswith(
+            "| null | [Unknown Date Course](https://example.com/null) |"
+        )
