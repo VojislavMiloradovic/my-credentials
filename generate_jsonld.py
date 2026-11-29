@@ -1116,10 +1116,7 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
     """Convert a JSON-LD credential object into a lean, AI-friendly machine feed record."""
     platform = str(cred.get("platform") or cred.get("sourcePlatform") or "unknown")
     raw_id = str(
-        cred.get("sourceRecordId")
-        or cred.get("identifier")
-        or cred.get("name")
-        or ""
+        cred.get("sourceRecordId") or cred.get("identifier") or cred.get("name") or ""
     ).strip()
     record_id = raw_id if raw_id.startswith(f"{platform}:") else f"{platform}:{raw_id}"
     retired = cred.get("credentialStatus") == "Retired"
