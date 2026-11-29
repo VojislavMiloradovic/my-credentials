@@ -23,6 +23,8 @@ LLMS_PATH = "llms.txt"
 JSONLD_PATH = "credentials.jsonld"
 FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
+FEED_SCHEMA_PATH = "credentials.feed.schema.json"
+FEED_DELTA_PATH = "credentials.delta.json"
 RAW_REPO_BASE_URL = (
     "https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main"
 )
@@ -407,14 +409,31 @@ For tools with large context windows, complete datasets are available:
     jsonld_kb = _get_size_kb(JSONLD_PATH)
     feed_json_kb = _get_size_kb(FEED_JSON_PATH)
     feed_ndjson_kb = _get_size_kb(FEED_NDJSON_PATH)
+    feed_dir = os.path.dirname(FEED_JSON_PATH) or "."
+    resolved_schema_path = (
+        os.path.join(feed_dir, "credentials.feed.schema.json")
+        if FEED_JSON_PATH != "credentials.feed.json"
+        and FEED_SCHEMA_PATH == "credentials.feed.schema.json"
+        else FEED_SCHEMA_PATH
+    )
+    resolved_delta_path = (
+        os.path.join(feed_dir, "credentials.delta.json")
+        if FEED_JSON_PATH != "credentials.feed.json"
+        and FEED_DELTA_PATH == "credentials.delta.json"
+        else FEED_DELTA_PATH
+    )
+    feed_schema_kb = _get_size_kb(resolved_schema_path)
+    feed_delta_kb = _get_size_kb(resolved_delta_path)
 
     content += f"""
 ## JSON-LD Structured Data & Compact Machine Feeds
-Generated directly from normalized L1 records (`for_validation/*.json`) with deterministic `sourceRecordId`, `sourceHash`, ISO-8601 dates, retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), and assertion verification timestamps (`lastVerifiedAt`):
+Generated directly from normalized L1 records (`for_validation/*.json`) with globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates + `datePrecision` (`day | month | year | unknown`), retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
 - **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`{jsonld_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.jsonld
-- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON containing `countsByPlatform` and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and fast full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`{feed_json_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.json
-- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, RAG chunking, and incremental ingestion. File: [credentials.ndjson](./credentials.ndjson) (`{feed_ndjson_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.ndjson
+- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`{feed_json_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.json
+- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`{feed_ndjson_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.ndjson
+- **Feed JSON Schema & Compatibility Contract (`credentials.feed.schema.json`)**: Versioned Draft-07 JSON Schema and explicit SemVer compatibility policy (additive optional fields keep `1.x`; breaking changes bump major version). File: [credentials.feed.schema.json](./credentials.feed.schema.json) (`{feed_schema_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.schema.json
+- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`{feed_delta_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.delta.json
 
 ---
 *Generated automatically from live archive data. See [GitHub Actions](https://github.com/VojislavMiloradovic/my-credentials/actions) for build logs.*
@@ -432,7 +451,9 @@ def main(argv: list[str] | None = None) -> None:
         LLMS_PATH, \
         JSONLD_PATH, \
         FEED_JSON_PATH, \
-        FEED_NDJSON_PATH
+        FEED_NDJSON_PATH, \
+        FEED_SCHEMA_PATH, \
+        FEED_DELTA_PATH
     parser = argparse.ArgumentParser(description="Generate llms.txt index file.")
     parser.add_argument("--readme", default=None)
     parser.add_argument("--archive-dir", default=None)
@@ -440,6 +461,8 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--jsonld", default=None)
     parser.add_argument("--feed-json", default=None)
     parser.add_argument("--feed-ndjson", default=None)
+    parser.add_argument("--feed-schema", default=None)
+    parser.add_argument("--feed-delta", default=None)
     args = parser.parse_args([] if argv is None else argv)
 
     if args.readme:
@@ -454,6 +477,10 @@ def main(argv: list[str] | None = None) -> None:
         FEED_JSON_PATH = args.feed_json
     if args.feed_ndjson:
         FEED_NDJSON_PATH = args.feed_ndjson
+    if args.feed_schema:
+        FEED_SCHEMA_PATH = args.feed_schema
+    if args.feed_delta:
+        FEED_DELTA_PATH = args.feed_delta
 
     generate_llms_txt()
 
