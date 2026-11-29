@@ -426,3 +426,96 @@ class TestValidatorFeedAndL1Parity:
         ]
         assert len(results) == 1
         assert results[0].passed is True
+
+    def test_validator_flags_duplicate_feed_ids(self, temp_dir):
+        val_dir = temp_dir / "for_validation"
+        val_dir.mkdir()
+        credly_payload = {
+            "credentials": [
+                {
+                    "id": "same-1",
+                    "source_record_id": "same-1",
+                    "title": "Badge A",
+                    "issued_at": "2026-10-01T12:00:00+00:00",
+                }
+            ]
+        }
+        (val_dir / "credly_badges.json").write_text(
+            json.dumps(credly_payload), encoding="utf-8"
+        )
+        jsonld_path = temp_dir / "credentials.jsonld"
+        jsonld_path.write_text(
+            json.dumps(
+                {
+                    "mainEntity": {
+                        "hasCredential": [
+                            {
+                                "platform": "credly",
+                                "name": "Badge A",
+                                "credentialStatus": "Active",
+                                "dateCreated": "2026-10-01T12:00:00+00:00",
+                                "sourceRecordId": "same-1",
+                                "sourceHash": "h1",
+                            },
+                            {
+                                "platform": "credly",
+                                "name": "Badge A Copy",
+                                "credentialStatus": "Active",
+                                "dateCreated": "2026-10-01T12:00:00+00:00",
+                                "sourceRecordId": "same-1",
+                                "sourceHash": "h2",
+                            },
+                        ]
+                    }
+                }
+            ),
+            encoding="utf-8",
+        )
+        dup_item_1 = {
+            "id": "same-1",
+            "sourceRecordId": "same-1",
+            "sourceHash": "h1",
+            "platform": "credly",
+        }
+        dup_item_2 = {
+            "id": "same-1",
+            "sourceRecordId": "same-1",
+            "sourceHash": "h2",
+            "platform": "credly",
+        }
+        feed_json = temp_dir / "credentials.feed.json"
+        feed_json.write_text(
+            json.dumps(
+                {
+                    "schemaVersion": "1.0",
+                    "generatedAt": "2026-10-01T12:00:00+00:00",
+                    "owner": {"name": "Test", "url": "https://example.com"},
+                    "totalCount": 2,
+                    "countsByPlatform": {"credly": 2},
+                    "credentials": [dup_item_1, dup_item_2],
+                }
+            ),
+            encoding="utf-8",
+        )
+        ndjson = temp_dir / "credentials.ndjson"
+        ndjson.write_text(
+            json.dumps(dup_item_1) + "\n" + json.dumps(dup_item_2) + "\n",
+            encoding="utf-8",
+        )
+
+        validator = CrossArtifactValidator(strict=True, warn_mode=False)
+        with (
+            patch("cross_artifact_validator.JSONLD_PATH", str(jsonld_path)),
+            patch("cross_artifact_validator.FEED_JSON_PATH", str(feed_json)),
+            patch("cross_artifact_validator.FEED_NDJSON_PATH", str(ndjson)),
+            patch("cross_artifact_validator.VALIDATION_DIR", str(val_dir)),
+            patch(
+                "cross_artifact_validator.PLATFORMS",
+                {"credly": cross_artifact_validator.PLATFORMS["credly"]},
+            ),
+        ):
+            validator.validate_jsonld()
+
+        by_name = {r.check_name: r for r in validator.results}
+        assert by_name["feed_json_unique_ids"].passed is False
+        assert by_name["feed_ndjson_unique_ids"].passed is False
