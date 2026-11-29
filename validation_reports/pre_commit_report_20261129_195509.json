@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-29T05:01:05.949068+00:00",
+  "timestamp": "2026-11-29T19:55:11.934149+00:00",
   "summary": {
-    "total": 114,
-    "passed": 114,
+    "total": 119,
+    "passed": 119,
     "failed": 0,
     "warnings": 0
   },
@@ -465,6 +465,15 @@
       "severity": "error"
     },
     {
+      "check": "feed_json_unique_ids",
+      "platform": null,
+      "passed": true,
+      "expected": "0 empty ids and 0 duplicate id groups",
+      "actual": "empty=0, duplicate_groups=0",
+      "message": "credentials.feed.json has 11585 globally unique ids",
+      "severity": "error"
+    },
+    {
       "check": "feed_ndjson_valid",
       "platform": null,
       "passed": true,
@@ -480,6 +489,42 @@
       "expected": 11585,
       "actual": 11585,
       "message": "credentials.ndjson has 11585 records matching JSON-LD",
+      "severity": "error"
+    },
+    {
+      "check": "feed_ndjson_unique_ids",
+      "platform": null,
+      "passed": true,
+      "expected": "0 empty ids and 0 duplicate id groups",
+      "actual": "empty=0, duplicate_groups=0",
+      "message": "credentials.ndjson has 11585 globally unique ids",
+      "severity": "error"
+    },
+    {
+      "check": "feed_schema_valid",
+      "platform": null,
+      "passed": true,
+      "expected": "valid JSON Schema matching credentials.feed.json",
+      "actual": "valid",
+      "message": "credentials.feed.json validates against published credentials.feed.schema.json",
+      "severity": "error"
+    },
+    {
+      "check": "feed_snapshot_integrity",
+      "platform": null,
+      "passed": true,
+      "expected": "contentHash=e32ff9686baa0279... with compatibilityPolicy",
+      "actual": "snapshotId=1.0:e32ff9686baa0279, contentHash=e32ff9686baa0279..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.0:e32ff9686baa0279) and contentHash verified",
+      "severity": "error"
+    },
+    {
+      "check": "feed_delta_parity",
+      "platform": null,
+      "passed": true,
+      "expected": "valid credentials.delta.json matching feed snapshot and counts",
+      "actual": "ok",
+      "message": "credentials.delta.json matches feed snapshot and counts",
       "severity": "error"
     },
     {
