@@ -115,6 +115,10 @@ JSONLD_SCHEMA = {
                             "image": {"type": "string"},
                             "identifier": {"type": "string"},
                             "dateCreated": {"type": "string"},
+                            "datePrecision": {
+                                "type": "string",
+                                "enum": ["day", "month", "year", "unknown"],
+                            },
                             "expires": {"type": "string"},
                             "credentialStatus": {"type": "string"},
                             "retirement_source": {"type": ["string", "null"]},
@@ -202,6 +206,10 @@ COMPACT_ITEM_SCHEMA = {
         "name": {"type": "string"},
         "category": {"type": "string"},
         "dateCreated": {"type": "string"},
+        "datePrecision": {
+            "type": "string",
+            "enum": ["day", "month", "year", "unknown"],
+        },
         "url": {"type": "string"},
         "sourceUrl": {"type": "string"},
         "verifyUrl": {"type": "string"},
@@ -430,16 +438,38 @@ def validate_jsonld(payload):
 
 
 def validate_feed_payload(feed_payload: dict[str, Any]) -> None:
-    """Validates compact JSON feed against FEED_JSON_SCHEMA before writing."""
+    """Validates compact JSON feed against FEED_JSON_SCHEMA and enforces global id uniqueness."""
     try:
         jsonschema.validate(instance=feed_payload, schema=FEED_JSON_SCHEMA)
-        print("Compact Machine Feed Schema Validation Passed successfully.")
     except jsonschema.exceptions.ValidationError as e:
         print(f"Compact Feed Validation Error: {e.message}", file=sys.stderr)
         sys.exit(1)
     except jsonschema.exceptions.SchemaError as e:
         print(f"Compact Feed Schema Error: {e.message}", file=sys.stderr)
         sys.exit(1)
+
+    items = feed_payload.get("credentials", [])
+    seen_ids: set[str] = set()
+    duplicate_ids: list[str] = []
+    empty_count = 0
+    for item in items:
+        item_id = str(item.get("id") or "").strip()
+        if not item_id:
+            empty_count += 1
+        elif item_id in seen_ids:
+            duplicate_ids.append(item_id)
+        else:
+            seen_ids.add(item_id)
+
+    if empty_count or duplicate_ids:
+        print(
+            f"Compact Feed ID Uniqueness Error: empty={empty_count}, "
+            f"duplicates={len(duplicate_ids)} (sample={duplicate_ids[:5]})",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    print("Compact Machine Feed Schema Validation Passed successfully.")
 
 
 def extract_retrieved_at(lines: list[str]) -> str | None:
@@ -527,9 +557,27 @@ def _extract_l1_records(data: dict[str, Any], records_key: str) -> list[dict[str
 
 def _normalize_date_sort_key(date_val: str | None) -> str:
     """Produce a comparable ISO prefix sort key for newest-first platform ordering."""
-    if not date_val or date_val == "N/A":
+    if not date_val or str(date_val).strip().lower() in ("n/a", "null", "unknown"):
         return "0000-00-00"
     return str(date_val).strip()
+
+
+def _infer_date_precision(date_val: str | None) -> str:
+    """Classify the granularity of an issued/earned date string."""
+    if not date_val:
+        return "unknown"
+    s = str(date_val).strip()
+    if not s or s.lower() in ("n/a", "null", "none", "unknown"):
+        return "unknown"
+    if re.match(r"^\d{4}-\d{2}-\d{2}(?:$|[T\s])", s) or re.match(
+        r"^[A-Za-z]{3,9}\s+\d{1,2},\s*\d{4}$", s
+    ):
+        return "day"
+    if re.match(r"^\d{4}-\d{2}$", s) or re.match(r"^[A-Za-z]{3,9}\s+\d{4}$", s):
+        return "month"
+    if re.match(r"^\d{4}$", s):
+        return "year"
+    return "unknown"
 
 
 def _record_to_jsonld(
@@ -698,6 +746,7 @@ def _record_to_jsonld(
         c_obj["identifier"] = identifier
     if date_earned:
         c_obj["dateCreated"] = date_earned
+    c_obj["datePrecision"] = _infer_date_precision(date_earned)
     if primary_url:
         c_obj["url"] = primary_url
     if skills:
@@ -963,6 +1012,7 @@ def parse_archive_monoliths(platform_keys: list[str] | None = None):
                     c_obj["identifier"] = cred_id
                 if date_earned:
                     c_obj["dateCreated"] = date_earned
+                c_obj["datePrecision"] = _infer_date_precision(date_earned)
                 if url:
                     c_obj["url"] = url
                 if retired:
@@ -1065,12 +1115,16 @@ def parse_archive_monoliths(platform_keys: list[str] | None = None):
 def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
     """Convert a JSON-LD credential object into a lean, AI-friendly machine feed record."""
     platform = str(cred.get("platform") or cred.get("sourcePlatform") or "unknown")
-    record_id = str(
+    raw_id = str(
         cred.get("sourceRecordId")
         or cred.get("identifier")
-        or f"{platform}:{cred.get('name', '')}"
-    )
+        or cred.get("name")
+        or ""
+    ).strip()
+    record_id = raw_id if raw_id.startswith(f"{platform}:") else f"{platform}:{raw_id}"
     retired = cred.get("credentialStatus") == "Retired"
+    date_created = cred.get("dateCreated")
+    date_precision = cred.get("datePrecision") or _infer_date_precision(date_created)
 
     compact: dict[str, Any] = {
         "id": record_id,
@@ -1079,6 +1133,7 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
         "platform": platform,
         "name": cred.get("name", ""),
         "category": cred.get("credentialCategory", "Badge/Certification"),
+        "datePrecision": date_precision,
         "retrievedAt": cred.get("retrievedAt") or datetime.now(UTC).isoformat(),
         "retrievalMethod": cred.get("retrievalMethod", "unknown"),
         "evidenceLevel": cred.get("evidenceLevel", "self_reported"),
@@ -1115,8 +1170,26 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
 
 
 def build_compact_feed_payload(credentials: list[dict[str, Any]]) -> dict[str, Any]:
-    """Build compact JSON feed payload and counts from credential objects."""
-    compact_items = [to_compact_record(c) for c in credentials]
+    """Build compact JSON feed payload and counts with globally unique item IDs."""
+    compact_items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for c in credentials:
+        item = to_compact_record(c)
+        base_id = item["id"]
+        candidate_id = base_id
+        if candidate_id in seen_ids:
+            short_hash = str(item.get("sourceHash") or "").strip()[:8]
+            if short_hash and f"{base_id}:{short_hash}" not in seen_ids:
+                candidate_id = f"{base_id}:{short_hash}"
+            else:
+                suffix = 2
+                while f"{base_id}#{suffix}" in seen_ids:
+                    suffix += 1
+                candidate_id = f"{base_id}#{suffix}"
+            item["id"] = candidate_id
+        seen_ids.add(candidate_id)
+        compact_items.append(item)
+
     counts = Counter(item["platform"] for item in compact_items)
     return {
         "schemaVersion": "1.0",
