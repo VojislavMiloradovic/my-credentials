@@ -58,14 +58,16 @@ Platform-specific normalization:
 - **Archive files**: `{platform}-complete.md` (all records), `{platform}-index.md` (summary)
 - **Google Developer**: Additional `{platform}-codelabs-complete.md`, `{platform}-local-learnings-complete.md`
 - **Cross-platform (`generate_jsonld.py`)**: Generated directly from normalized L1 records (`for_validation/*.json`) rather than reconstructed from Markdown archive tables:
-  - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` (`data/active_verifications.json`).
-  - `credentials.feed.json`: Minified compact JSON feed with `countsByPlatform` and lean credential records for token-efficient AI and programmatic ingestion.
+  - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates + `datePrecision`, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` (`data/active_verifications.json`).
+  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "1.0"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), `snapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
   - `credentials.ndjson`: Streaming newline-delimited JSON feed (one compact record per line) for streaming parsers, `jq`, and RAG chunking.
+  - `credentials.feed.schema.json`: Versioned Draft-07 JSON Schema and explicit SemVer compatibility policy for external consumers.
+  - `credentials.delta.json`: Incremental diff (`added`, `updated`, `removed`, `unchangedCount`) comparing the current snapshot against the prior `credentials.feed.json` keyed by `id` and `contentHash`.
 
 ### L3_display - Display Metrics
 - **README.md**: Human-readable summary with metrics tables and direct structured feed documentation/links
-- **llms.txt**: LLM-friendly index with archive links and structured feed references (`credentials.jsonld`, `credentials.feed.json`, `credentials.ndjson`)
-- **llms-full.txt**: Consolidated context referencing all structured feeds
+- **llms.txt**: LLM-friendly index with archive links and structured feed references (`credentials.jsonld`, `credentials.feed.json`, `credentials.ndjson`, `credentials.feed.schema.json`, `credentials.delta.json`)
+- **llms-full.txt**: Consolidated context referencing all structured feeds, schema contract, and delta feed
 - **Metrics**: Platform-specific counts (total, active, retired, by category, etc.)
 
 ## Cross-Artifact Validation
@@ -279,13 +281,22 @@ def main():
 
 ### Cross-Platform
 - `credentials.jsonld` - L1-sourced Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph
-- `credentials.feed.json` - Minified compact JSON machine feed (`countsByPlatform` + lean records)
+- `credentials.feed.json` - Minified compact JSON machine feed (`snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + lean records)
 - `credentials.ndjson` - Streaming newline-delimited JSON machine feed (one compact record per line)
+- `credentials.feed.schema.json` - Published Draft-07 JSON Schema and SemVer compatibility contract
+- `credentials.delta.json` - Incremental changelog/delta feed (`added`, `updated`, `removed`) against prior snapshot
 - `data/active_verifications.json` - Persistent 30-day TTL cache of HTTP assertion probe results
 - `README.md` - Human-readable dashboard linking all machine feeds
 - `llms.txt` - LLM index with archive links and machine feed references
 - `llms-full.txt` - Consolidated context with machine feed references
 
+## Machine Feed Contract & Compatibility Policy
+
+- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"1.0"`). Additive optional top-level or credential properties preserve `1.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"2.0"`).
+- **Identity Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier.
+- **Incremental Polling**: Consumers can inspect `snapshotId` / `contentHash` in `credentials.delta.json` (and `previousContentHash`) before fetching the full ~8.8 MB `credentials.feed.json`, applying `added`, `updated`, and `removed` entries keyed by `id`.
+
 ## Version History
 
 - **v1.0** (2025): Initial 4-layer architecture with 6 platforms, manifest-driven validation
+- **v1.1** (2026): Published `credentials.feed.schema.json`, `credentials.delta.json`, deterministic `snapshotId`/`contentHash`, globally unique feed `id`s, and explicit `datePrecision` metadata
