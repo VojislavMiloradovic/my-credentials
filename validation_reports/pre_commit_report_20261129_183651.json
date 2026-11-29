@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-28T22:56:37.311662+00:00",
+  "timestamp": "2026-11-29T18:36:52.166771+00:00",
   "summary": {
-    "total": 114,
-    "passed": 114,
+    "total": 116,
+    "passed": 116,
     "failed": 0,
     "warnings": 0
   },
@@ -465,6 +465,15 @@
       "severity": "error"
     },
     {
+      "check": "feed_json_unique_ids",
+      "platform": null,
+      "passed": true,
+      "expected": "0 empty ids and 0 duplicate id groups",
+      "actual": "empty=0, duplicate_groups=0",
+      "message": "credentials.feed.json has 11585 globally unique ids",
+      "severity": "error"
+    },
+    {
       "check": "feed_ndjson_valid",
       "platform": null,
       "passed": true,
@@ -480,6 +489,15 @@
       "expected": 11585,
       "actual": 11585,
       "message": "credentials.ndjson has 11585 records matching JSON-LD",
+      "severity": "error"
+    },
+    {
+      "check": "feed_ndjson_unique_ids",
+      "platform": null,
+      "passed": true,
+      "expected": "0 empty ids and 0 duplicate id groups",
+      "actual": "empty=0, duplicate_groups=0",
+      "message": "credentials.ndjson has 11585 globally unique ids",
       "severity": "error"
     },
     {
