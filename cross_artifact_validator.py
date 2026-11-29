@@ -1048,9 +1048,7 @@ class CrossArtifactValidator:
                 str(item.get("id") or "").strip() for item in ndjson_records
             )
             empty_ndjson_ids = ndjson_id_counts.get("", 0)
-            dup_ndjson_ids = {
-                k: v for k, v in ndjson_id_counts.items() if k and v > 1
-            }
+            dup_ndjson_ids = {k: v for k, v in ndjson_id_counts.items() if k and v > 1}
             self.add_result(
                 ValidationResult(
                     check_name="feed_ndjson_unique_ids",
