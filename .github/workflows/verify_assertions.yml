@@ -86,12 +86,12 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
 
-          if git diff --quiet data/active_verifications.json credentials.jsonld credentials.feed.json credentials.ndjson llms.txt llms-full.txt && [ -z "$(git ls-files --others --exclude-standard data/active_verifications.json credentials.feed.json credentials.ndjson)" ]; then
+          if git diff --quiet data/active_verifications.json credentials.jsonld credentials.feed.json credentials.ndjson credentials.feed.schema.json credentials.delta.json llms.txt llms-full.txt && [ -z "$(git ls-files --others --exclude-standard data/active_verifications.json credentials.feed.json credentials.ndjson credentials.feed.schema.json credentials.delta.json)" ]; then
             echo "No assertion verification updates to commit."
             exit 0
           fi
 
-          git add data/active_verifications.json credentials.jsonld credentials.feed.json credentials.ndjson llms.txt llms-full.txt
+          git add data/active_verifications.json credentials.jsonld credentials.feed.json credentials.ndjson credentials.feed.schema.json credentials.delta.json llms.txt llms-full.txt
           git commit -m "chore(verify): update active assertion verifications and structured feeds"
           git pull --rebase origin main
           git push
