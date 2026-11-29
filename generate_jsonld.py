@@ -1,5 +1,6 @@
 import argparse
 import glob  # noqa: F401 (used in tests via mocking)
+import hashlib
 import json
 import os
 import re
@@ -38,8 +39,35 @@ README_PATH = "README.md"
 JSONLD_PATH = "credentials.jsonld"
 FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
+FEED_SCHEMA_PATH = "credentials.feed.schema.json"
+FEED_DELTA_PATH = "credentials.delta.json"
 ACTIVE_VERIFICATIONS_PATH = DEFAULT_ACTIVE_VERIFICATIONS_PATH
 ACTIVE_VERIFICATION_TTL_DAYS = DEFAULT_ACTIVE_VERIFICATION_TTL_DAYS
+
+FEED_SCHEMA_VERSION = "1.0"
+RAW_REPO_BASE_URL = (
+    "https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main"
+)
+FEED_SCHEMA_URL = f"{RAW_REPO_BASE_URL}/credentials.feed.schema.json"
+FEED_FULL_URL = f"{RAW_REPO_BASE_URL}/credentials.feed.json"
+FEED_COMPATIBILITY_POLICY = {
+    "versioning": "semver-major-minor",
+    "currentVersion": FEED_SCHEMA_VERSION,
+    "backwardCompatibleChanges": [
+        "Adding optional top-level metadata fields",
+        "Adding optional credential record fields",
+        "Expanding non-breaking informational metadata",
+    ],
+    "breakingChangesRequireMajorBump": [
+        "Removing or renaming required fields",
+        "Changing field types or enum meanings incompatibly",
+        "Changing id or sourceRecordId identity semantics",
+    ],
+    "idGuarantee": (
+        "Each item.id is globally unique across platforms and records; "
+        "sourceRecordId preserves the provider-native identifier."
+    ),
+}
 
 MARKER_START = "<!-- JSONLD_START -->"
 MARKER_END = "<!-- JSONLD_END -->"
@@ -260,10 +288,37 @@ COMPACT_ITEM_SCHEMA = {
 
 FEED_JSON_SCHEMA = {
     "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": FEED_SCHEMA_URL,
+    "title": "Compact Credentials Machine Feed Schema",
+    "description": (
+        "Versioned public contract for credentials.feed.json and credentials.ndjson. "
+        "Additive optional fields preserve 1.x compatibility; breaking changes bump "
+        "schemaVersion major version."
+    ),
     "type": "object",
     "properties": {
+        "$schema": {"type": "string"},
         "schemaVersion": {"type": "string"},
         "generatedAt": {"type": "string"},
+        "snapshotId": {"type": "string"},
+        "contentHash": {"type": "string"},
+        "previousContentHash": {"type": ["string", "null"]},
+        "compatibilityPolicy": {
+            "type": "object",
+            "properties": {
+                "versioning": {"type": "string"},
+                "currentVersion": {"type": "string"},
+                "backwardCompatibleChanges": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                },
+                "breakingChangesRequireMajorBump": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                },
+                "idGuarantee": {"type": "string"},
+            },
+        },
         "owner": {
             "type": "object",
             "properties": {
@@ -291,6 +346,14 @@ FEED_JSON_SCHEMA = {
         "credentials",
     ],
 }
+
+
+def build_feed_schema_document() -> dict[str, Any]:
+    """Build standalone publishable JSON Schema document for the machine feeds."""
+    schema_doc = json.loads(json.dumps(FEED_JSON_SCHEMA))
+    schema_doc["x-schemaVersion"] = FEED_SCHEMA_VERSION
+    schema_doc["x-compatibilityPolicy"] = FEED_COMPATIBILITY_POLICY
+    return schema_doc
 
 
 def _atomic_write_text(filepath: str, content: str) -> None:
@@ -1166,7 +1229,33 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
     return compact
 
 
-def build_compact_feed_payload(credentials: list[dict[str, Any]]) -> dict[str, Any]:
+def compute_feed_content_hash(compact_items: list[dict[str, Any]]) -> str:
+    """Compute a deterministic SHA-256 digest over ordered compact feed items."""
+    canonical = json.dumps(
+        compact_items, sort_keys=True, separators=(",", ":"), ensure_ascii=False
+    )
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def _load_previous_feed_snapshot(feed_json_path: str) -> dict[str, Any] | None:
+    """Load the prior compact feed snapshot if present and valid."""
+    if not feed_json_path or not os.path.isfile(feed_json_path):
+        return None
+    try:
+        with open(feed_json_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("credentials"), list):
+            return data
+    except (OSError, json.JSONDecodeError):
+        return None
+    return None
+
+
+def build_compact_feed_payload(
+    credentials: list[dict[str, Any]],
+    *,
+    previous_content_hash: str | None = None,
+) -> dict[str, Any]:
     """Build compact JSON feed payload and counts with globally unique item IDs."""
     compact_items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -1187,10 +1276,17 @@ def build_compact_feed_payload(credentials: list[dict[str, Any]]) -> dict[str, A
         seen_ids.add(candidate_id)
         compact_items.append(item)
 
+    content_hash = compute_feed_content_hash(compact_items)
+    snapshot_id = f"{FEED_SCHEMA_VERSION}:{content_hash[:16]}"
     counts = Counter(item["platform"] for item in compact_items)
     return {
-        "schemaVersion": "1.0",
+        "$schema": FEED_SCHEMA_URL,
+        "schemaVersion": FEED_SCHEMA_VERSION,
         "generatedAt": datetime.now(UTC).isoformat(),
+        "snapshotId": snapshot_id,
+        "contentHash": content_hash,
+        "previousContentHash": previous_content_hash,
+        "compatibilityPolicy": FEED_COMPATIBILITY_POLICY,
         "owner": {
             "name": "Vojislav Miloradovic",
             "url": "https://github.com/VojislavMiloradovic/my-credentials",
@@ -1198,6 +1294,105 @@ def build_compact_feed_payload(credentials: list[dict[str, Any]]) -> dict[str, A
         "totalCount": len(compact_items),
         "countsByPlatform": dict(sorted(counts.items())),
         "credentials": compact_items,
+    }
+
+
+def build_feed_delta_payload(
+    feed_payload: dict[str, Any],
+    previous_feed: dict[str, Any] | None,
+) -> dict[str, Any]:
+    """Build an incremental changelog/delta payload against the previous snapshot."""
+    curr_items: list[dict[str, Any]] = [
+        item for item in feed_payload.get("credentials", []) if isinstance(item, dict)
+    ]
+    curr_hash = str(feed_payload.get("contentHash") or "")
+    curr_snapshot_id = str(feed_payload.get("snapshotId") or "")
+
+    if previous_feed is None:
+        return {
+            "schemaVersion": FEED_SCHEMA_VERSION,
+            "generatedAt": feed_payload.get("generatedAt"),
+            "snapshotId": curr_snapshot_id,
+            "contentHash": curr_hash,
+            "previousSnapshotId": None,
+            "previousContentHash": None,
+            "previousGeneratedAt": None,
+            "hasPreviousSnapshot": False,
+            "changed": True,
+            "fullFeedUrl": FEED_FULL_URL,
+            "totalCount": len(curr_items),
+            "unchangedCount": 0,
+            "counts": {
+                "added": len(curr_items),
+                "updated": 0,
+                "removed": 0,
+            },
+            "added": curr_items,
+            "updated": [],
+            "removed": [],
+        }
+
+    prev_items = [
+        item
+        for item in previous_feed.get("credentials", [])
+        if isinstance(item, dict) and item.get("id")
+    ]
+    prev_hash = previous_feed.get("contentHash") or compute_feed_content_hash(
+        prev_items
+    )
+    prev_ver = previous_feed.get("schemaVersion", FEED_SCHEMA_VERSION)
+    prev_id = previous_feed.get("snapshotId")
+    prev_snapshot_id = prev_id or f"{prev_ver}:{str(prev_hash)[:16]}"
+
+    prev_by_id = {str(item["id"]): item for item in prev_items}
+    curr_by_id = {str(item["id"]): item for item in curr_items if item.get("id")}
+
+    added: list[dict[str, Any]] = []
+    updated: list[dict[str, Any]] = []
+    unchanged_count = 0
+
+    for item in curr_items:
+        item_id = str(item.get("id") or "")
+        prev_item = prev_by_id.get(item_id)
+        if prev_item is None:
+            added.append(item)
+        elif item != prev_item:
+            updated.append(item)
+        else:
+            unchanged_count += 1
+
+    removed: list[dict[str, Any]] = [
+        {
+            "id": str(item["id"]),
+            "platform": item.get("platform"),
+            "sourceRecordId": item.get("sourceRecordId"),
+            "name": item.get("name"),
+        }
+        for item in prev_items
+        if str(item["id"]) not in curr_by_id
+    ]
+
+    return {
+        "schemaVersion": FEED_SCHEMA_VERSION,
+        "generatedAt": feed_payload.get("generatedAt"),
+        "snapshotId": curr_snapshot_id,
+        "contentHash": curr_hash,
+        "previousSnapshotId": prev_snapshot_id,
+        "previousContentHash": prev_hash,
+        "previousGeneratedAt": previous_feed.get("generatedAt"),
+        "hasPreviousSnapshot": True,
+        "changed": bool(added or updated or removed or prev_hash != curr_hash),
+        "fullFeedUrl": FEED_FULL_URL,
+        "totalCount": len(curr_items),
+        "unchangedCount": unchanged_count,
+        "counts": {
+            "added": len(added),
+            "updated": len(updated),
+            "removed": len(removed),
+        },
+        "added": added,
+        "updated": updated,
+        "removed": removed,
     }
 
 
@@ -1244,6 +1439,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--jsonld", default=None)
     parser.add_argument("--feed-json", default=None)
     parser.add_argument("--feed-ndjson", default=None)
+    parser.add_argument("--feed-schema", default=None)
+    parser.add_argument("--feed-delta", default=None)
     parser.add_argument("--active-verifications", default=None)
     parser.add_argument(
         "--legacy-markdown",
@@ -1255,7 +1452,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None):
     global VALIDATION_DIR, ARCHIVE_DIR, README_PATH, JSONLD_PATH
-    global FEED_JSON_PATH, FEED_NDJSON_PATH, ACTIVE_VERIFICATIONS_PATH
+    global FEED_JSON_PATH, FEED_NDJSON_PATH, FEED_SCHEMA_PATH
+    global FEED_DELTA_PATH, ACTIVE_VERIFICATIONS_PATH
 
     args = parse_args([] if argv is None else argv)
     if args.validation_dir:
@@ -1272,27 +1470,44 @@ def main(argv: list[str] | None = None):
             FEED_JSON_PATH = os.path.join(out_dir, "credentials.feed.json")
         if not args.feed_ndjson and out_dir:
             FEED_NDJSON_PATH = os.path.join(out_dir, "credentials.ndjson")
+        if not args.feed_schema and out_dir:
+            FEED_SCHEMA_PATH = os.path.join(out_dir, "credentials.feed.schema.json")
+        if not args.feed_delta and out_dir:
+            FEED_DELTA_PATH = os.path.join(out_dir, "credentials.delta.json")
     if args.feed_json:
         FEED_JSON_PATH = args.feed_json
     if args.feed_ndjson:
         FEED_NDJSON_PATH = args.feed_ndjson
+    if args.feed_schema:
+        FEED_SCHEMA_PATH = args.feed_schema
+    if args.feed_delta:
+        FEED_DELTA_PATH = args.feed_delta
     if args.active_verifications:
         ACTIVE_VERIFICATIONS_PATH = args.active_verifications
 
     # Also align feed paths with JSONLD_PATH when tests patch generate_jsonld.JSONLD_PATH
     target_feed_json = FEED_JSON_PATH
     target_feed_ndjson = FEED_NDJSON_PATH
+    target_feed_schema = FEED_SCHEMA_PATH
+    target_feed_delta = FEED_DELTA_PATH
+    jsonld_dir = os.path.dirname(JSONLD_PATH) or "."
     if (
         JSONLD_PATH != "credentials.jsonld"
         and FEED_JSON_PATH == "credentials.feed.json"
     ):
-        target_feed_json = os.path.join(
-            os.path.dirname(JSONLD_PATH) or ".", "credentials.feed.json"
-        )
+        target_feed_json = os.path.join(jsonld_dir, "credentials.feed.json")
     if JSONLD_PATH != "credentials.jsonld" and FEED_NDJSON_PATH == "credentials.ndjson":
-        target_feed_ndjson = os.path.join(
-            os.path.dirname(JSONLD_PATH) or ".", "credentials.ndjson"
-        )
+        target_feed_ndjson = os.path.join(jsonld_dir, "credentials.ndjson")
+    if (
+        JSONLD_PATH != "credentials.jsonld"
+        and FEED_SCHEMA_PATH == "credentials.feed.schema.json"
+    ):
+        target_feed_schema = os.path.join(jsonld_dir, "credentials.feed.schema.json")
+    if (
+        JSONLD_PATH != "credentials.jsonld"
+        and FEED_DELTA_PATH == "credentials.delta.json"
+    ):
+        target_feed_delta = os.path.join(jsonld_dir, "credentials.delta.json")
 
     credentials = build_credentials(force_markdown=args.legacy_markdown)
 
@@ -1308,7 +1523,22 @@ def main(argv: list[str] | None = None):
         },
     }
 
-    feed_payload = build_compact_feed_payload(credentials)
+    previous_feed = _load_previous_feed_snapshot(target_feed_json)
+    previous_hash = None
+    if previous_feed is not None:
+        previous_hash = previous_feed.get("contentHash") or compute_feed_content_hash(
+            [
+                item
+                for item in previous_feed.get("credentials", [])
+                if isinstance(item, dict)
+            ]
+        )
+
+    feed_payload = build_compact_feed_payload(
+        credentials, previous_content_hash=previous_hash
+    )
+    schema_doc = build_feed_schema_document()
+    delta_payload = build_feed_delta_payload(feed_payload, previous_feed)
     ndjson_lines = [
         json.dumps(item, separators=(",", ":"), ensure_ascii=False)
         for item in feed_payload["credentials"]
@@ -1323,13 +1553,20 @@ def main(argv: list[str] | None = None):
         feed_payload, separators=(",", ":"), ensure_ascii=False
     )
     ndjson_serialized = "\n".join(ndjson_lines) + ("\n" if ndjson_lines else "")
+    schema_serialized = json.dumps(schema_doc, indent=2, ensure_ascii=False) + "\n"
+    delta_serialized = json.dumps(
+        delta_payload, separators=(",", ":"), ensure_ascii=False
+    )
 
     _atomic_write_text(JSONLD_PATH, jsonld_serialized)
     _atomic_write_text(target_feed_json, feed_json_serialized)
     _atomic_write_text(target_feed_ndjson, ndjson_serialized)
+    _atomic_write_text(target_feed_schema, schema_serialized)
+    _atomic_write_text(target_feed_delta, delta_serialized)
 
     print(
-        f"\n Successfully generated {JSONLD_PATH}, {target_feed_json}, and {target_feed_ndjson} "
+        f"\n Successfully generated {JSONLD_PATH}, {target_feed_json}, "
+        f"{target_feed_ndjson}, {target_feed_schema}, and {target_feed_delta} "
         f"with {len(credentials)} total credential(s)."
     )
     cleanup_readme(README_PATH)
