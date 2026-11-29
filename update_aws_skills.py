@@ -934,7 +934,12 @@ class AWSSkillsPipeline(PipelineBase):
         """Format single record for markdown table: (row_text, date)."""
 
         raw_date = record.get("issued_at")
-        if raw_date is None or str(raw_date).strip().lower() in ("", "none", "null", "n/a"):
+        if raw_date is None or str(raw_date).strip().lower() in (
+            "",
+            "none",
+            "null",
+            "n/a",
+        ):
             date_str = "null"
         else:
             date_str = str(raw_date).strip()
