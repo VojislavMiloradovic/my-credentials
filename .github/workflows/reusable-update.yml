@@ -32,7 +32,7 @@ on:
         required: false
         type: string
         description: 'JSON array of paths to stage (default: all standard artifacts)'
-        default: '["for_validation/", "archives/", "README.md", "credentials.jsonld", "credentials.feed.json", "credentials.ndjson", "llms.txt", "llms-full.txt", "validation_reports/", "retired_urls.json"]'
+        default: '["for_validation/", "archives/", "README.md", "credentials.jsonld", "credentials.feed.json", "credentials.ndjson", "credentials.feed.schema.json", "credentials.delta.json", "llms.txt", "llms-full.txt", "validation_reports/", "retired_urls.json"]'
 
 jobs:
   update-credentials:
@@ -161,7 +161,7 @@ jobs:
           rsync -aq --exclude='.git' --exclude='__pycache__' --exclude='.pytest_cache' \
             --exclude='.staging_*' --exclude='for_validation' --exclude='archives' --exclude='validation_reports' \
             --exclude='data/*.json' --exclude='data/*.mhtml*' --exclude='*.md' --exclude='credentials.jsonld' \
-            --exclude='credentials.feed.json' --exclude='credentials.ndjson' --exclude='llms.txt' --exclude='llms-full.txt' \
+            --exclude='credentials.feed.json' --exclude='credentials.ndjson' --exclude='credentials.feed.schema.json' --exclude='credentials.delta.json' --exclude='llms.txt' --exclude='llms-full.txt' \
             . "$TEST_WORKSPACE/"
           
           # Also copy test fixtures
@@ -195,7 +195,7 @@ jobs:
           }
           
           # 2. Required paths present (core artifacts that must always be staged)
-          REQUIRED_PATHS=("for_validation/" "archives/" "README.md" "credentials.jsonld" "credentials.feed.json" "credentials.ndjson" "llms.txt" "llms-full.txt")
+          REQUIRED_PATHS=("for_validation/" "archives/" "README.md" "credentials.jsonld" "credentials.feed.json" "credentials.ndjson" "credentials.feed.schema.json" "credentials.delta.json" "llms.txt" "llms-full.txt")
           for req in "${REQUIRED_PATHS[@]}"; do
             if ! echo "$ARTIFACT_PATHS" | jq -e --arg p "$req" 'index($p)' >/dev/null; then
               echo "❌ Required artifact path missing: $req"
