@@ -39,6 +39,8 @@ ROOT_STATIC_FILES = (
     "credentials.jsonld",
     "credentials.feed.json",
     "credentials.ndjson",
+    "credentials.feed.schema.json",
+    "credentials.delta.json",
     "llms.txt",
     "llms-full.txt",
 )
@@ -55,6 +57,8 @@ PROMOTE_ROOT_FILES = (
     "credentials.jsonld",
     "credentials.feed.json",
     "credentials.ndjson",
+    "credentials.feed.schema.json",
+    "credentials.delta.json",
     "llms.txt",
     "llms-full.txt",
     "retired_urls.json",
