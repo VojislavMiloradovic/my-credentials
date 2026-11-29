@@ -231,11 +231,13 @@ Showing latest 10 merged activities. View full data via [Platform Archive Index]
 
 ## Machine-Readable Structured Data & Feeds
 
-All structured machine outputs are generated directly from normalized L1 records (`for_validation/*.json`) and preserve stable `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` timestamps:
+All structured machine outputs are generated directly from normalized L1 records (`for_validation/*.json`) and preserve globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates with explicit `datePrecision` (`day | month | year | unknown`), retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
 - **[credentials.jsonld](./credentials.jsonld)** — Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` linked data for Semantic Web and JSON-LD consumers.
-- **[credentials.feed.json](./credentials.feed.json)** — Compact, minified single-file JSON feed with `countsByPlatform` and lean credential objects (omitting Schema.org `@context`/`@type` boilerplate) for token-efficient AI and programmatic ingestion.
-- **[credentials.ndjson](./credentials.ndjson)** — Newline-delimited JSON stream (one compact credential record per line) for streaming parsers, `jq`, RAG chunking, and incremental pipelines.
+- **[credentials.feed.json](./credentials.feed.json)** — Compact, minified single-file JSON feed (`schemaVersion: "1.0"`) with `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential objects (omitting Schema.org `@context`/`@type` boilerplate) for token-efficient AI and programmatic ingestion.
+- **[credentials.ndjson](./credentials.ndjson)** — Newline-delimited JSON stream (one compact credential record per line) for streaming parsers, `jq`, and RAG chunking.
+- **[credentials.feed.schema.json](./credentials.feed.schema.json)** — Published Draft-07 JSON Schema and explicit SemVer compatibility contract (additive optional fields preserve `1.x` compatibility; breaking changes bump the major `schemaVersion`).
+- **[credentials.delta.json](./credentials.delta.json)** — Incremental delta and changelog feed (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can check for changes without re-downloading the full compact feed.
 
 ## Other Profiles
 * [Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)
