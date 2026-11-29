@@ -644,3 +644,25 @@ Active Course,Digital course,Completed,100,-,"February 15, 2026","February 15, 2
         assert "[WARN]" not in row_text
         assert "Digital course" in row_text
         assert "Active Course" in row_text
+
+    def test_format_for_archive_with_null_date(self, temp_dir):
+        """Test format_for_archive preserves unknown dates as 'null' instead of inventing 2026-01-01."""
+        from update_aws_skills import AWSSkillsPipeline
+
+        pipeline = AWSSkillsPipeline()
+
+        record = {
+            "id": "aws-null-date",
+            "title": "Unknown Date Course",
+            "issued_at": None,
+            "verify_url": "https://example.com/null",
+            "issuer": "Amazon Web Services",
+            "type": "Digital course",
+            "retired": False,
+        }
+
+        row_text, date_str = pipeline.format_for_archive(record)
+
+        assert date_str == "null"
+        assert "2026-01-01" not in row_text
+        assert row_text.startswith("| null | [Unknown Date Course](https://example.com/null) |")
