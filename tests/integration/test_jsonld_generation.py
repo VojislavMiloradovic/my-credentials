@@ -16,8 +16,11 @@ from generate_jsonld import (
     MARKER_START,
     _infer_date_precision,
     build_compact_feed_payload,
+    build_feed_delta_payload,
+    build_feed_schema_document,
     clean_str,
     cleanup_readme,
+    compute_feed_content_hash,
     extract_table_data_rows,
     main,
     parse_archive_monoliths,
@@ -501,6 +504,26 @@ class TestJsonLdMain:
         assert credly_compact["sourceRecordId"] == "credly-abc-123"
         assert credly_compact["datePrecision"] == "day"
 
+        # Published schema and delta feed exist alongside credentials.feed.json
+        schema_path = temp_dir / "credentials.feed.schema.json"
+        delta_path = temp_dir / "credentials.delta.json"
+        assert schema_path.exists()
+        assert delta_path.exists()
+
+        import jsonschema
+
+        schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
+        jsonschema.validate(instance=feed_data, schema=schema_doc)
+        assert feed_data["snapshotId"].startswith("1.0:")
+        assert len(feed_data["contentHash"]) == 64
+        assert "compatibilityPolicy" in feed_data
+
+        delta_data = json.loads(delta_path.read_text(encoding="utf-8"))
+        assert delta_data["snapshotId"] == feed_data["snapshotId"]
+        assert delta_data["contentHash"] == feed_data["contentHash"]
+        assert delta_data["hasPreviousSnapshot"] is False
+        assert delta_data["counts"] == {"added": 3, "updated": 0, "removed": 0}
+
     def test_compact_feed_global_id_uniqueness_and_date_precision(self):
         """Compact feed IDs must be globally unique across cross-platform & same-platform duplicates."""
         creds = [
@@ -591,3 +614,85 @@ class TestJsonLdMain:
         }
         with pytest.raises(SystemExit):
             validate_feed_payload(bad_payload)
+
+    def test_feed_schema_snapshot_and_incremental_delta(self):
+        """Snapshot hashes stay deterministic and delta feed tracks added/updated/removed."""
+        import jsonschema
+
+        prev_creds = [
+            {
+                "platform": "credly",
+                "name": "Badge Keep",
+                "sourceRecordId": "keep-1",
+                "sourceHash": "h-keep",
+                "dateCreated": "2026-01-01",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "credly",
+                "name": "Badge Update",
+                "sourceRecordId": "upd-1",
+                "sourceHash": "h-upd-v1",
+                "dateCreated": "2026-02-01",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+            {
+                "platform": "credly",
+                "name": "Badge Remove",
+                "sourceRecordId": "rem-1",
+                "sourceHash": "h-rem",
+                "dateCreated": "2026-03-01",
+                "retrievedAt": "2026-11-01T00:00:00+00:00",
+            },
+        ]
+        prev_feed = build_compact_feed_payload(prev_creds)
+        schema_doc = build_feed_schema_document()
+        jsonschema.validate(instance=prev_feed, schema=schema_doc)
+
+        # Identical items produce identical contentHash even across calls
+        prev_feed_2 = build_compact_feed_payload(prev_creds)
+        assert prev_feed_2["contentHash"] == prev_feed["contentHash"]
+        assert prev_feed_2["snapshotId"] == prev_feed["snapshotId"]
+
+        no_change_delta = build_feed_delta_payload(prev_feed_2, prev_feed)
+        assert no_change_delta["changed"] is False
+        assert no_change_delta["unchangedCount"] == 3
+        assert no_change_delta["counts"] == {"added": 0, "updated": 0, "removed": 0}
+
+        curr_creds = [
+            prev_creds[0],
+            {
+                "platform": "credly",
+                "name": "Badge Update v2",
+                "sourceRecordId": "upd-1",
+                "sourceHash": "h-upd-v2",
+                "dateCreated": "2026-02-01",
+                "retrievedAt": "2026-11-02T00:00:00+00:00",
+            },
+            {
+                "platform": "aws-skills",
+                "name": "Badge Add",
+                "sourceRecordId": "add-1",
+                "sourceHash": "h-add",
+                "retrievedAt": "2026-11-02T00:00:00+00:00",
+            },
+        ]
+        curr_feed = build_compact_feed_payload(
+            curr_creds, previous_content_hash=prev_feed["contentHash"]
+        )
+        assert curr_feed["previousContentHash"] == prev_feed["contentHash"]
+        assert curr_feed["contentHash"] == compute_feed_content_hash(
+            curr_feed["credentials"]
+        )
+        jsonschema.validate(instance=curr_feed, schema=schema_doc)
+
+        delta = build_feed_delta_payload(curr_feed, prev_feed)
+        assert delta["hasPreviousSnapshot"] is True
+        assert delta["changed"] is True
+        assert delta["previousSnapshotId"] == prev_feed["snapshotId"]
+        assert delta["snapshotId"] == curr_feed["snapshotId"]
+        assert delta["unchangedCount"] == 1
+        assert delta["counts"] == {"added": 1, "updated": 1, "removed": 1}
+        assert [x["id"] for x in delta["added"]] == ["aws-skills:add-1"]
+        assert [x["id"] for x in delta["updated"]] == ["credly:upd-1"]
+        assert [x["id"] for x in delta["removed"]] == ["credly:rem-1"]
