@@ -112,8 +112,104 @@ class TestCredlyFetch:
         )
 
         badges = fetch_credly_external_badges(CREDLY_USER_ID)
+        assert badges is not None
         assert len(badges) == 1
         assert badges[0]["type"] == "Credly External Badge"
+
+    @responses.activate
+    def test_fetch_credly_external_badges_pagination(self):
+        base_url = (
+            f"https://www.credly.com/api/v1/users/{CREDLY_USER_ID}"
+            "/external_badges/open_badges/public"
+        )
+        page2_url = f"{base_url}?page=2"
+        page1 = {
+            "data": [
+                {
+                    "id": f"ext-{i:03d}",
+                    "external_badge": {
+                        "badge_name": f"External Cert {i}",
+                        "issuer_name": "External Org",
+                        "badge_url": f"https://external.org/cert/{i}",
+                        "issued_at_date": "2024-01-01",
+                    },
+                }
+                for i in range(1, 49)
+            ],
+            "metadata": {
+                "count": 48,
+                "current_page": 1,
+                "total_count": 52,
+                "total_pages": 2,
+                "per": 48,
+                "next_page_url": page2_url,
+            },
+        }
+        page2 = {
+            "data": [
+                {
+                    "id": f"ext-{i:03d}",
+                    "external_badge": {
+                        "badge_name": f"External Cert {i}",
+                        "issuer_name": "External Org",
+                        "badge_url": f"https://external.org/cert/{i}",
+                        "issued_at_date": "2024-02-01",
+                    },
+                }
+                for i in range(49, 53)
+            ],
+            "metadata": {
+                "count": 4,
+                "current_page": 2,
+                "total_count": 52,
+                "total_pages": 2,
+                "per": 48,
+                "next_page_url": None,
+            },
+        }
+        responses.add(responses.GET, base_url, json=page1, status=200)
+        responses.add(responses.GET, page2_url, json=page2, status=200)
+
+        badges = fetch_credly_external_badges(CREDLY_USER_ID)
+        assert badges is not None
+        assert len(badges) == 52
+        assert badges[-1]["id"] == "ext-052"
+        assert all(b["source"] == "external" for b in badges)
+
+    @responses.activate
+    def test_fetch_credly_external_badges_fails_closed_on_page2_error(self):
+        base_url = (
+            f"https://www.credly.com/api/v1/users/{CREDLY_USER_ID}"
+            "/external_badges/open_badges/public"
+        )
+        page2_url = f"{base_url}?page=2"
+        responses.add(
+            responses.GET,
+            base_url,
+            json={
+                "data": [
+                    {
+                        "id": "ext-001",
+                        "external_badge": {
+                            "badge_name": "External Cert 1",
+                            "issuer_name": "External Org",
+                            "badge_url": "https://external.org/cert/1",
+                            "issued_at_date": "2024-01-01",
+                        },
+                    }
+                ],
+                "metadata": {
+                    "current_page": 1,
+                    "total_pages": 2,
+                    "next_page_url": page2_url,
+                },
+            },
+            status=200,
+        )
+        responses.add(responses.GET, page2_url, status=500)
+
+        badges = fetch_credly_external_badges(CREDLY_USER_ID)
+        assert badges is None
 
     @responses.activate
     def test_fetch_credly_handles_api_failure(self, temp_dir):
