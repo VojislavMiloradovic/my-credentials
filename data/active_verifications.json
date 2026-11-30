@@ -293,6 +293,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xason-tomyh-fygyf-talac-vihul": {
+    "last_verified_at": "2026-11-30T17:24:01.418911+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xatug-relar-mycur-vopob-botyh": {
     "last_verified_at": "2026-11-27T11:29:10.675846+00:00",
     "http_status": 200,
@@ -611,6 +617,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xilyg-dogan-pekyp-dumef-vymol": {
+    "last_verified_at": "2026-11-30T17:24:00.917570+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/ximes-pimol-mokeh-medev-gyvag": {
     "last_verified_at": "2026-11-27T11:29:20.412032+00:00",
     "http_status": 200,
@@ -905,6 +917,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xugyn-gobut-cecym-vytyv-gokog": {
+    "last_verified_at": "2026-11-30T17:24:00.652531+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xuhas-pymif-cokik-lodar-hisod": {
     "last_verified_at": "2026-11-27T11:29:15.399828+00:00",
     "http_status": 200,
@@ -1007,6 +1025,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xybak-mimog-ryrug-tanyc-kunyp": {
+    "last_verified_at": "2026-11-30T17:24:00.402270+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xybis-susuc-mogys-mecil-fubab": {
     "last_verified_at": "2026-11-27T11:29:20.662615+00:00",
     "http_status": 200,
@@ -1027,6 +1051,12 @@
   },
   "https://badger.learning.sap.com/verify/xydor-gunor-sunem-kemog-necig": {
     "last_verified_at": "2026-11-27T11:29:08.671431+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xydub-rylot-pogis-micic-tarim": {
+    "last_verified_at": "2026-11-30T17:24:01.168192+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1223,8 +1253,26 @@
     "alive": false,
     "method": "HEAD"
   },
+  "https://courses.cognitiveclass.ai/certificates/3151076524ad4cde97921f9ed41b4fc6": {
+    "last_verified_at": "2026-11-30T17:24:00.951624+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://courses.cognitiveclass.ai/certificates/3b4b537ce2c44a2a85c183bc36a0d819": {
     "last_verified_at": "2026-11-27T11:29:36.034071+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://courses.cognitiveclass.ai/certificates/45e09c9e4f7b49e9a212cd0785aebd89": {
+    "last_verified_at": "2026-11-30T17:24:02.328538+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://courses.cognitiveclass.ai/certificates/58e665d40b514ea7a6db7c87aafad632": {
+    "last_verified_at": "2026-11-30T17:24:02.033353+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1249,6 +1297,18 @@
   },
   "https://courses.cognitiveclass.ai/certificates/cf55633b0a9f478cb1080b1129e10eef": {
     "last_verified_at": "2026-11-27T11:29:33.764840+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://courses.cognitiveclass.ai/certificates/d069677679cf47b3ab5702e24d18275d": {
+    "last_verified_at": "2026-11-30T17:24:01.782861+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://courses.cognitiveclass.ai/certificates/d1da445d12a4499581db4d087e023c7a": {
+    "last_verified_at": "2026-11-30T17:24:01.202236+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1283,8 +1343,20 @@
     "alive": false,
     "method": "HEAD"
   },
+  "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/1EBB80C496C2DDF1?sharingId=4883E92AA6332B3F": {
+    "last_verified_at": "2026-11-30T17:24:00.800910+00:00",
+    "http_status": 404,
+    "alive": false,
+    "method": "HEAD"
+  },
   "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/27BB90F5B956E0C8?sharingId": {
     "last_verified_at": "2026-11-27T11:32:56.699796+00:00",
+    "http_status": 404,
+    "alive": false,
+    "method": "HEAD"
+  },
+  "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/27BB90F5B956E0C8?sharingId=4883E92AA6332B3F": {
+    "last_verified_at": "2026-11-30T17:24:00.299663+00:00",
     "http_status": 404,
     "alive": false,
     "method": "HEAD"
@@ -1367,8 +1439,20 @@
     "alive": false,
     "method": "HEAD"
   },
+  "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/B7C5DF765FB52CEA?sharingId=4883E92AA6332B3F": {
+    "last_verified_at": "2026-11-30T17:24:00.550196+00:00",
+    "http_status": 404,
+    "alive": false,
+    "method": "HEAD"
+  },
   "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/CE7FBB459ADAB331?sharingId": {
     "last_verified_at": "2026-11-27T11:32:55.949012+00:00",
+    "http_status": 404,
+    "alive": false,
+    "method": "HEAD"
+  },
+  "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/CE7FBB459ADAB331?sharingId=4883E92AA6332B3F": {
+    "last_verified_at": "2026-11-30T17:24:01.051709+00:00",
     "http_status": 404,
     "alive": false,
     "method": "HEAD"
@@ -1387,6 +1471,12 @@
   },
   "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/DC86763A7069ABBF?sharingId": {
     "last_verified_at": "2026-11-27T11:32:55.697300+00:00",
+    "http_status": 404,
+    "alive": false,
+    "method": "HEAD"
+  },
+  "https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/DC86763A7069ABBF?sharingId=4883E92AA6332B3F": {
+    "last_verified_at": "2026-11-30T17:24:01.302049+00:00",
     "http_status": 404,
     "alive": false,
     "method": "HEAD"
@@ -7007,6 +7097,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/linked_in_profile": {
+    "last_verified_at": "2026-11-30T17:24:01.046132+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/public_url": {
+    "last_verified_at": "2026-11-30T17:24:00.545195+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credly.com/badges/92682534-5ad0-40d0-a597-85b17dfc51f1/linked_in_profile": {
     "last_verified_at": "2026-11-27T11:29:36.120519+00:00",
     "http_status": 200,
@@ -7579,6 +7681,18 @@
   },
   "https://www.credly.com/badges/a189c2dc-a907-43b0-802e-9448393045c0/public_url": {
     "last_verified_at": "2026-11-27T11:26:22.617029+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/linked_in_profile": {
+    "last_verified_at": "2026-11-30T17:24:01.547037+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/public_url": {
+    "last_verified_at": "2026-11-30T17:24:00.298627+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -9260,6 +9374,18 @@
   },
   "https://www.credly.com/badges/ca469b74-715c-4426-915e-a0b50da4cdd7/public_url": {
     "last_verified_at": "2026-11-27T11:26:35.394979+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/linked_in_profile": {
+    "last_verified_at": "2026-11-30T17:24:01.296784+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/public_url": {
+    "last_verified_at": "2026-11-30T17:24:00.795542+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
