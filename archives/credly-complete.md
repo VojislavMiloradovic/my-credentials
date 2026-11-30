@@ -1,17 +1,18 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 848 records.
+This document represents a unified, verifiable list of all 849 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-11-30T05:40:28.870909+00:00 -->
+<!-- retrieved_at: 2026-11-30T17:03:12.132572+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-11-30 | [Getting Started with Microservices with Istio and IBM Cloud Kubernetes Service](https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/public_url) | IBM | Credly Verified Badge |
 | 2026-11-29 | [Cloud DevOps](https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/public_url) | Intel | Credly Verified Badge |
 | 2026-11-29 | [Ethernet Fundamentals](https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/public_url) | Intel | Credly Verified Badge |
 | 2026-11-28 | [Get Started with Google AdMob](https://www.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) | Skillshop | Credly External Badge |
