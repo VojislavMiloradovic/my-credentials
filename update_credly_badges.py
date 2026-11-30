@@ -400,61 +400,142 @@ def fetch_credly_badges(username: str) -> list[dict] | None:
 
 
 def fetch_credly_external_badges(user_id: str) -> list[dict] | None:
-    """Fetches Credly's public external/open-badge records."""
-    url = f"https://www.credly.com/api/v1/users/{user_id}/external_badges/open_badges/public"
-    logging.getLogger("credly").info(
-        f"[SYNC] Fetching External Open Badges API endpoint: {url}"
+    """Fetches Credly's public external/open-badge records with pagination."""
+    base_url = (
+        f"https://www.credly.com/api/v1/users/{user_id}/external_badges/"
+        "open_badges/public"
     )
+    logger = logging.getLogger("credly")
+    logger.info(f"[SYNC] Fetching External Open Badges API endpoint: {base_url}")
 
-    try:
-        response = requests.get(url, headers=HEADERS, timeout=30)
-        response.raise_for_status()
-        payload = response.json()
-    except (requests.exceptions.RequestException, ValueError) as exc:
-        logging.getLogger("credly").error(
-            f"[FAIL] Exception occurred while requesting external Credly badges: {exc}"
-        )
-        return None
+    badges: list[dict] = []
+    seen_badge_ids: set[str] = set()
+    visited_urls: set[str] = set()
+    next_url: str | None = base_url
+    page = 1
+    max_pages = 100
+    expected_total: int | None = None
+    raw_seen_count = 0
 
-    records = payload.get("data", []) if isinstance(payload, dict) else []
-    badges = []
-    for item in records:
-        external = item.get("external_badge", {}) or {}
-        badge_id = str(item.get("id") or external.get("credly_record_id") or "").strip()
-        title = str(external.get("badge_name") or "Credly External Badge").strip()
-        issuer = str(external.get("issuer_name") or "External Issuer").strip()
-        verify_url = external.get("badge_url") or external.get("badge_id")
-        issued_at = external.get("issued_at_date") or external.get("issued_at")
-
-        raw_entry = {
-            "id": badge_id,
-            "title": title,
-            "name": title,
-            "issuer": issuer,
-            "issuer_name": issuer,
-            "issued_at": issued_at,
-            "issued_at_date": issued_at,
-            "date": issued_at,
-            "image_url": external.get("image_url"),
-            "verify_url": verify_url,
-            "url": verify_url,
-            "type": "Credly External Badge",
-            "verification_type": "Credly External Badge",
-            "skills": external.get("skills", []),
-        }
-        try:
-            badges.append(CredlyBadgeItemModel(**raw_entry).model_dump(mode="json"))
-        except ValidationError as exc:
-            logging.getLogger("credly").warning(
-                f"[WARN] Skipping invalid external Credly entry '{title}': {exc}"
+    while next_url and page <= max_pages:
+        if next_url in visited_urls:
+            logger.warning(
+                f"[WARN] Pagination loop detected for external Credly URL: {next_url}"
             )
+            break
+        visited_urls.add(next_url)
 
-    logging.getLogger("credly").info(
+        try:
+            response = requests.get(next_url, headers=HEADERS, timeout=30)
+            response.raise_for_status()
+            payload = response.json()
+        except (requests.exceptions.RequestException, ValueError) as exc:
+            logger.error(
+                "[FAIL] Exception occurred while requesting external Credly badges "
+                f"(page {page}): {exc}"
+            )
+            return None
+
+        if not isinstance(payload, dict):
+            logger.warning(
+                f"[WARN] Unexpected external Credly payload type on page {page}"
+            )
+            return None if page > 1 else []
+
+        records = payload.get("data", [])
+        if not isinstance(records, list):
+            records = []
+        if not records:
+            break
+
+        ids_before_page = len(seen_badge_ids)
+        raw_seen_count += len(records)
+
+        for item in records:
+            external = item.get("external_badge", {}) or {}
+            badge_id = str(
+                item.get("id") or external.get("credly_record_id") or ""
+            ).strip()
+            if badge_id and badge_id in seen_badge_ids:
+                continue
+            if badge_id:
+                seen_badge_ids.add(badge_id)
+
+            title = str(external.get("badge_name") or "Credly External Badge").strip()
+            issuer = str(external.get("issuer_name") or "External Issuer").strip()
+            verify_url = external.get("badge_url") or external.get("badge_id")
+            issued_at = external.get("issued_at_date") or external.get("issued_at")
+
+            raw_entry = {
+                "id": badge_id,
+                "title": title,
+                "name": title,
+                "issuer": issuer,
+                "issuer_name": issuer,
+                "issued_at": issued_at,
+                "issued_at_date": issued_at,
+                "date": issued_at,
+                "image_url": external.get("image_url"),
+                "verify_url": verify_url,
+                "url": verify_url,
+                "type": "Credly External Badge",
+                "verification_type": "Credly External Badge",
+                "skills": external.get("skills", []),
+            }
+            try:
+                validated = CredlyBadgeItemModel(**raw_entry)
+                item_dict = validated.model_dump(mode="json")
+                item_dict["source"] = "external"
+                badges.append(item_dict)
+            except ValidationError as exc:
+                logger.warning(
+                    f"[WARN] Skipping invalid external Credly entry '{title}': {exc}"
+                )
+
+        metadata = payload.get("metadata", {})
+        if not isinstance(metadata, dict):
+            metadata = {}
+
+        if expected_total is None and isinstance(metadata.get("total_count"), int):
+            expected_total = metadata["total_count"]
+
+        candidate_next = metadata.get("next_page_url")
+        if isinstance(candidate_next, str) and candidate_next.strip():
+            next_url = candidate_next.strip()
+        else:
+            total_pages = metadata.get("total_pages")
+            current_page = metadata.get("current_page") or page
+            next_page_num = metadata.get("next_page")
+            if isinstance(next_page_num, int) and next_page_num > page:
+                next_url = f"{base_url}?page={next_page_num}"
+            elif isinstance(total_pages, int) and current_page < total_pages:
+                next_url = f"{base_url}?page={current_page + 1}"
+            else:
+                next_url = None
+
+        if next_url and len(seen_badge_ids) == ids_before_page and page > 1:
+            logger.warning(
+                "[WARN] External Credly API returned no new badge IDs; "
+                "stopping pagination."
+            )
+            break
+
+        page += 1
+
+    if page > max_pages and next_url:
+        logger.warning(
+            f"[WARN] External Credly pagination reached cap ({max_pages} pages)."
+        )
+
+    if expected_total is not None and raw_seen_count < expected_total:
+        logger.warning(
+            f"[WARN] External Credly API total_count={expected_total}, "
+            f"but fetched {raw_seen_count} record(s)."
+        )
+
+    logger.info(
         f"[OK] Successfully fetched {len(badges)} external open badges from Credly API."
     )
-    # Add source field for stream filtering
-    for b in badges:
-        b["source"] = "external"
     return badges
 
 
