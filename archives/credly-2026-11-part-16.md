@@ -1,8 +1,8 @@
 ---
 archive_platform: Credly Verified Credentials
-chunk_part: 16 of 16
-date_range: 2026-11-04 to 2026-11-30
-total_entries: 50
+chunk_part: 16 of 17
+date_range: 2026-10-28 to 2026-11-26
+total_entries: 55
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-11-part-16.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -11,19 +11,10 @@ artifacts: complete, index
 
 # Credly Verified Credentials -- Part 16
 
-> **Navigation:** Prev: [credly-2026-11-part-15.md](./credly-2026-11-part-15.md) | [Index](./credly-index.md) | Next: None | [Complete Archive](./credly-complete.md)
+> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-11-part-17.md](./credly-2026-11-part-17.md) | [Complete Archive](./credly-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-11-30 | [Getting Started with Microservices with Istio and IBM Cloud Kubernetes Service](https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/public_url) | IBM | Credly Verified Badge |
-| 2026-11-29 | [Cloud DevOps](https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/public_url) | Intel | Credly Verified Badge |
-| 2026-11-29 | [Ethernet Fundamentals](https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/public_url) | Intel | Credly Verified Badge |
-| 2026-11-28 | [Get Started with Google AdMob](https://www.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) | Skillshop | Credly External Badge |
-| 2026-11-28 | [Optimize Google Ad Manager to Meet Objectives](https://www.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf) | Skillshop | Credly External Badge |
-| 2026-11-27 | [Drive Advertising Revenue with Google Ad Manager](https://www.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4) | Skillshop | Credly External Badge |
-| 2026-11-27 | [Grow Your Monetization with Google Ad Manager](https://www.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) | Skillshop | Credly External Badge |
-| 2026-11-27 | [Search Ads 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) | Skillshop | Credly External Badge |
-| 2026-11-26 | [Campaign manager 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/ab09b555-47f4-4d26-9197-e1c6e2113de6) | Skillshop | Credly External Badge |
 | 2026-11-26 | [Display & Video 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/22d872d3-a573-4ca0-b4d4-02aab9193c4a) | Skillshop | Credly External Badge |
 | 2026-11-26 | [Google Ads Video Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/25cff18e-4dc3-4d65-aaf5-335992a6d29b) | Skillshop | Credly External Badge |
 | 2026-11-26 | [Google Analytics Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/3bf1b44f-8517-4b7d-a69b-19ee58b0d370) | Skillshop | Credly External Badge |
@@ -65,7 +56,21 @@ artifacts: complete, index
 | 2026-11-04 | [Automate Identity Security with Workflows](https://www.credly.com/badges/e3f88afb-4313-41b3-b1b5-2051ba3e662e/public_url) | Okta | Credly Verified Badge |
 | 2026-11-04 | [Automate User Lifecycle Management with Workflows](https://www.credly.com/badges/08cb9221-e675-411c-9d0c-347d9ac42ad0/public_url) | Okta | Credly Verified Badge |
 | 2026-11-04 | [Evaluate the Business Impact of Phishing Resistance](https://www.credly.com/badges/62891241-bcce-4ffe-9448-42d910989ee0/public_url) | Okta | Credly Verified Badge |
+| 2026-11-04 | [Kong Insomnia for Developers](https://www.credly.com/badges/6cd29a72-4308-4e34-a4f6-48af1417eb01/public_url) | Kong | Credly Verified Badge |
+| 2026-11-04 | [Secure Enterprise AI Tools with Okta Agent Gateway](https://www.credly.com/badges/be836220-589c-4f7e-8056-7bb603f39aa2/public_url) | Okta | Credly Verified Badge |
+| 2026-11-04 | [Secure Multi-Agent Workflows with Okta Agent to Agent](https://www.credly.com/badges/f93fc711-e173-4f7f-9d6c-da1833dc8ec2/public_url) | Okta | Credly Verified Badge |
+| 2026-11-04 | [Workflows](https://www.credly.com/badges/3d20176d-d805-49f0-97b9-b288376231c1/public_url) | Okta | Credly Verified Badge |
+| 2026-11-02 | [Build Your Own Chatbot - Level 1](https://www.credly.com/badges/1275ae4d-5bdd-45c3-bdc5-4eef7b2ae86f/public_url) | IBM | Credly Verified Badge |
+| 2026-11-02 | [Data Science Foundations - Level 1](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/public_url) | IBM | Credly Verified Badge |
+| 2026-10-31 | [Microsoft Applied Skills: Enhance agents with autonomous capabilities](https://learn.microsoft.com/api/credentials/share/en-us/VojislavMiloradovic/A2805BBD40427267?sharingId=4883E92AA6332B3F) | Microsoft | Credly External Badge |
+| 2026-10-30 | [AWS Knowledge: Amazon Connect Reporting & Analytics - Training Badge](https://www.credly.com/badges/95f30003-6293-417a-89d3-8b2f8c8db025/public_url) | Amazon Web Services Training and Certification | Credly Verified Badge |
+| 2026-10-28 | [Discover and Register AI Agents](https://www.credly.com/badges/cb8dd3b8-f179-45bc-b1b5-729751855746/public_url) | Okta | Credly Verified Badge |
+| 2026-10-28 | [Identity Governance](https://www.credly.com/badges/d7edb0d7-1935-4389-87dc-39b5f395f23e/public_url) | Okta | Credly Verified Badge |
+| 2026-10-28 | [Identity Governance Access Certifications](https://www.credly.com/badges/33ce5fd1-570d-42ff-bea6-32d007088ab1/public_url) | Okta | Credly Verified Badge |
+| 2026-10-28 | [Identity Governance Entitlement Management](https://www.credly.com/badges/e73184e8-22d6-4175-ab5d-3d53bbfb4a04/public_url) | Okta | Credly Verified Badge |
+| 2026-10-28 | [Manage AI Agents Access to Resources](https://www.credly.com/badges/656a7c48-79f9-40ec-9e10-9078ace2e722/public_url) | Okta | Credly Verified Badge |
+| 2026-10-28 | [Streamline Identity Governance with Workflows](https://www.credly.com/badges/984861ae-3ade-45cf-bf5b-b7a99316dab6/public_url) | Okta | Credly Verified Badge |
 
 ---
-> **Navigation:** Prev: [credly-2026-11-part-15.md](./credly-2026-11-part-15.md) | [Index](./credly-index.md) | Next: None
+> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-11-part-17.md](./credly-2026-11-part-17.md)
 

@@ -1,23 +1,23 @@
 # Vojislav Miloradovic - Machine-Readable Credentials Archive
 
-> **Last Generated:** 2026-11-30 17:03 UTC
+> **Last Generated:** 2026-11-30 17:18 UTC
 > Curated, structured, and token-optimized record of professional certifications, badges, and learning achievements across Microsoft Learn, AWS, Google Cloud, Credly, LinkedIn, and Google Developer.
 
 ## Portfolio Overview & Total Counts
 - **Microsoft Learn**: 38,003 completed units | 5,094 total achievements | 6,386,475 XP
 - **Google Cloud Skills**: 445 badges
 - **AWS Skill Builder**: 1,247 completed courses/activities
-- **Credly**: 849 credentials
+- **Credly**: 859 credentials
 - **LinkedIn**: 2,165 certifications & learning courses
 - **Google Developer**: 172 milestone badges | 1,763 codelabs & activities
 
 ## Domain Focus & Skill Taxonomy
-Dynamic classification of ~11,588 parsed portfolio achievements across 5 primary tech domains:
+Dynamic classification of ~11,598 parsed portfolio achievements across 5 primary tech domains:
 
-- **[AI]  AI, Machine Learning & Data**: 3,788 achievements (32.7%)
-- ** DevOps, Security & Governance**: 1,260 achievements (10.9%)
-- ** Cloud & Infrastructure**: 1,913 achievements (16.5%)
-- **[Dev]  App Engineering & Software Development**: 1,405 achievements (12.1%)
+- **[AI]  AI, Machine Learning & Data**: 3,793 achievements (32.7%)
+- ** DevOps, Security & Governance**: 1,262 achievements (10.9%)
+- ** Cloud & Infrastructure**: 1,914 achievements (16.5%)
+- **[Dev]  App Engineering & Software Development**: 1,407 achievements (12.1%)
 - **[Biz]  Enterprise & Professional Development**: 3,222 achievements (27.8%)
 
 ## Platform Master Indexes
@@ -34,7 +34,7 @@ Use these index files to navigate chunked historical records without exceeding c
 For tools with large context windows, complete datasets are available:
 
 - [Aws Skills Complete](./archives/aws-skills-complete.md) (218.37 KB, 59,142 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-complete.md
-- [Credly Complete](./archives/credly-complete.md) (147.24 KB, 55,543 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-complete.md
+- [Credly Complete](./archives/credly-complete.md) (149.93 KB, 56,377 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-complete.md
 - [Google Developer Complete](./archives/google-developer-complete.md) (344.57 KB, 88,064 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-complete.md
 - [Google Skills Complete](./archives/google-skills-complete.md) (85.28 KB, 28,781 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-complete.md
 - [Linkedin Certifications Complete](./archives/linkedin-certifications-complete.md) (428.86 KB, 150,209 tokens) Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-complete.md
@@ -43,11 +43,11 @@ For tools with large context windows, complete datasets are available:
 ## JSON-LD Structured Data & Compact Machine Feeds
 Generated directly from normalized L1 records (`for_validation/*.json`) with globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates + `datePrecision` (`day | month | year | unknown`), retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
-- **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`13925.64 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.jsonld
-- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`9071.24 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.json
-- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`9070.03 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.ndjson
+- **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`13943.18 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.jsonld
+- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`9083.57 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.json
+- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`9082.36 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.ndjson
 - **Feed JSON Schema & Compatibility Contract (`credentials.feed.schema.json`)**: Versioned Draft-07 JSON Schema and explicit SemVer compatibility policy (additive optional fields keep `1.x`; breaking changes bump major version). File: [credentials.feed.schema.json](./credentials.feed.schema.json) (`5.58 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.schema.json
-- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`914.81 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.delta.json
+- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`927.14 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.delta.json
 
 ---
 *Generated automatically from live archive data. See [GitHub Actions](https://github.com/VojislavMiloradovic/my-credentials/actions) for build logs.*
