@@ -15,19 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-11 | **AWS Knowledge: Mainframe Modernization Foundations - Training Badge** | Amazon Web Services (AWS) | [Verify Record](https://www.credly.com/badges/0459da93-1592-4f69-91c5-37d3b2ab08e0/linked_in_profile) |
-| 2026-11 | **Exploring Company Administration Settings in new Concur Travel** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavab-dikip-hered-ricem-memep) |
-| 2026-11 | **Exploring User Administration Settings in new Concur Travel** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xibot-kifyp-nyluh-cibys-gafas) |
-| 2026-11 | **Exploring Travel Administration and Data Retention Features in new Concur Travel** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xapyn-fanik-podur-karul-kubet) |
-| 2026-11 | **Managing Travel Policy Features in new Concur Travel** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xylab-lopyc-ticen-lebol-habac) |
-| 2026-11 | **Arcade Voyage: Python Apps & Data Analytics** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29481815?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Arcade Adventure: Cloud Infrastructure & App Scale** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29487123?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-11 | **Preparing for Next-Gen SAP Ariba Implementation** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesad-dikes-vepem-sedik-cosis) |
-| 2026-11 | **Configuring Data Management and Extensibility in Next-Gen SAP Ariba** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepof-pireb-forub-mupob-silal) |
-| 2026-11 | **Realizing Next-Gen SAP Ariba: Integration and Architecture Decisions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvyh-hasub-topob-nulin-rocum) |
-| 2026-11 | **Deploying Next-Gen SAP Ariba: AI Capabilities, Transition Planning, and Licensing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelom-gimef-pesyg-gyvud-tebys) |
-| 2026-11 | **JavaScript Essentials 1** | Cisco | [Verify Record](https://www.credly.com/badges/0a45cc34-3f5f-4ab2-97f3-8120faf6774f/linked_in_profile) |
-| 2026-11 | **Getting Started with Terraform on SAP BTP - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivyg-hekif-nimed-casif-vohis) |
 | 2026-11 | **Exploring AI Capabilities in SAP LeanIX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xylyc-sydot-pimif-lumyt-vabyv) |
 | 2026-11 | **Driving Agentic Enterprise Architecture Leveraging the SAP LeanIX MCP Server** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiric-garac-nudyd-tybin-nafog) |
 | 2026-11 | **Governing AI with SAP LeanIX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xahyg-vymut-mylak-pifot-pynoh) |
@@ -68,6 +55,19 @@ artifacts: complete, index
 | 2026-11 | **Sourcing in SAP S4HANA - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xusas-cocen-pefug-rymid-fotap) |
 | 2026-11 | **Exploring Operational Procurement in SAP S/4HANA - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelid-dinas-tokef-nicyk-licir) |
 | 2026-11 | **Cilium cert-manager** | Isovalent | [Verify Record](https://www.credly.com/badges/6e26f822-df42-40b7-8a7c-9a1def7e9124/linked_in_profile) |
+| 2026-11 | **Consumption-based Planning and Forecasting in SAP Cloud ERP - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xekoh-pymyp-nacyl-cimim-hyfyf) |
+| 2026-11 | **Exploring Cross-Functional Customizing in SAP S/4HANA Cloud Private Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xycyb-lesup-varyb-bylur-binid) |
+| 2026-11 | **SAP S/4HANA Contract Management - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamib-sumop-vulyb-cupec-hetov) |
+| 2026-11 | **Analyzing Manufacturing Data in SAP Digital Manufacturing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xugyb-mahyt-tovim-kylig-pogus) |
+| 2026-11 | **AWS Knowledge: Media & Entertainment Content Production Foundations - Training Badge** | Amazon Web Services (AWS) | [Verify Record](https://www.credly.com/badges/a251d4bc-b116-48a1-af17-032e78d3d939/linked_in_profile) |
+| 2026-11 | **Executing Processes for Discrete Industries in SAP Digital Manufacturing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoloc-nirop-mycut-bysys-symum) |
+| 2026-11 | **Executing Processes for Process Industries in SAP Digital Manufacturing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xebil-tylev-boref-malyd-rovol) |
+| 2026-11 | **Configuring SAP Digital Manufacturing for Execution: Basic Data and Configuration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xafen-kanet-beciv-virom-duhin) |
+| 2026-11 | **Exploring Customization in SAP Digital Manufacturing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xunop-rycul-necum-gided-pokyr) |
+| 2026-11 | **Endpoint Security** | Cisco | [Verify Record](https://www.credly.com/badges/469763de-eaf6-4bd8-8808-726f866f80d4/linked_in_profile) |
+| 2026-11 | **Configuring Machine Integration in SAP Digital Manufacturing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xagem-vedum-cumak-komiv-gypuc) |
+| 2026-11 | **Executing Production Processes in the S.Factory - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelov-pavav-nybir-hodad-tagup) |
+| 2026-11 | **Discovering the Basics of SAP Global Trade Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocut-bigac-dycor-gefog-sysaf) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-11-part-47.md](./linkedin-certifications-2026-11-part-47.md)

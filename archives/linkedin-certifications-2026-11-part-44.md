@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 44 of 47
 date_range: 2026-11 to 2026-11
-total_entries: 55
+total_entries: 54
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-11-part-44.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,20 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-11 | **SAP Ariba Contracts Overview - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigyk-nanit-kidop-roham-masit) |
-| 2026-11 | **Contract Workspace Creation - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocuc-redif-volim-dakap-nopit) |
-| 2026-11 | **Contract Amendments - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiner-cerut-fadus-cyvef-balec) |
-| 2026-11 | **Managing the Clause Library - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xufyk-hukyl-hemas-gimuv-cubyb) |
-| 2026-11 | **SAP Ariba Running Reports - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xypuf-lypuh-monev-bifas-terup) |
-| 2026-11 | **Managing Project Templates - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabyr-sybyg-fipod-cyfed-telel) |
-| 2026-11 | **Administering Contract Workspace Templates in SAP Ariba Contracts** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyfen-kosit-gifod-fokip-namob) |
-| 2026-11 | **Configuring a New Realm in the SAP Source to Contract Suite - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuded-gosav-lefip-pufeh-ryluv) |
-| 2026-11 | **Uploading Legacy Contracts in SAP Ariba Contracts** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybob-hosug-biryr-ravob-sopun) |
-| 2026-11 | **Robots are coming! Build IoT apps with Watson AI, Swift, and Node-RED** | IBM | [Verify Record](https://www.credly.com/badges/c583539f-5469-47aa-b0ef-d6596b2264be/linked_in_profile) |
-| 2026-11 | **NoSQL and DBaaS 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/7f785006dbfb4c4f964f569df77cd467) |
-| 2026-11 | **Foundations of Operationalizing MITRE ATT&CK v19** | AttackIQ | [Verify Record](https://www.credly.com/badges/1245c60e-42b0-4fdc-ad0d-ecde9d536533/linked_in_profile) |
-| 2026-11 | **Machine Learning - Dimensionality Reduction** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/d6c5db3bcb82493cbf1168189ccf8135) |
-| 2026-11 | **Machine Learning with R - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/361457ce-ff68-4bc2-8e6d-91471a2e9766/linked_in_profile) |
 | 2026-11 | **Onboarding Customers to SAP Integrated Product Development on SAP BTP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xenyl-ciher-bocuf-rosud-pepim) |
 | 2026-11 | **Gaining insights into SAP's Product Lifecycle Management Strategy** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xonep-nevof-verak-tigyv-hecer) |
 | 2026-11 | **Exploring Roles and Authorizations in SAP Integrated Product Development** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhas-pymif-cokik-lodar-hisod) |
@@ -70,6 +56,19 @@ artifacts: complete, index
 | 2026-11 | **Performing Quality Management in Production** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoluc-hynug-gekas-risum-sydeb) |
 | 2026-11 | **Performing Quality Management in Production using inspection points and samples** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xylak-hecat-povup-nasef-rihuk) |
 | 2026-11 | **Positioning SAP Taulia Working Capital Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelev-cunih-ferok-tucak-rahyb) |
+| 2026-11 | **Google Ads Video Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/25cff18e-4dc3-4d65-aaf5-335992a6d29b) |
+| 2026-11 | **Campaign manager 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/ab09b555-47f4-4d26-9197-e1c6e2113de6) |
+| 2026-11 | **Display & Video 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/22d872d3-a573-4ca0-b4d4-02aab9193c4a) |
+| 2026-11 | **Google Analytics Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/3bf1b44f-8517-4b7d-a69b-19ee58b0d370) |
+| 2026-11 | **Mastering SAP Customer Identity and Access Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xupir-hicem-focis-rymos-retuf) |
+| 2026-11 | **Mastering SAP Customer Data Cloud Authentication Methods** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvov-cufol-mypim-puhag-hivul) |
+| 2026-11 | **Getting Started with SAP Enterprise Consent and Preference** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xomem-savar-tubah-nydyl-carah) |
+| 2026-11 | **Developing with SAP Customer Identity and Access Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohoc-pegik-cutun-perib-bados) |
+| 2026-11 | **Positioning Solutions for Planning in SAP Supply Chain Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyron-fylib-nutin-vorer-deryg) |
+| 2026-11 | **Search Ads 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) |
+| 2026-11 | **Grow Your Monetization with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) |
+| 2026-11 | **Drive Advertising Revenue with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4) |
+| 2026-11 | **Optimize Google Ad Manager to Meet Objectives** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-11-part-43.md](./linkedin-certifications-2026-11-part-43.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md)

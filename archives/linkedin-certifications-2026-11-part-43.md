@@ -15,19 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-11 | **Google Ads Video Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/25cff18e-4dc3-4d65-aaf5-335992a6d29b) |
-| 2026-11 | **Campaign manager 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/ab09b555-47f4-4d26-9197-e1c6e2113de6) |
-| 2026-11 | **Display & Video 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/22d872d3-a573-4ca0-b4d4-02aab9193c4a) |
-| 2026-11 | **Google Analytics Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/3bf1b44f-8517-4b7d-a69b-19ee58b0d370) |
-| 2026-11 | **Mastering SAP Customer Identity and Access Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xupir-hicem-focis-rymos-retuf) |
-| 2026-11 | **Mastering SAP Customer Data Cloud Authentication Methods** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvov-cufol-mypim-puhag-hivul) |
-| 2026-11 | **Getting Started with SAP Enterprise Consent and Preference** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xomem-savar-tubah-nydyl-carah) |
-| 2026-11 | **Developing with SAP Customer Identity and Access Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohoc-pegik-cutun-perib-bados) |
-| 2026-11 | **Positioning Solutions for Planning in SAP Supply Chain Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyron-fylib-nutin-vorer-deryg) |
-| 2026-11 | **Search Ads 360 Certification (2026)** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) |
-| 2026-11 | **Grow Your Monetization with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) |
-| 2026-11 | **Drive Advertising Revenue with Google Ad Manager** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/168c1ccd-1d66-436b-8bda-55a7b34a11b4) |
-| 2026-11 | **Optimize Google Ad Manager to Meet Objectives** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/427ae06a-65ad-4355-aca8-c9894e97e4bf) |
 | 2026-11 | **Explaining the Basics of Overhead Cost Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyreh-vesub-vegoh-tanyh-dorep) |
 | 2026-11 | **Explaining Cost Center Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuter-pydov-vonam-tisir-secip) |
 | 2026-11 | **Explaining Project Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig) |
@@ -40,6 +27,19 @@ artifacts: complete, index
 | 2026-11 | **Exploring Procurement Processes in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xarur-larug-luceg-nynyn-rofer) |
 | 2026-11 | **Exploring Sales** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavam-cefid-vidup-fomir-gehig) |
 | 2026-11 | **Implementing SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xerok-bokig-fisem-hybev-vamyd) |
+| 2026-11 | **Cloud DevOps** | Intel | [Verify Record](https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/linked_in_profile) |
+| 2026-11 | **Ethernet Fundamentals** | Intel | [Verify Record](https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/linked_in_profile) |
+| 2026-11 | **Implementing Document Management in SAP S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybak-mimog-ryrug-tanyc-kunyp) |
+| 2026-11 | **Explaining Master Data in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xugyn-gobut-cecym-vytyv-gokog) |
+| 2026-11 | **Explaining End-to-End Processes in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xilyg-dogan-pekyp-dumef-vymol) |
+| 2026-11 | **Explaining Customer Payments in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xydub-rylot-pogis-micic-tarim) |
+| 2026-11 | **Explaining Closing Activities in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xason-tomyh-fygyf-talac-vihul) |
+| 2026-11 | **Getting started with MySQL command line** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/3151076524ad4cde97921f9ed41b4fc6) |
+| 2026-11 | **Create Your Own ChatGPT-like Website with Open Source LLMs** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/d1da445d12a4499581db4d087e023c7a) |
+| 2026-11 | **Predictions: Regression for Car Mileage and Diamond Price** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/d069677679cf47b3ab5702e24d18275d) |
+| 2026-11 | **Customer Clustering with KMeans to Boost Business Strategy** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/58e665d40b514ea7a6db7c87aafad632) |
+| 2026-11 | **Introduction to Cognos Analytics** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/45e09c9e4f7b49e9a212cd0785aebd89) |
+| 2026-11 | **Getting Started with Microservices with Istio and IBM Cloud Kubernetes Service** | IBM | [Verify Record](https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/linked_in_profile) |
 | 2026-10 | **Store, Process, and Manage Data on Google Cloud - Command Line Skill Badge** | Google | [Verify Record](https://www.credly.com/badges/2a078194-1314-4aa9-8bf7-4cd16dfba18c/linked_in_profile) |
 | 2026-10 | **Google Cloud VMware Engine Fundamentals** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28588789?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-10 | **AI Efficiencies and Governance** | IBM | [Verify Record](https://www.credly.com/badges/ce9972ff-0858-463a-82b5-1dc3d2913242/linked_in_profile) |
