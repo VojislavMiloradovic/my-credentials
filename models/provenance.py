@@ -7,6 +7,7 @@ Provides standardized provenance tracking across all credential platforms.
 from datetime import UTC, datetime
 from enum import Enum
 from typing import Any
+from urllib.parse import urlparse
 
 from pydantic import BaseModel, Field, model_validator
 
@@ -49,19 +50,60 @@ class RetrievalMethod(str, Enum):
     UNKNOWN = "unknown"
 
 
-_CREDENTIAL_ASSERTION_PATTERNS = (
-    "credly.com/badges/",
-    "badger.learning.sap.com/verify/",
-    "verify.skilljar.com/",
-    "credential.net/",
-    "api.accredible.com/",
-    "courses.cognitiveclass.ai/certificates/",
-    "skillshop.exceedlms.com/student/award/",
-    "courses.academy.tigera.io/certificates/",
-    "learn.opswatacademy.com/certificate/",
-    "learn.nvidia.com/certificates",
-    "catalog-education.oracle.com/",
+_CREDENTIAL_ASSERTION_RULES: tuple[tuple[str, str | None], ...] = (
+    ("credly.com", "/badges/"),
+    ("badger.learning.sap.com", "/verify/"),
+    ("verify.skilljar.com", None),
+    ("credential.net", None),
+    ("api.accredible.com", None),
+    ("courses.cognitiveclass.ai", "/certificates/"),
+    ("skillshop.exceedlms.com", "/student/award/"),
+    ("courses.academy.tigera.io", "/certificates/"),
+    ("learn.opswatacademy.com", "/certificate/"),
+    ("learn.nvidia.com", "/certificates"),
+    ("catalog-education.oracle.com", None),
 )
+
+_GOOGLE_SKILLS_DOMAINS: tuple[str, ...] = (
+    "skills.google",
+    "cloudskillsboost.google",
+)
+
+_GOOGLE_DEV_CATALOG_DOMAINS: tuple[str, ...] = (
+    "codelabs.developers.google.com",
+    "developers.home.google.com",
+    "web.dev",
+    "developer.android.com",
+    "firebase.google.com",
+)
+
+
+def _parse_http_url(raw_url: str) -> tuple[str, str]:
+    """Return normalized (hostname, path) for http/https URLs, else ('', '')."""
+    try:
+        parsed = urlparse(raw_url)
+    except ValueError:
+        return "", ""
+    if parsed.scheme.lower() not in ("http", "https"):
+        return "", ""
+    host = (parsed.hostname or "").lower()
+    path = (parsed.path or "").lower()
+    if not host:
+        return "", ""
+    return host, path
+
+
+def _host_matches(host: str, domain: str) -> bool:
+    """Return True if host is an exact match or subdomain of domain."""
+    return bool(host) and (host == domain or host.endswith(f".{domain}"))
+
+
+def _is_linkedin_learning_certificate_url(raw_url: str) -> bool:
+    """Return True when raw_url points to a LinkedIn Learning certificate path."""
+    host, path = _parse_http_url(raw_url)
+    return _host_matches(host, "linkedin.com") and path.startswith(
+        "/learning/certificates/"
+    )
 
 
 def classify_verification_url_kind(
@@ -76,51 +118,58 @@ def classify_verification_url_kind(
 
     u = raw_url.lower()
     p = (platform_key or "").strip().lower()
+    host, path = _parse_http_url(raw_url)
 
-    # 1. Explicit per-credential assertion endpoints
-    if any(pattern in u for pattern in _CREDENTIAL_ASSERTION_PATTERNS):
-        return VerificationUrlKind.CREDENTIAL_ASSERTION
-    if ("skills.google/" in u or "cloudskillsboost.google/" in u) and "/badges/" in u:
-        return VerificationUrlKind.CREDENTIAL_ASSERTION
-    if "learn.microsoft.com/" in u and (
-        "/api/credentials/" in u or "/credentials/" in u
-    ):
-        return VerificationUrlKind.CREDENTIAL_ASSERTION
+    if host:
+        # 1. Explicit per-credential assertion endpoints
+        for domain, path_prefix in _CREDENTIAL_ASSERTION_RULES:
+            if _host_matches(host, domain) and (
+                path_prefix is None or path.startswith(path_prefix)
+            ):
+                return VerificationUrlKind.CREDENTIAL_ASSERTION
+        if (
+            any(_host_matches(host, d) for d in _GOOGLE_SKILLS_DOMAINS)
+            and "/badges/" in path
+        ):
+            return VerificationUrlKind.CREDENTIAL_ASSERTION
+        if _host_matches(host, "learn.microsoft.com") and (
+            "/api/credentials/" in path or "/credentials/" in path
+        ):
+            return VerificationUrlKind.CREDENTIAL_ASSERTION
 
-    # 2. Explicit profile pages
-    if "skillsprofile.skillbuilder.aws/user/" in u:
-        return VerificationUrlKind.PROFILE_PAGE
-    if "learn.microsoft.com/" in u and "/users/" in u:
-        return VerificationUrlKind.PROFILE_PAGE
-    if "g.dev/" in u or "developers.google.com/profile/" in u:
-        return VerificationUrlKind.PROFILE_PAGE
-    if "credly.com/users/" in u:
-        return VerificationUrlKind.PROFILE_PAGE
-    if "skillshop.exceedlms.com/profiles/" in u:
-        return VerificationUrlKind.PROFILE_PAGE
-    if (
-        "skills.google/public_profiles/" in u
-        or "cloudskillsboost.google/public_profiles/" in u
-    ) and "/badges/" not in u:
-        return VerificationUrlKind.PROFILE_PAGE
+        # 2. Explicit profile pages
+        if _host_matches(host, "skillsprofile.skillbuilder.aws") and path.startswith(
+            "/user/"
+        ):
+            return VerificationUrlKind.PROFILE_PAGE
+        if _host_matches(host, "learn.microsoft.com") and "/users/" in path:
+            return VerificationUrlKind.PROFILE_PAGE
+        if _host_matches(host, "g.dev") or (
+            _host_matches(host, "developers.google.com")
+            and path.startswith("/profile/")
+        ):
+            return VerificationUrlKind.PROFILE_PAGE
+        if _host_matches(host, "credly.com") and path.startswith("/users/"):
+            return VerificationUrlKind.PROFILE_PAGE
+        if _host_matches(host, "skillshop.exceedlms.com") and path.startswith(
+            "/profiles/"
+        ):
+            return VerificationUrlKind.PROFILE_PAGE
+        if (
+            any(_host_matches(host, d) for d in _GOOGLE_SKILLS_DOMAINS)
+            and "/public_profiles/" in path
+            and "/badges/" not in path
+        ):
+            return VerificationUrlKind.PROFILE_PAGE
 
-    # 3. Explicit catalog / course / activity pages
-    if "learn.microsoft.com/" in u and "/training/" in u:
-        return VerificationUrlKind.CATALOG_PAGE
-    if p == "microsoft-learn" and u.startswith(("learn.", "/training/", "training/")):
-        return VerificationUrlKind.CATALOG_PAGE
-    if "linkedin.com/learning/certificates/" in u:
-        return VerificationUrlKind.CATALOG_PAGE
-    if any(
-        domain in u
-        for domain in (
-            "codelabs.developers.google.com/",
-            "developers.home.google.com/",
-            "web.dev/",
-            "developer.android.com/",
-            "firebase.google.com/",
-        )
-    ):
+        # 3. Explicit catalog / course / activity pages
+        if _host_matches(host, "learn.microsoft.com") and "/training/" in path:
+            return VerificationUrlKind.CATALOG_PAGE
+        if _is_linkedin_learning_certificate_url(raw_url):
+            return VerificationUrlKind.CATALOG_PAGE
+        if any(_host_matches(host, d) for d in _GOOGLE_DEV_CATALOG_DOMAINS):
+            return VerificationUrlKind.CATALOG_PAGE
+    elif p == "microsoft-learn" and u.startswith(("learn.", "/training/", "training/")):
         return VerificationUrlKind.CATALOG_PAGE
 
     # 4. Platform-level defaults for unrecognized non-empty URLs
@@ -151,7 +200,6 @@ def classify_credential_evidence(
         else str(retrieval_method or "unknown").strip().lower()
     )
     raw_url = str(verify_url or url or "").strip()
-    u = raw_url.lower()
 
     url_kind = classify_verification_url_kind(p, url=url, verify_url=verify_url)
 
@@ -163,7 +211,7 @@ def classify_credential_evidence(
     elif url_kind == VerificationUrlKind.CATALOG_PAGE:
         if (
             p == "linkedin-certifications"
-            and "linkedin.com/learning/certificates/" not in u
+            and not _is_linkedin_learning_certificate_url(raw_url)
         ):
             evidence_level = EvidenceLevel.SELF_REPORTED
         else:
