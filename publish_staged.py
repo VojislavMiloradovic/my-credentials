@@ -252,9 +252,7 @@ def validate_staged_schemas(stage_dir: Path) -> None:
         feed_data = json.loads(feed_path.read_text(encoding="utf-8"))
         delta_data = json.loads(delta_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
-        raise RuntimeError(
-            f"Staged schema check failed to parse JSON: {exc}"
-        ) from exc
+        raise RuntimeError(f"Staged schema check failed to parse JSON: {exc}") from exc
 
     if not isinstance(schema_doc, dict):
         raise TypeError("Staged credentials.feed.schema.json must be a JSON object")
