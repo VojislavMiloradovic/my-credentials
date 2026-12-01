@@ -1,471 +1,295 @@
-# Testing Guide
+# Data Layers Architecture
 
-This document describes how to run tests locally, add new fixtures, and understand the test structure.
+This document describes the multi-layer data architecture for aggregating professional credentials from 6 platforms into a unified, validated dataset.
 
-## Quick Start
+## Overview
 
-```bash
-# Install test dependencies
-uv sync --extra test
-
-# Run all tests
-uv run pytest
-
-# Run with coverage
-uv run pytest --cov=. --cov-report=term-missing
-
-# Run specific test file
-uv run pytest tests/unit/test_date_normalization.py -v
-
-# Run tests for specific provider
-uv run pytest tests/integration/test_microsoft_learn_pipeline.py -v
-
-# Run with parallel execution
-uv run pytest -n auto
-```
-
-## Test Structure
+The pipeline uses a 4-layer architecture with platform-specific transforms declared in `dataset_layers.yaml`:
 
 ```
-tests/
-├── conftest.py                 # Shared fixtures and configuration
-├── test_cli_smoke.py           # CLI entry point smoke tests
-├── test_config_validation.py   # Config file validation tests
-├── fixtures/                   # Test data fixtures (committed)
-│   ├── microsoft_learn/
-│   ├── google_skills/
-│   ├── aws_skills/
-│   ├── credly/
-│   ├── linkedin/
-│   ├── google_developer/
-│   └── shared/
-├── unit/                       # Unit tests for core modules
-│   ├── test_archiver.py
-│   ├── test_build_exclude.py
-│   ├── test_cross_artifact_validator.py
-│   ├── test_cross_artifact_validator_additional.py
-│   ├── test_date_normalization.py
-│   ├── test_loss_guard.py
-│   ├── test_provenance_classification.py
-│   ├── test_pydantic_models.py
-│   ├── test_retired_handling.py
-│   ├── test_run_link_checker.py
-│   ├── test_run_link_checker_extended.py
-│   ├── test_sanitize_gdev_mhtml.py
-│   ├── test_sanitize_ms_export.py
-│   ├── test_staged_publication.py
-│   ├── test_transactional_publication.py
-│   ├── test_validate_manifest.py
-│   ├── test_validation_summary.py
-│   ├── test_verify_assertions.py
-│   └── test_workflow_security.py
-└── integration/                # Integration tests for pipelines
-    ├── test_archive_parsing.py
-    ├── test_aws_skills_pipeline.py
-    ├── test_credly_pipeline.py
-    ├── test_google_developer_pipeline.py
-    ├── test_google_skills_pipeline.py
-    ├── test_jsonld_generation.py
-    ├── test_linkedin_pipeline.py
-    ├── test_llms_generation.py
-    ├── test_microsoft_learn_pipeline.py
-    └── test_provider_contracts.py
+L0_raw (source exports)
+    → L1_normalized (validated/deduplicated)
+    → L2_published (archives/JSON-LD)
+    → L3_display (README/llms.txt metrics)
 ```
 
-## Fixture Management
+## Platforms
 
-### Adding New Fixtures
+| Platform | Key | L0 Source | L1 Transform | L2 Artifacts | L3 Metrics |
+|----------|-----|-----------|--------------|--------------|------------|
+| Microsoft Learn | `microsoft-learn` | JSON export | `extract_achievements_dedupe_by_id` | `complete`, `index` | `total_xp`, `current_level`, `badges_earned`, `trophies_earned`, `completed_learning_paths`, `completed_modules`, `completed_individual_units` |
+| Google Cloud Skills | `google-skills` | API/HTML scrape | `1:1_pass_through` | `complete`, `index` | `total_badges` |
+| AWS Skills | `aws-skills` | CSV export | `parse_csv_combine_retired_flags` | `complete`, `index` | `total_activities`, `retired_count` |
+| Credly | `credly` | API scrape | `1:1_pass_through` | `complete`, `index` | `total_credentials` |
+| LinkedIn | `linkedin-certifications` | CSV export | `1:1_pass_through` | `complete`, `index` | `total_certifications` |
+| Google Developer | `google-developer` | RPC API + MHTML | `extract_milestone_badges_dedupe`, `parse_mhtml_codelabs` | `complete`, `index` | `milestone_badges`, `micro_learnings` |
 
-1. Create fixture file in appropriate `tests/fixtures/<provider>/` directory
-2. Keep fixtures minimal and realistic (only fields actually parsed)
-3. Include edge cases: missing fields, malformed dates, duplicates
-4. Name descriptively: `export.json`, `api_response.json`, `transcript.csv`
+## Transform Types
 
-### Fixture Rotation Policy
+| Transform | Description | Layers | Platforms |
+|-----------|-------------|--------|-----------|
+| `1:1_pass_through` | Direct copy, no transformation | L0→L1, L1→L2, L1→L3 | google-skills, credly, linkedin-certifications, microsoft-learn (L1→L2), aws-skills (L1→L2) |
+| `extract_achievements_dedupe_by_id` | Extract achievements array, dedupe by ID | L0→L1 | microsoft-learn |
+| `combine_streams` | Merge multiple input streams | L1→L2 | google-developer (`complete`) |
+| `split_streams` | Split streams for summary index | L1→L2 | google-developer (`index`) |
+| `compute_display_metrics` | Compute aggregate display metrics | L0→L3 | microsoft-learn |
+| `count_streams_separately` | Count each stream independently | L1→L3 | google-developer |
+| `parse_csv_combine_retired_flags` | Parse CSV, combine active/retired | L0→L1 | aws-skills |
+| `count_active_and_retired` | Count active and retired separately | L1→L3 | aws-skills |
+| `extract_milestone_badges_dedupe` | Extract milestone badges, dedupe | L0→L1 | google-developer |
+| `parse_mhtml_codelabs` | Parse MHTML codelabs export | L0→L1 | google-developer |
 
-- Keep **latest 2 versions** per fixture type per provider
-- Archive older fixtures to `tests/fixtures/archive/` (git-tracked but not in test discovery)
-- Document download URLs in `tests/fixtures/README.md` for historical versions
+## Layer Definitions
 
-### Fixture Size Limits
+### L0_raw - Source Exports
+Raw exports and scrape inputs from each platform stored in `data/` or fetched from upstream APIs.
 
-- JSON/CSV fixtures: **< 50 KB each**
-- HTML/RPC fixtures: **< 100 KB each**
-- Total `tests/fixtures/` target: **< 2 MB**
+### L1_normalized - Validated & Deduplicated
+Platform-specific normalization stored in `for_validation/`:
+- **Microsoft Learn**: Extract `achievements[]`, dedupe by `id`, combine source and registry retired flags
+- **Google Skills**: Direct pass-through of parsed API/HTML badges with registry-based retired marking
+- **AWS Skills**: Parse CSV, combine source and registry retired flags with reason and date
+- **Credly**: Direct pass-through of scraped API credentials with registry-based retired marking
+- **LinkedIn**: Direct pass-through of exported CSV certifications with registry-based retired marking
+- **Google Developer**: Split into `public_badges` (RPC milestones) + `detailed_learnings` (MHTML codelabs) streams
 
-## Running Tests
+### L2_published - Archives & Linked Data
+- **Archive files**: `{platform}-complete.md` (all records), `{platform}-index.md` (summary)
+- **Cross-platform (`generate_jsonld.py`)**: Generated directly from normalized L1 records (`for_validation/*.json`) rather than reconstructed from Markdown archive tables:
+  - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates + `datePrecision`, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` (`data/active_verifications.json`).
+  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "1.0"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), `snapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
+  - `credentials.ndjson`: Streaming newline-delimited JSON feed (one compact record per line) for streaming parsers, `jq`, and RAG chunking.
+  - `credentials.feed.schema.json`: Versioned Draft-07 JSON Schema with shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` (including `#/$defs/deltaUpdateRecord`, `#/$defs/removedRecord`, and `#/$defs/platformDeltaSummary`) definitions plus explicit SemVer compatibility policy for external consumers.
+  - `credentials.delta.json`: Incremental semantic diff (`$schema`, `added`, `updated`, `removed`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) comparing the current snapshot against the prior `credentials.feed.json` keyed by `id` and semantic fields. Volatile `retrievedAt`-only refreshes are excluded from `updated[]` and tracked under `metadataRefreshedCount`, while substantive updates include `changedFields`.
 
-### Local Development
+### L3_display - Display Metrics
+- **README.md**: Human-readable summary with metrics tables and direct structured feed documentation/links
+- **llms.txt**: LLM-friendly index with archive links and structured feed references (`credentials.jsonld`, `credentials.feed.json`, `credentials.ndjson`, `credentials.feed.schema.json`, `credentials.delta.json`)
+- **llms-full.txt**: Consolidated context referencing all structured feeds, schema contract, and delta feed
+- **Metrics**: Platform-specific counts (total, active, retired, by category, etc.)
 
-```bash
-# Full test suite with coverage
-uv run pytest -n auto -v --cov=. --cov-report=term-missing --cov-fail-under=70
+## Cross-Artifact Validation
 
-# Type checking
-uv run mypy tests/ --ignore-missing-imports
+The `cross_artifact_validator.py` validates that record counts flow correctly across layers using **manifest-declared transforms** (not hardcoded tolerances), alongside strict L1-to-L2 provenance hash parity, published schema conformance (`feed_schema_valid`), snapshot integrity (`feed_snapshot_integrity`), and delta parity (`feed_delta_parity`).
 
-# Linting
-uv run ruff check .
-uv run ruff format --check .
-```
+### Validation Rules (from manifest)
 
-### CI Pipeline
+| Comparison | Transform | Expected Relationship |
+|------------|-----------|----------------------|
+| L0 → L1 | `extract_achievements_dedupe_by_id` | L1 ≤ L0 (deduplication) |
+| L0 → L1 | `parse_csv_combine_retired_flags` | L1 = L0 (rows preserved) |
+| L0 → L1 | `extract_milestone_badges_dedupe` | L1 ≤ L0 (deduplication) |
+| L0 → L1 | `parse_mhtml_codelabs` | L1 ≤ L0 (deduplication) |
+| L0 → L1 | `1:1_pass_through` | L1 = L0 |
+| L1 → L2 | `combine_streams` | L2 = sum(L1 streams) |
+| L1 → L2 | `split_streams` | L2 = L1 per stream |
+| L1 → L3 | `compute_display_metrics` | L3 derived from L0/L1 |
+| L1 → L3 | `count_streams_separately` | L3 = sum(L1 streams) |
 
-Tests run automatically on push/PR via GitHub Actions (`.github/workflows/test.yml`):
+### Staged, Fail-Closed Publication Boundary
+Both pipeline-level updates and full cross-artifact publication enforce fail-closed atomicity:
+1. **Provider Pipeline Transaction (`PublicationTransaction` in `pipeline_base.py`)**:
+   - Enriches L1 records with `source_platform`, `source_record_id`, and `source_hash` inside `persist_validation()`.
+   - Writes validation JSONs, archive markdown files, `README.md`, baselines, and synced fixtures via same-directory temporary files and `os.replace`, rolling back all targets on failure.
+2. **Whole-Portfolio Staging & Schema Gate (`publish_staged.py`)**:
+   - Copies repository inputs into a repo-local staging directory on the same filesystem, runs the pipeline (or assertion probing) and `generate_jsonld.py` / `generate_llms_txt.py` / `generate_llms_full.py` in staging, validates via `validate_staged_schemas()` (`credentials.feed.json`, `credentials.delta.json`, and `credentials.ndjson` against `credentials.feed.schema.json`), `cross_artifact_validator.py --mode strict`, `validate_manifest.py`, and `scripts/verify_baseline.py`, and atomically promotes public artifacts, archives, baselines, and fixtures only after all active checks pass.
+   - `promote_staged_artifacts()` also re-enforces `validate_staged_schemas()` before committing promoted files in two-phase CI runs (`--promote-stage`) unless `--skip-validation` is explicitly passed.
+   - **Workflow Recovery Compatibility**: CI workflows invoke `publish_staged.py --stage-only` followed by individually commentable validation steps inside `.staging_ci` and `--promote-stage`, so temporarily disabling checks in `.github/workflows/*.yml` to regenerate clean `for_validation/*-baseline.json` files after local corruption remains fully supported.
 
-1. **Test job**: Runs pytest with coverage, uploads to Codecov
-2. **Lint job**: Runs ruff check and format
+## Content Fingerprint Schema Architecture
 
-Coverage threshold: **70%** (ramping to 85%)
+### Overview
+The content loss guard uses **provider-specific fingerprint schemas** (defined in `models/fingerprint_schemas.py`) to compute stable content hashes for credential records. This replaces the legacy global `VOLATILE_FIELDS` exclusion approach with a declarative, per-platform schema system.
 
-## Test Patterns
-
-### Parametrized Tests
+### Schema-Driven Hashing
+Each platform declares a fingerprint schema specifying exactly which fields constitute the "semantic content" of a credential:
 
 ```python
-@pytest.mark.parametrize(
-    "input_val,expected",
-    [
-        ("Jan 15, 2024", "2024-01-15"),
-        ("1705312800000", "2024-01-15"),
-        ("", None),
-        (None, None),
-    ],
-)
-def test_normalize_date_string(input_val, expected):
-    assert normalize_date_string(input_val) == expected
+FINGERPRINT_SCHEMAS = {
+    "microsoft-learn": {
+        "fields": ["title", "grantedOn", "category", "verify_url", "retired"],
+        "canonical_issuer": "Microsoft",
+        "id_field": "id",
+    },
+    "credly": {
+        "fields": ["title", "date", "issuer_name", "type", "verify_url", "retired"],
+        "id_field": "id",
+    },
+    # ... other platforms
+}
 ```
 
-### HTTP Mocking with Responses
+**Fields included in hash** (per platform):
+
+| Platform | Fields Hashed |
+|----------|---------------|
+| microsoft-learn | title, grantedOn, category, verify_url, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Microsoft) |
+| credly | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
+| aws-skills | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
+| google-skills | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
+| linkedin-certifications | title, issued, authority, verify_url, retired, retirement_source, retirement_reason, retired_at |
+| google-developer (public) | title, description, source, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Google) |
+| google-developer (detailed) | title, description, source, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Google) |
+
+### Schema Version Migration
+- **Current version**: `2` (defined in `CURRENT_FINGERPRINT_SCHEMA_VERSION`)
+- **Migration behavior**: When baseline schema version doesn't match current, `load_baseline()` returns `None`, triggering clean regeneration on next pipeline run
+- **Baseline format**: Added `"fingerprint_schema_version": 2` to all baseline JSON files
+- **Migration is automatic**: No manual intervention needed; next pipeline run regenerates baselines
+
+### Deprecated: Global VOLATILE_FIELDS
+The legacy global `VOLATILE_FIELDS` set has been renamed to `LEGACY_VOLATILE_FIELDS` and is now **deprecated**. It serves only as a fallback for unknown platforms without a defined schema.
+
+| Aspect | Legacy (VOLATILE_FIELDS) | New (Fingerprint Schemas) |
+|--------|-------------------------|---------------------------|
+| Scope | Global, one-size-fits-all | Per-platform, declarative |
+| Fields excluded | ~60 global fields | Only fields NOT in schema |
+| Extensibility | Modify global set | Add/modify per-platform schema |
+| Semantic clarity | Low (excludes everything) | High (explicitly declares content) |
+
+### Usage in Loss Guard
 
 ```python
-@responses.activate
-def test_fetch_google_skills_json_api_success(sample_google_skills_json):
-    responses.add(
-        responses.GET,
-        "https://www.skills.google/public_profiles/test.json",
-        json=sample_google_skills_json,
-        status=200,
-    )
-    
-    badges = fetch_google_skills_badges("test")
-    assert len(badges) == 2
+# Schema-driven mode (preferred)
+hash = compute_content_hash(record, id_field, platform="microsoft-learn")
+
+# Fallback (deprecated) - only for unknown platforms
+hash = compute_content_hash(record, id_field, platform="unknown")
 ```
 
-### File I/O with tmp_path
+### Retirement Metadata Fields
 
-```python
-def test_process_file_basic(temp_dir):
-    test_file = temp_dir / "test.json"
-    test_file.write_text(json.dumps({"password": "secret"}))
-    
-    process_file(test_file)
-    
-    result = json.loads(test_file.read_text())
-    assert result["password"] == "[REDACTED]"
+The following fields are included in the JSON-LD and compact feed output for retired credentials:
+
+| Field | Type | Description | Example Values |
+|-------|------|-------------|----------------|
+| `retirement_source` | string | Source of retirement information | `"source_csv"`, `"registry"`, `"auto"` |
+| `retirement_reason` | string | Human-readable reason for retirement | `"Source CSV Status=Retired"`, `"Registry-matched"`, `"Auto-detected"` |
+| `retired_at` | string (ISO 8601) | Date when credential was retired | `"2026-09-06"` |
+
+**Retirement Source Values:**
+- `"source_csv"` - Retirement detected from source data (e.g., CSV Status column)
+- `"registry"` - Retirement from retired_urls.json registry
+- `"auto"` - Auto-detected removal from source data
+
+### Evidence-Aware Provenance & Active Verification
+
+Records in `credentials.jsonld` carry standardized provenance classification metadata (`models/provenance.py`), optionally elevated by active HTTP assertion checks (`verify_assertions.py`):
+
+| Field | Type | Values / Format | Description |
+|-------|------|-----------------|-------------|
+| `evidenceLevel` | string | `"issuer_credential"`, `"issuer_profile"`, `"platform_activity"`, `"self_reported"` | Strength and origin of evidence backing the credential |
+| `verificationUrlKind` | string | `"credential_assertion"`, `"profile_page"`, `"catalog_page"`, `"none"` | Semantic role of the attached verification URL |
+| `verificationStatus` | string | `"verified"`, `"unverified"`, `"retired"`, `"expired"`, `"unknown"` | Pragmatic status (retirement/expiration take strict precedence) |
+| `lastVerifiedAt` | string \| null | ISO-8601 UTC timestamp or `null` | Last time an independent assertion endpoint returned `2xx` |
+
+- **Cache File (`data/active_verifications.json`)**: Maps assertion URLs (`evidenceLevel == "issuer_credential"` and `verificationUrlKind == "credential_assertion"`) to `{ "last_verified_at", "http_status", "alive", "method" }` using a 30-day default TTL.
+- **JSON-LD Integration (`generate_jsonld.py`)**: Reads `data/active_verifications.json` on regeneration; when a non-retired, non-expired `credential_assertion` URL has `alive: true` within the 30-day TTL, `generate_jsonld.py` populates `lastVerifiedAt` and elevates `verificationStatus` to `"verified"`.
+- **Scheduled Probing (`.github/workflows/verify_assertions.yml`)**: Runs weekly (Sundays `03:00 UTC`) with rate-limited async `HEAD` probes (falling back to `GET` on `{400, 403, 405, 501}`), then regenerates `credentials.jsonld` and runs strict cross-artifact validation.
+
+## Manifest Schema
+
+```yaml
+version: 1
+platforms:
+  platform-key:
+    L0_raw:
+      source: "path/to/source"
+      artifacts: [...]
+    L1_normalized:
+      source_layer: "L0_raw"
+      transform:
+        type: "transform_type"
+        params: {...}
+      output_records: "field_name"
+      output_streams: [...]
+    L2_published:
+      source_layer: "L1_normalized"
+      artifacts: [...]
+      transforms: {...}
+    L3_display:
+      source_layer: "L1_normalized"
+      metrics: [...]
+      artifacts: [...]
 ```
 
-### Mocking Shared Modules
-
-```python
-@pytest.fixture
-def mock_archiver(monkeypatch):
-    mock_generate = MagicMock(return_value="test-platform-2024-06-part-01.md")
-    monkeypatch.setattr("archiver.generate_platform_archive", mock_generate)
-    return mock_generate
-
-def test_main_pipeline_success(mock_archiver, ...):
-    main()
-    mock_archiver.assert_called_once()
-```
-
-## Coverage Targets
-
-| Module | Target |
-|--------|--------|
-| Core (archiver, loss_guard, sanitize, retired, date parsing) | ≥ 95% |
-| Provider parsers | ≥ 80% |
-| Generation scripts | ≥ 75% |
-| Overall | ≥ 70% (ramping to 85%) |
-
-## Adding New Tests
-
-1. **Unit test**: Add to `tests/unit/test_<module>.py`
-2. **Integration test**: Add to `tests/integration/test_<provider>_pipeline.py`
-3. **Use existing fixtures** from `conftest.py` where possible
-4. **Add new fixtures** to `tests/fixtures/<provider>/` if needed
-5. **Follow naming convention**: `test_<function>_<scenario>`
-6. **Use parametrize** for multiple input/output cases
-
-## Debugging Tests
+## Running Validation
 
 ```bash
-# Run single test with output
-uv run pytest tests/unit/test_date_normalization.py::TestAwsDateNormalization::test_normalize_date_string -v -s
+# Validate manifest schema and artifact consistency
+uv run python validate_manifest.py
 
-# Drop into debugger on failure
-uv run pytest --pdb tests/unit/test_loss_guard.py
-
-# Show coverage for specific file
-uv run pytest --cov=update_ms_learn tests/integration/test_microsoft_learn_pipeline.py
-```
-
-## Test Data Builders
-
-`conftest.py` provides builder fixtures for creating test data:
-
-```python
-def test_something(aws_badge_builder):
-    badge = aws_badge_builder(id="custom-id", title="Custom Title")
-    # badge has all required fields with defaults, only overrides specified
-```
-
-Available builders:
-- `aws_badge_builder`
-- `google_badge_builder`
-- `ms_achievement_builder`
-- `credly_badge_builder`
-- `linkedin_cert_builder`
-- `gdev_badge_builder`
-
-## Troubleshooting
-
-### Common Issues
-
-1. **Import errors**: Ensure `sys.path.insert(0, str(Path(__file__).parent.parent.parent))` in test files
-2. **Fixture not found**: Check `tests/fixtures/<provider>/<filename>` exists
-3. **Mock not working**: Verify patch target path matches import location (e.g., `update_ms_learn.os.path.exists`)
-4. **Coverage too low**: Check `--cov-report=term-missing` for uncovered lines
-
-### Test Isolation
-
-- Each test gets a fresh `tmp_path` directory
-- HTTP mocks are per-test via `responses` (or `MagicMock` on `urllib3.PoolManager` for `verify_assertions.py`)
-- Time is frozen to `2024-06-15 12:00:00 UTC` via `freezegun` (`freeze_time_now` autouse fixture in `tests/conftest.py`). Note: because frozen `time.monotonic()` prevents standard `asyncio.sleep()` from advancing, `verify_assertions.DomainRateLimiter` uses `await asyncio.to_thread(time.sleep, ...)` so async throttling tests can patch `verify_assertions.time.sleep` without hanging
-- Shared modules mocked via `monkeypatch` in fixtures
-
-## Testing Fingerprint Schemas
-
-### Unit Tests (`tests/unit/test_loss_guard.py`)
-
-```bash
-# Run all loss guard tests
-uv run pytest tests/unit/test_loss_guard.py -v
-
-# Run specific test groups
-uv run pytest tests/unit/test_loss_guard.py::TestComputeContentHash -v
-uv run pytest tests/unit/test_loss_guard.py::TestCompareFingerprints -v
-uv run pytest tests/unit/test_loss_guard.py::TestExecuteContentLossGuard -v
-```
-
-### Integration Tests (`tests/integration/test_provider_contracts.py`)
-
-```bash
-# Test provider contracts including fingerprint schema behavior
-uv run pytest tests/integration/test_provider_contracts.py -k "loss_guard" -v
-```
-
-### Schema Version Migration Testing
-
-```bash
-# Test baseline migration (simulates schema version bump)
-# 1. Create a baseline with old schema version
-# 2. Run pipeline - should auto-regenerate baseline with new schema version
-# 3. Verify new baseline has fingerprint_schema_version: 2
-
-# Manual test:
-# 1. Edit for_validation/google-developer-baseline.json, change fingerprint_schema_version to 1
-# 2. Run: uv run python update_google_developer.py
-# 3. Verify new baseline has fingerprint_schema_version: 2 and regenerated
-```
-
-### Verifying Schema-Driven Hashing
-
-```bash
-# Quick verification that schemas are working:
-uv run python -c "
-from loss_guard import compute_content_hash
-
-# Microsoft Learn record
-record = {'id': '123', 'title': 'Test', 'grantedOn': '2024-01-15', 'category': 'module', 'verify_url': 'https://...', 'retired': False, 'retrieved_at': '2024-01-01T00:00:00Z', 'source_hash': 'abc'}
-hash1 = compute_content_hash(record, 'id', 'microsoft-learn')
-
-# Change date - should change hash
-record['grantedOn'] = '2024-01-16'
-hash2 = compute_content_hash(record, 'id', 'microsoft-learn')
-assert hash1 != hash2, 'Date change should change hash'
-
-# Change provenance only - should NOT change hash (excluded by schema)
-record['retrieved_at'] = '2024-01-02T00:00:00Z'
-hash3 = compute_content_hash(record, 'id', 'microsoft-learn')
-assert hash2 == hash3, 'Provenance change should not change hash'
-
-print('Schema-driven hashing working correctly!')
-"
-```
-
-### Cross-Artifact Validation
-
-```bash
-# Run full cross-artifact validation (includes fingerprint schema checks)
+# Full cross-artifact validation (requires pipeline outputs)
 uv run python cross_artifact_validator.py --mode strict
-
-# Check specific platform
-uv run python cross_artifact_validator.py --mode strict 2>&1 | grep -E "PASS|FAIL.*google-developer"
-```
-## Testing Retirement Metadata Fields
-
-### Test Coverage for Retirement Metadata
-
-The following tests validate the new retirement metadata fields:
-
-| Test File | Test Function | Description |
-|-----------|---------------|-------------|
-| `tests/integration/test_jsonld_generation.py` | `test_parse_archive_monoliths_retired` | Verifies retired credentials have `credentialStatus`, `retirement_source`, `retirement_reason`, `retired_at` |
-| `tests/integration/test_provider_contracts.py` | `test_provenance_verification_status_retired` | Verifies `verificationStatus` = `"retired"` for retired credentials |
-| `tests/unit/test_retired_handling.py` | `test_retired_urls_json_valid` | Validates `retired_urls.json` structure with new fields |
-
-### Adding Tests for New Retirement Fields
-
-When adding tests for new retirement metadata fields:
-
-1. **Create test fixtures** with retired credentials in `tests/fixtures/<provider>/`
-2. **Include all retirement fields** in test data:
-   ```json
-   {
-     "credentialStatus": "Retired",
-     "retirement_source": "source_csv",
-     "retirement_reason": "Source CSV Status=Retired",
-     "retired_at": "2026-09-06"
-   }
-   ```
-
-```bash
-# Run JSON-LD generation tests
-uv run pytest tests/integration/test_jsonld_generation.py -v
-
-# Run retirement handling tests
-uv run pytest tests/unit/test_retired_handling.py -v
-
-# Run provider contract tests
-uv run pytest tests/integration/test_provider_contracts.py -v
 ```
 
+## Adding a New Platform
 
-### AWS Skills Retirement Handling Tests (`TestAwsSkillsRetirementHandling`)
+1. Add platform entry to `dataset_layers.yaml` with all 4 layers
+2. Create/update pipeline script in root (e.g., `update_new_platform.py`)
+3. Add `_layer_metadata` emission using `generate_layer_metadata()` from `layer_manifest`
+4. Update archiver to handle new platform's L2 artifacts
+5. Run `validate_manifest.py` to verify
+6. Run pipeline to generate artifacts
+7. Run `cross_artifact_validator.py` to verify counts
 
-The `tests/integration/test_aws_skills_pipeline.py::TestAwsSkillsRetirementHandling` class provides comprehensive test coverage for AWS Skills retirement handling:
+## Pipeline Scripts
 
-| Test Method | Description |
-|-------------|-------------|
-| `test_parse_aws_badges_from_csv_with_retired_status` | CSV parsing with `Status=Retired` column |
-| `test_parse_aws_badges_from_csv_retired_flag_propagation` | Retired flag never reset to `False` during column iteration |
-| `test_parse_aws_badges_from_csv_retiring_soon_status` | `RETIRING - YYYY-MM-DD` status doesn't set `retired=True` |
-| `test_parse_aws_badges_from_csv_fixture_with_retired` | Integration test using `transcript_with_retired.csv` fixture |
-| `test_sync_retired_to_registry_adds_new_entries` | Registry sync adds source-flagged retired items |
-| `test_sync_retired_to_registry_id_only_deduplication` | ID-only deduplication (same URL, different IDs) |
-| `test_sync_retired_to_registry_skips_non_source_retired` | Only `retirement_source="source_csv"` items processed |
-| `test_format_for_archive_with_retired_items` | Enhanced markers for `source_csv` retirement |
-| `test_format_for_archive_with_registry_retired` | Registry-matched retirement format |
-| `test_format_for_archive_with_auto_retired` | Auto-detected retirement format |
-| `test_format_for_archive_without_retired` | Active items have no warning markers |
-
-#### Test Fixture
-
-New fixture: `tests/fixtures/aws_skills/transcript_with_retired.csv`
-
-Contains 5 records covering:
-- 2 records with `Status=Retired` and `[RETIRED]` prefix
-- 2 records with `Status=Completed` and `[RETIRING - YYYY-MM-DD]` prefix
-- 1 active record with `Status=Completed`
-
-#### Registry Sync Test Pattern
+All pipeline scripts follow the same pattern:
 
 ```python
-def test_sync_retired_to_registry_adds_new_entries(self, temp_dir, monkeypatch):
-    from update_aws_skills import AWSSkillsPipeline
-    
-    pipeline = AWSSkillsPipeline()
-    retired_file = temp_dir / "retired_urls.json"
-    monkeypatch.setattr("update_aws_skills.RETIRED_URLS_FILE", str(retired_file))
-    
-    records = [
-        {"id": "aws-001", "retired": True, "retirement_source": "source_csv", ...},
-        {"id": "aws-002", "retired": True, "retirement_source": "source_csv", ...},
-        {"id": "aws-003", "retired": False, ...},
-    ]
-    
-    added = pipeline.sync_retired_to_registry(records)
-    assert added == 2
+from layer_manifest import get_platform_layers, generate_layer_metadata
+
+
+def main():
+    # ... fetch and process data ...
+
+    # Emit layer metadata for validation
+    platform_layers = get_platform_layers()["platform-key"]
+    metadata = generate_layer_metadata(
+        "platform-key",
+        {
+            "L0_raw": l0_count,
+            "L1_normalized": l1_count,
+            "L2_published": {"complete": l2_count, "index": 1},
+            "L3_display": {"total_badges": l3_count},
+        },
+    )
+
+    output = {
+        "records": records,
+        "_layer_metadata": metadata,  # For cross_artifact_validator
+    }
+
+    with open(output_path, "w") as f:
+        json.dump(output, f, indent=2)
 ```
 
-#### Test Isolation Pattern
+## Generated Artifacts
 
-The `AWSSkillsPipeline.get_retired_rules()` override uses the module-level `load_retired_rules` wrapper that respects `RETIRED_URLS_FILE`, enabling proper test isolation via `monkeypatch`:
+### Archives (`archives/`)
+- `{platform}-complete.md` - Full record listing
+- `{platform}-index.md` - Summary with metrics
 
-```python
-def get_retired_rules(self) -> list[dict]:
-    """Load retired rules for AWS using module-level load_retired_rules wrapper."""
-    return load_retired_rules(self.PLATFORM_NAME)
-```
+### Cross-Platform
+- `credentials.jsonld` - L1-sourced Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph
+- `credentials.feed.json` - Minified compact JSON machine feed (`snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + lean records)
+- `credentials.ndjson` - Streaming newline-delimited JSON machine feed (one compact record per line)
+- `credentials.feed.schema.json` - Published Draft-07 JSON Schema (`#/$defs/credentialRecord`, `#/$defs/deltaFeed`) and SemVer compatibility contract
+- `credentials.delta.json` - Incremental changelog/delta feed (`$schema`, `changed`, `added`, `updated` with `changedFields`, `removed`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) against prior snapshot
+- `data/active_verifications.json` - Persistent 30-day TTL cache of HTTP assertion probe results
+- `README.md` - Human-readable dashboard linking all machine feeds
+- `llms.txt` - LLM index with archive links and machine feed references
+- `llms-full.txt` - Consolidated context with machine feed references
 
-This allows tests to monkeypatch `update_aws_skills.RETIRED_URLS_FILE` to a temp file without affecting the actual `retired_urls.json`.
+## Machine Feed Contract & Compatibility Policy
 
-#### Running Retirement Tests
+- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"1.0"`). Additive optional top-level or credential properties preserve `1.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"2.0"`).
+- **Identity Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier.
+- **Incremental Polling**: Consumers can inspect `changed`, `snapshotId`, `contentHash`, `metadataRefreshedCount`, and `summaryByPlatform` in `credentials.delta.json` (plus `previousContentHash`) before fetching the full `credentials.feed.json`, applying only substantive `added`, `updated` (with `changedFields`), and `removed` entries keyed by `id` while ignoring volatile `retrievedAt`-only refreshes.
 
-```bash
-# Run all AWS retirement tests
-uv run pytest tests/integration/test_aws_skills_pipeline.py::TestAwsSkillsRetirementHandling -v -p no:xdist
+## Version History
 
-# Run specific test
-uv run pytest tests/integration/test_aws_skills_pipeline.py::TestAwsSkillsRetirementHandling::test_sync_retired_to_registry_adds_new_entries -v
-```
-
-## Testing Evidence-Aware Provenance & Active Assertion Verification
-
-### Provenance Classification (`tests/unit/test_provenance_classification.py`)
-
-Validates pragmatic evidence classification across `models/provenance.py`, Pydantic models, `generate_jsonld.py`, and `cross_artifact_validator.py`:
-
-- **Evidence & URL Taxonomy**: Verifies `EvidenceLevel` (`issuer_credential`, `issuer_profile`, `platform_activity`, `self_reported`) and `VerificationUrlKind` (`credential_assertion`, `profile_page`, `catalog_page`, `none`) across all 6 platforms and external issuer patterns (Credly, SAP Badger, Skilljar, Accredible, Microsoft Learn Share API, Google Cloud Skills, Cognitive Class, NVIDIA, OPSWAT, Oracle, Tigera).
-- **Precedence Rules**: Ensures `retired=True` always yields `"retired"`, `expired`/`revoked` yields `"expired"`, scraped/API assertions start `"verified"`, unprobed exported assertions (e.g., LinkedIn external certs) start `"unverified"`, and unbacked records are `"unknown"`.
-- **Archive Parser Edge Cases**: Covers deprecated `[Title][[Title](url)]` nested brackets, escaped `\|` table pipes, and plain-text Google Developer URLs.
-
-### Lightweight HTTP Assertion Prober (`tests/unit/test_verify_assertions.py`)
-
-Validates `verify_assertions.py`, the `data/active_verifications.json` TTL cache, and `generate_jsonld.py` integration without making live network calls:
-
-| Test Class | Coverage |
-|---|---|
-| `TestExtractAssertionUrls` | Filters `credentials.jsonld` strictly to `evidenceLevel == "issuer_credential"` and `verificationUrlKind == "credential_assertion"`, deduplicates, ignores non-HTTP(S) or malformed entries |
-| `TestCacheFreshnessAndPersistence` | 30-day TTL boundary checks (`is_cache_entry_fresh`, `is_verified_and_fresh`), UTC/`Z` timestamp parsing, corrupt/missing cache handling, and atomic cache persistence |
-| `TestHttpProbing` | `urllib3.PoolManager` mocks for `HEAD` 200, `HEAD` -> `GET` fallback on `{400, 403, 405, 501}`, 404/network failure recording (`alive: false`), `--retry-failed`, `--limit`, and `DomainRateLimiter` throttling |
-| `TestCliAndJsonLdIntegration` | End-to-end `run_verification` + CLI `main`, and verification that `generate_jsonld.py` elevates non-retired/non-expired `credential_assertion` records to `"verified"` with `lastVerifiedAt` only when `alive == True` within the 30-day TTL |
-
-```bash
-# Run provenance and active verification unit tests (< 2s)
-uv run pytest tests/unit/test_provenance_classification.py tests/unit/test_verify_assertions.py -v
-
-# Dry-run assertion verification against local credentials.jsonld (no network writes to cache)
-uv run python verify_assertions.py --limit 10 --dry-run
-```
-
-## Testing Transactional Publication & Recovery
-
-`tests/unit/test_transactional_publication.py` verifies fail-fast publication gates and `PublicationTransaction` rollback in `pipeline_base.py`, `archiver.py`, `scripts/sync_fixtures.py`, and provider pipelines (`update_*.py`):
-
-- **Atomic Writes**: Validates `archiver.atomic_write_text`, `archiver.safe_write_file`, `_atomic_write_json`, and `scripts/sync_fixtures._atomic_copy_file` write via same-directory temporary files + `os.replace`, preserving original targets if replacement fails.
-- **Snapshot/Rollback**: Simulates failures in `persist_validation`, `generate_archive`, `update_readme`, `generate_baselines`, and `sync_fixtures`, asserting that pre-run validation JSON, archives (including cleaned orphaned chunks), `README.md`, baselines (`for_validation/*-baseline.json`), and synced fixtures are restored and baselines never advance on error.
-- **CI Workspace vs Repo Semantics**: Confirms `scripts/sync_fixtures.py` skips gracefully when `for_validation/` is absent (CI targeted test workspaces) while raising `FileNotFoundError` / `ValueError` / `OSError` in full checkouts.
-- **Baseline Corruption Recovery**: If locally committed `for_validation/*-baseline.json` files become corrupted, temporarily commenting out checks in `.github/workflows/*.yml` and running the GitHub workflow remains supported—clean workflow runs pass `PublicationTransaction` and overwrite the corrupted baseline atomically.
-
-## Testing Staged Fail-Closed Publication & L1-First Feeds
-
-- `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, globally unique `id`s with preserved `sourceRecordId`, deterministic `sourceHash`, `datePrecision` (`day | month | year | unknown`), retirement metadata, compact `credentials.feed.json` and `credentials.ndjson` outputs, published schema export (`credentials.feed.schema.json` with shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed`), deterministic `snapshotId` / `contentHash`, semantic `credentials.delta.json` diffing (`changedFields`, `summaryByPlatform`, `retrievedAt` noise suppression), and discovery references in `llms.txt` / `llms-full.txt`.
-- `tests/unit/test_staged_publication.py` verifies `PipelineBase._enrich_record_list_provenance`, `publish_staged.py` stage isolation, `validate_staged_schemas` pre-promotion checks, fail-closed abort before live mutation, atomic promotion with rollback, and `cross_artifact_validator.py` L1-to-JSON-LD `sourceHash`, feed ID uniqueness, published schema validation (`feed_schema_valid`), snapshot hash integrity (`feed_snapshot_integrity`), and delta parity (`feed_delta_parity`) checks.
-
-```bash
-# Run transactional, staged publication, L1 feed, and workflow security tests
-uv run pytest tests/unit/test_staged_publication.py tests/unit/test_transactional_publication.py tests/unit/test_workflow_security.py -v
-uv run pytest tests/integration/test_jsonld_generation.py tests/integration/test_llms_generation.py -v
-```
+- **v1.0** (2025): Initial 4-layer architecture with 6 platforms, manifest-driven validation
+- **v1.1** (2026): Published `credentials.feed.schema.json`, `credentials.delta.json`, deterministic `snapshotId`/`contentHash`, globally unique feed `id`s, and explicit `datePrecision` metadata
+- **v1.2** (2026): Added automated pre-promotion JSON Schema validation in `publish_staged.py` (`validate_staged_schemas`) using shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` definitions, plus semantic delta optimization (`metadataRefreshedCount`, volatile `retrievedAt` suppression, `changedFields`, and `summaryByPlatform`)
