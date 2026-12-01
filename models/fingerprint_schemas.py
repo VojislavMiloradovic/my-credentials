@@ -11,7 +11,8 @@ Schema version is tracked in baseline files to enable safe migration.
 from typing import Any
 
 # Current fingerprint schema version. Increment when any schema changes.
-CURRENT_FINGERPRINT_SCHEMA_VERSION = 2
+# v3: Removed 'retired' from semantic content fields (applied post-loss-guard as enrichment).
+CURRENT_FINGERPRINT_SCHEMA_VERSION = 3
 
 # Type alias for schema definition
 FingerprintSchema = dict[str, Any]
@@ -28,7 +29,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "grantedOn",
             "category",
             "verify_url",
-            "retired",
         ],
         "canonical_issuer": "Microsoft",
         "id_field": "id",
@@ -40,7 +40,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "issuer_name",
             "type",
             "verify_url",
-            "retired",
         ],
         "id_field": "id",
     },
@@ -51,7 +50,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "issuer_name",
             "type",
             "verify_url",
-            "retired",
         ],
         "id_field": "id",
     },
@@ -62,7 +60,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "issuer_name",
             "type",
             "verify_url",
-            "retired",
         ],
         "id_field": "id",
     },
@@ -72,7 +69,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "issued",
             "authority",
             "verify_url",
-            "retired",
         ],
         "id_field": "license",
     },
@@ -81,7 +77,6 @@ FINGERPRINT_SCHEMAS: dict[str, FingerprintSchema] = {
             "title",
             "description",
             "source",
-            "retired",
         ],
         "canonical_issuer": "Google",
         "id_strategy": "title_date_hash",
