@@ -116,7 +116,9 @@ class TestComputeContentHash:
         from models.fingerprint_schemas import FINGERPRINT_SCHEMAS
 
         for platform, schema in FINGERPRINT_SCHEMAS.items():
-            assert "retired" not in schema["fields"], f"{platform} schema must exclude 'retired'"
+            assert "retired" not in schema["fields"], (
+                f"{platform} schema must exclude 'retired'"
+            )
             base_record = {
                 "id": "rec-1",
                 "license": "lic-1",
