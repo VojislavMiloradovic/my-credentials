@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # LinkedIn Certifications -- Part 46
 
-> **Navigation:** Prev: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-11-part-47.md](./linkedin-certifications-2026-11-part-47.md) | [Complete Archive](./linkedin-certifications-complete.md)
+> **Navigation:** Prev: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Complete Archive](./linkedin-certifications-complete.md)
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
@@ -70,5 +70,5 @@ artifacts: complete, index
 | 2026-11 | **Discovering the Basics of SAP Global Trade Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocut-bigac-dycor-gefog-sysaf) |
 
 ---
-> **Navigation:** Prev: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-11-part-47.md](./linkedin-certifications-2026-11-part-47.md)
+> **Navigation:** Prev: [linkedin-certifications-2026-11-part-45.md](./linkedin-certifications-2026-11-part-45.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md)
 
