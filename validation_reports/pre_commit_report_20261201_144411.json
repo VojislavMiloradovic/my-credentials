@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-01T03:40:20.762457+00:00",
+  "timestamp": "2026-12-01T14:44:14.152197+00:00",
   "summary": {
-    "total": 120,
-    "passed": 120,
+    "total": 119,
+    "passed": 119,
     "failed": 0,
     "warnings": 0
   },
@@ -53,19 +53,19 @@
       "latest_record_date_jsonld": "2026-11-26T00:00:00+00:00"
     },
     "credly": {
-      "source_records": 859,
-      "archive_complete_records": 859,
-      "index_total": 859,
-      "readme_count": 859,
-      "jsonld_count": 859,
-      "llms_txt_count": 859,
+      "source_records": 860,
+      "archive_complete_records": 860,
+      "index_total": 860,
+      "readme_count": 860,
+      "jsonld_count": 860,
+      "llms_txt_count": 860,
       "llms_full_count": 1,
-      "retired_in_source": 10,
-      "retired_in_archive": 10,
-      "retired_in_jsonld": 10,
-      "latest_record_date_source": "2026-11-30T00:00:00+00:00",
-      "latest_record_date_archive": "2026-11-30T00:00:00+00:00",
-      "latest_record_date_jsonld": "2026-11-30T00:00:00+00:00"
+      "retired_in_source": 0,
+      "retired_in_archive": 0,
+      "retired_in_jsonld": 0,
+      "latest_record_date_source": "2026-12-01T00:00:00+00:00",
+      "latest_record_date_archive": "2026-12-01T00:00:00+00:00",
+      "latest_record_date_jsonld": "2026-12-01T00:00:00+00:00"
     },
     "linkedin-certifications": {
       "source_records": 2178,
@@ -131,8 +131,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "Source snapshot has 859 records (10 retired)",
+      "actual": 860,
+      "message": "Source snapshot has 860 records (0 retired)",
       "severity": "warning"
     },
     {
@@ -185,8 +185,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "Complete archive has 859 records (10 retired)",
+      "actual": 860,
+      "message": "Complete archive has 860 records (0 retired)",
       "severity": "error"
     },
     {
@@ -239,8 +239,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "Index reports 859 total records",
+      "actual": 860,
+      "message": "Index reports 860 total records",
       "severity": "error"
     },
     {
@@ -293,8 +293,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "README reports 859 records",
+      "actual": 860,
+      "message": "README reports 860 records",
       "severity": "error"
     },
     {
@@ -374,8 +374,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "JSON-LD has 859 credentials (10 retired)",
+      "actual": 860,
+      "message": "JSON-LD has 860 credentials (0 retired)",
       "severity": "error"
     },
     {
@@ -427,9 +427,9 @@
       "check": "feed_json_count_parity",
       "platform": null,
       "passed": true,
-      "expected": 11611,
-      "actual": "totalCount=11611, items=11611",
-      "message": "credentials.feed.json matches JSON-LD count (11611)",
+      "expected": 11612,
+      "actual": "totalCount=11612, items=11612",
+      "message": "credentials.feed.json matches JSON-LD count (11612)",
       "severity": "error"
     },
     {
@@ -438,7 +438,7 @@
       "passed": true,
       "expected": {
         "aws-skills": 1247,
-        "credly": 859,
+        "credly": 860,
         "google-developer": 1788,
         "google-skills": 445,
         "linkedin-certifications": 2178,
@@ -446,7 +446,7 @@
       },
       "actual": {
         "aws-skills": 1247,
-        "credly": 859,
+        "credly": 860,
         "google-developer": 1788,
         "google-skills": 445,
         "linkedin-certifications": 2178,
@@ -470,7 +470,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.feed.json has 11611 globally unique ids",
+      "message": "credentials.feed.json has 11612 globally unique ids",
       "severity": "error"
     },
     {
@@ -486,9 +486,9 @@
       "check": "feed_ndjson_parity",
       "platform": null,
       "passed": true,
-      "expected": 11611,
-      "actual": 11611,
-      "message": "credentials.ndjson has 11611 records matching JSON-LD",
+      "expected": 11612,
+      "actual": 11612,
+      "message": "credentials.ndjson has 11612 records matching JSON-LD",
       "severity": "error"
     },
     {
@@ -497,7 +497,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.ndjson has 11611 globally unique ids",
+      "message": "credentials.ndjson has 11612 globally unique ids",
       "severity": "error"
     },
     {
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=72a9ed78a7169d9b... with compatibilityPolicy",
-      "actual": "snapshotId=1.0:72a9ed78a7169d9b, contentHash=72a9ed78a7169d9b..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.0:72a9ed78a7169d9b) and contentHash verified",
+      "expected": "contentHash=be22efc1ae3c74c1... with compatibilityPolicy",
+      "actual": "snapshotId=1.0:be22efc1ae3c74c1, contentHash=be22efc1ae3c74c1..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.0:be22efc1ae3c74c1) and contentHash verified",
       "severity": "error"
     },
     {
@@ -558,9 +558,9 @@
       "check": "l1_jsonld_source_hash_parity",
       "platform": "credly",
       "passed": true,
-      "expected": 859,
-      "actual": 859,
-      "message": "L1->JSON-LD sourceHash parity verified (859 records)",
+      "expected": 860,
+      "actual": 860,
+      "message": "L1->JSON-LD sourceHash parity verified (860 records)",
       "severity": "error"
     },
     {
@@ -613,8 +613,8 @@
       "platform": "credly",
       "passed": true,
       "expected": "> 0",
-      "actual": 859,
-      "message": "llms.txt reports 859 records",
+      "actual": 860,
+      "message": "llms.txt reports 860 records",
       "severity": "error"
     },
     {
@@ -899,45 +899,45 @@
       "check": "count_consistency_complete_vs_index",
       "platform": "credly",
       "passed": true,
-      "expected": 859,
-      "actual": 859,
-      "message": "complete vs index (L2_published, 1:1_pass_through): complete=859 vs index=859 [OK]",
+      "expected": 860,
+      "actual": 860,
+      "message": "complete vs index (L2_published, 1:1_pass_through): complete=860 vs index=860 [OK]",
       "severity": "error"
     },
     {
       "check": "count_consistency_readme_vs_llms_txt",
       "platform": "credly",
       "passed": true,
-      "expected": 859,
-      "actual": 859,
-      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=859 vs llms_txt=859 [OK]",
+      "expected": 860,
+      "actual": 860,
+      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=860 vs llms_txt=860 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L0_raw_to_L1_normalized",
       "platform": "credly",
       "passed": true,
-      "expected": "859 (transform: 1:1_pass_through)",
-      "actual": 859,
-      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 859 -> 859 [OK]",
+      "expected": "860 (transform: 1:1_pass_through)",
+      "actual": 860,
+      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 860 -> 860 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L2_published",
       "platform": "credly",
       "passed": true,
-      "expected": "859 (transform: 1:1_pass_through)",
-      "actual": 859,
-      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 859 -> 859 [OK]",
+      "expected": "860 (transform: 1:1_pass_through)",
+      "actual": 860,
+      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 860 -> 860 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L3_display",
       "platform": "credly",
       "passed": true,
-      "expected": "859 (transform: 1:1_pass_through)",
-      "actual": 859,
-      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 859 -> 859 [OK]",
+      "expected": "860 (transform: 1:1_pass_through)",
+      "actual": 860,
+      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 860 -> 860 [OK]",
       "severity": "error"
     },
     {
@@ -948,15 +948,6 @@
       "actual": "included",
       "message": "llms-full.txt includes credly-complete.md",
       "severity": "error"
-    },
-    {
-      "check": "retired_consistency_archive_vs_jsonld",
-      "platform": "credly",
-      "passed": true,
-      "expected": 10,
-      "actual": 10,
-      "message": "Retired count: archive=10 vs jsonld=10 [OK]",
-      "severity": "warning"
     },
     {
       "check": "count_consistency_complete_vs_index",
@@ -1259,7 +1250,7 @@
       "passed": true,
       "expected": "within 30 days",
       "actual": "0 days",
-      "message": "Latest record dates span 0 days across artifacts (2026-11-30 to 2026-11-30)",
+      "message": "Latest record dates span 0 days across artifacts (2026-12-01 to 2026-12-01)",
       "severity": "warning"
     },
     {
