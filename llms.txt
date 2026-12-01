@@ -1,6 +1,6 @@
 # Vojislav Miloradovic - Machine-Readable Credentials Archive
 
-> **Last Generated:** 2026-12-01 14:07 UTC
+> **Last Generated:** 2026-12-01 14:09 UTC
 > Curated, structured, and token-optimized record of professional certifications, badges, and learning achievements across Microsoft Learn, AWS, Google Cloud, Credly, LinkedIn, and Google Developer.
 
 ## Portfolio Overview & Total Counts
@@ -43,11 +43,11 @@ For tools with large context windows, complete datasets are available:
 ## JSON-LD Structured Data & Compact Machine Feeds
 Generated directly from normalized L1 records (`for_validation/*.json`) with globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates + `datePrecision` (`day | month | year | unknown`), retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
-- **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`13960.81 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.jsonld
-- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`9095.91 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.json
-- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`9094.70 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.ndjson
+- **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`13960.84 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.jsonld
+- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`9095.96 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.json
+- **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`9094.75 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.ndjson
 - **Feed JSON Schema & Compatibility Contract (`credentials.feed.schema.json`)**: Versioned Draft-07 JSON Schema and explicit SemVer compatibility policy (additive optional fields keep `1.x`; breaking changes bump major version). File: [credentials.feed.schema.json](./credentials.feed.schema.json) (`8.86 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.feed.schema.json
-- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`1.87 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.delta.json
+- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`1.95 KB`) | Raw: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/credentials.delta.json
 
 ---
 *Generated automatically from live archive data. See [GitHub Actions](https://github.com/VojislavMiloradovic/my-credentials/actions) for build logs.*

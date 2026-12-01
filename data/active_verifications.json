@@ -4325,6 +4325,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url": {
+    "last_verified_at": "2026-12-01T14:09:47.795706+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credly.com/badges/455c75bc-68bd-455c-8162-9f22617ffed1/linked_in_profile": {
     "last_verified_at": "2026-11-27T11:29:27.602280+00:00",
     "http_status": 200,
