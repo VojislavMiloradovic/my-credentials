@@ -107,12 +107,12 @@ Each platform declares a fingerprint schema specifying exactly which fields cons
 ```python
 FINGERPRINT_SCHEMAS = {
     "microsoft-learn": {
-        "fields": ["title", "grantedOn", "category", "verify_url", "retired"],
+        "fields": ["title", "grantedOn", "category", "verify_url"],
         "canonical_issuer": "Microsoft",
         "id_field": "id",
     },
     "credly": {
-        "fields": ["title", "date", "issuer_name", "type", "verify_url", "retired"],
+        "fields": ["title", "date", "issuer_name", "type", "verify_url"],
         "id_field": "id",
     },
     # ... other platforms
@@ -123,18 +123,18 @@ FINGERPRINT_SCHEMAS = {
 
 | Platform | Fields Hashed |
 |----------|---------------|
-| microsoft-learn | title, grantedOn, category, verify_url, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Microsoft) |
-| credly | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
-| aws-skills | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
-| google-skills | title, date, issuer_name, type, verify_url, retired, retirement_source, retirement_reason, retired_at |
-| linkedin-certifications | title, issued, authority, verify_url, retired, retirement_source, retirement_reason, retired_at |
-| google-developer (public) | title, description, source, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Google) |
-| google-developer (detailed) | title, description, source, retired, retirement_source, retirement_reason, retired_at (+ canonical issuer: Google) |
+| microsoft-learn | title, grantedOn, category, verify_url (+ canonical issuer: Microsoft) |
+| credly | title, date, issuer_name, type, verify_url |
+| aws-skills | title, date, issuer_name, type, verify_url |
+| google-skills | title, date, issuer_name, type, verify_url |
+| linkedin-certifications | title, issued, authority, verify_url |
+| google-developer (public) | title, description, source (+ canonical issuer: Google) |
+| google-developer (detailed) | title, description, source (+ canonical issuer: Google) |
 
 ### Schema Version Migration
-- **Current version**: `2` (defined in `CURRENT_FINGERPRINT_SCHEMA_VERSION`)
+- **Current version**: `3` (defined in `CURRENT_FINGERPRINT_SCHEMA_VERSION`; v3 removed `retired` from semantic content fields because retirement status is applied post-loss-guard as enrichment metadata)
 - **Migration behavior**: When baseline schema version doesn't match current, `load_baseline()` returns `None`, triggering clean regeneration on next pipeline run
-- **Baseline format**: Added `"fingerprint_schema_version": 2` to all baseline JSON files
+- **Baseline format**: Stores `"fingerprint_schema_version": 3` in all regenerated baseline JSON files
 - **Migration is automatic**: No manual intervention needed; next pipeline run regenerates baselines
 
 ### Deprecated: Global VOLATILE_FIELDS
