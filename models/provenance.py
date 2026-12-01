@@ -209,9 +209,8 @@ def classify_credential_evidence(
     elif url_kind == VerificationUrlKind.PROFILE_PAGE:
         evidence_level = EvidenceLevel.ISSUER_PROFILE
     elif url_kind == VerificationUrlKind.CATALOG_PAGE:
-        if (
-            p == "linkedin-certifications"
-            and not _is_linkedin_learning_certificate_url(raw_url)
+        if p == "linkedin-certifications" and not _is_linkedin_learning_certificate_url(
+            raw_url
         ):
             evidence_level = EvidenceLevel.SELF_REPORTED
         else:
