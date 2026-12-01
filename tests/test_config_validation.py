@@ -117,10 +117,13 @@ class TestLycheeToml:
             data = tomllib.load(f)
 
         hosts = data["hosts"]
-        assert "linkedin.com" in hosts
-        assert "credly.com" in hosts
-        assert hosts["linkedin.com"]["concurrency"] == 2
-        assert hosts["credly.com"]["concurrency"] == 2
+        assert isinstance(hosts, dict)
+        linkedin_cfg = hosts.get("linkedin.com")
+        credly_cfg = hosts.get("credly.com")
+        assert isinstance(linkedin_cfg, dict)
+        assert isinstance(credly_cfg, dict)
+        assert linkedin_cfg.get("concurrency") == 2
+        assert credly_cfg.get("concurrency") == 2
 
 
 class TestRetiredUrlsJson:
