@@ -163,6 +163,68 @@ class TestEvidenceClassification:
             == VerificationUrlKind.CREDENTIAL_ASSERTION
         )
 
+    @pytest.mark.parametrize(
+        "platform,spoofed_url,expected_status,expected_evidence,expected_kind",
+        [
+            (
+                "microsoft-learn",
+                "https://evil.example/learn.microsoft.com/en-us/credentials/123",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.PLATFORM_ACTIVITY,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+            (
+                "microsoft-learn",
+                "https://evil-learn.microsoft.com/en-us/users/alice/",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.PLATFORM_ACTIVITY,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+            (
+                "microsoft-learn",
+                "https://learn.microsoft.com@evil.example/en-us/credentials/123",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.PLATFORM_ACTIVITY,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+            (
+                "microsoft-learn",
+                "javascript:learn.microsoft.com/en-us/credentials/123",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.PLATFORM_ACTIVITY,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+            (
+                "linkedin-certifications",
+                "https://evil.example/credly.com/badges/abc-123",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.SELF_REPORTED,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+            (
+                "linkedin-certifications",
+                "https://evil.example/linkedin.com/learning/certificates/abc123",
+                VerificationStatus.UNVERIFIED,
+                EvidenceLevel.SELF_REPORTED,
+                VerificationUrlKind.CATALOG_PAGE,
+            ),
+        ],
+    )
+    def test_spoofed_or_embedded_domains_not_elevated(
+        self,
+        platform,
+        spoofed_url,
+        expected_status,
+        expected_evidence,
+        expected_kind,
+    ):
+        status, evidence, url_kind = classify_credential_evidence(
+            platform, RetrievalMethod.API, url=spoofed_url
+        )
+        assert status == expected_status
+        assert evidence == expected_evidence
+        assert url_kind == expected_kind
+
 
 class TestPydanticAutoClassification:
     """Tests that L1 Pydantic models automatically populate evidence fields."""
