@@ -427,7 +427,8 @@ uv run pytest tests/integration/test_aws_skills_pipeline.py::TestAwsSkillsRetire
 
 Validates pragmatic evidence classification across `models/provenance.py`, Pydantic models, `generate_jsonld.py`, and `cross_artifact_validator.py`:
 
-- **Evidence & URL Taxonomy**: Verifies `EvidenceLevel` (`issuer_credential`, `issuer_profile`, `platform_activity`, `self_reported`) and `VerificationUrlKind` (`credential_assertion`, `profile_page`, `catalog_page`, `none`) across all 6 platforms and external issuer patterns (Credly, SAP Badger, Skilljar, Accredible, Microsoft Learn Share API, Google Cloud Skills, Cognitive Class, NVIDIA, OPSWAT, Oracle, Tigera).
+- **Evidence & URL Taxonomy**: Verifies `EvidenceLevel` (`issuer_credential`, `issuer_profile`, `platform_activity`, `self_reported`) and `VerificationUrlKind` (`credential_assertion`, `profile_page`, `catalog_page`, `none`) across all 6 platforms and external issuer patterns (Credly, SAP Badger, Skilljar, Accredible, Microsoft Learn Share API, Google Cloud Skills, Cognitive Class, NVIDIA, OPSWAT, Oracle, Tigera) using `urlparse` hostname and path matching rather than raw substring checks.
+- **Spoofed & Malformed URL Guards**: Ensures path-embedded domains, lookalike host prefixes, userinfo `@` host tricks, and non-HTTP(S) schemes are not elevated to `issuer_credential` or `issuer_profile`.
 - **Precedence Rules**: Ensures `retired=True` always yields `"retired"`, `expired`/`revoked` yields `"expired"`, scraped/API assertions start `"verified"`, unprobed exported assertions (e.g., LinkedIn external certs) start `"unverified"`, and unbacked records are `"unknown"`.
 - **Archive Parser Edge Cases**: Covers deprecated `[Title][[Title](url)]` nested brackets, escaped `\|` table pipes, and plain-text Google Developer URLs.
 
