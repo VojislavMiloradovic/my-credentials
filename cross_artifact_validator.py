@@ -1180,6 +1180,30 @@ class CrossArtifactValidator:
                 if not isinstance(delta_data, dict):
                     delta_detail = "delta root is not an object"
                 else:
+                    schema_ok = True
+                    schema_err = ""
+                    if (
+                        isinstance(schema_obj, dict)
+                        and isinstance(schema_obj.get("$defs"), dict)
+                        and "deltaFeed" in schema_obj["$defs"]
+                    ):
+                        delta_schema = {
+                            "$schema": schema_obj.get(
+                                "$schema",
+                                "http://json-schema.org/draft-07/schema#",
+                            ),
+                            "$defs": schema_obj["$defs"],
+                            "$ref": "#/$defs/deltaFeed",
+                        }
+                        try:
+                            jsonschema.validate(instance=delta_data, schema=delta_schema)
+                        except (
+                            jsonschema.exceptions.ValidationError,
+                            jsonschema.exceptions.SchemaError,
+                        ) as e:
+                            schema_ok = False
+                            schema_err = str(e.message)
+
                     added = delta_data.get("added", [])
                     updated = delta_data.get("updated", [])
                     removed = delta_data.get("removed", [])
@@ -1225,6 +1249,30 @@ class CrossArtifactValidator:
                         and counts_obj.get("removed") == len(removed)
                         and delta_total == len(feed_creds)
                     )
+                    summary_ok = True
+                    summary_obj = delta_data.get("summaryByPlatform")
+                    if summary_obj is not None:
+                        expected_summary: dict[str, dict[str, int]] = {}
+                        for bucket, entries in (
+                            ("added", added),
+                            ("updated", updated),
+                            ("removed", removed),
+                        ):
+                            for entry in entries:
+                                if not isinstance(entry, dict):
+                                    continue
+                                plat = str(entry.get("platform") or "unknown")
+                                if plat not in expected_summary:
+                                    expected_summary[plat] = {
+                                        "added": 0,
+                                        "updated": 0,
+                                        "removed": 0,
+                                    }
+                                expected_summary[plat][bucket] += 1
+                        summary_ok = summary_obj == dict(
+                            sorted(expected_summary.items())
+                        )
+
                     feed_hash = (
                         feed_data.get("contentHash")
                         if isinstance(feed_data, dict)
@@ -1242,16 +1290,21 @@ class CrossArtifactValidator:
                         and delta_data.get("totalCount") == len(feed_creds)
                     )
                     delta_ok = (
-                        sets_disjoint
+                        schema_ok
+                        and sets_disjoint
                         and present_in_feed
                         and counts_match
+                        and summary_ok
                         and hash_match
                     )
                     if not delta_ok:
                         delta_detail = (
-                            f"disjoint={sets_disjoint}, in_feed={present_in_feed}, "
-                            f"counts={counts_match}, hash={hash_match}"
+                            f"schema={schema_ok}, disjoint={sets_disjoint}, "
+                            f"in_feed={present_in_feed}, counts={counts_match}, "
+                            f"summary={summary_ok}, hash={hash_match}"
                         )
+                        if schema_err:
+                            delta_detail += f" ({schema_err})"
             except json.JSONDecodeError as e:
                 delta_detail = f"parse error: {e}"
 
