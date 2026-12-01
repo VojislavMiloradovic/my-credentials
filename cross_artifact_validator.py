@@ -1196,7 +1196,9 @@ class CrossArtifactValidator:
                             "$ref": "#/$defs/deltaFeed",
                         }
                         try:
-                            jsonschema.validate(instance=delta_data, schema=delta_schema)
+                            jsonschema.validate(
+                                instance=delta_data, schema=delta_schema
+                            )
                         except (
                             jsonschema.exceptions.ValidationError,
                             jsonschema.exceptions.SchemaError,
