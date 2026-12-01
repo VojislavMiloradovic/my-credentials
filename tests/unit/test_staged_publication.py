@@ -318,6 +318,58 @@ class TestStagedPublicationOrchestrator:
         assert (temp_dir / "README.md").read_text(encoding="utf-8") == "OLD_README\n"
         assert (temp_dir / "llms.txt").read_text(encoding="utf-8") == "OLD_LLMS\n"
 
+    def test_promote_rejects_invalid_feed_delta_or_ndjson_schema(self, temp_dir):
+        _seed_mini_repo(temp_dir)
+        stage_rel = ".staging_schema_gate"
+        assert (
+            publish_staged.main(
+                [
+                    "--root-dir",
+                    str(temp_dir),
+                    "--mode",
+                    "downstream",
+                    "--stage-only",
+                    "--stage-dir",
+                    stage_rel,
+                ]
+            )
+            == 0
+        )
+
+        stage_dir = temp_dir / stage_rel
+        delta_path = stage_dir / "credentials.delta.json"
+        feed_path = stage_dir / "credentials.feed.json"
+        ndjson_path = stage_dir / "credentials.ndjson"
+
+        orig_delta = delta_path.read_text(encoding="utf-8")
+        orig_feed = feed_path.read_text(encoding="utf-8")
+
+        # 1. Invalid delta schema blocks promotion
+        bad_delta = json.loads(orig_delta)
+        bad_delta["added"] = [{"id": "missing-required-fields"}]
+        delta_path.write_text(json.dumps(bad_delta), encoding="utf-8")
+        with pytest.raises(RuntimeError, match="credentials.delta.json failed schema"):
+            publish_staged.main(
+                ["--root-dir", str(temp_dir), "--promote-stage", stage_rel]
+            )
+        assert (temp_dir / "README.md").read_text(encoding="utf-8") == "OLD_README\n"
+
+        # 2. Invalid feed schema blocks promotion
+        delta_path.write_text(orig_delta, encoding="utf-8")
+        bad_feed = json.loads(orig_feed)
+        bad_feed["totalCount"] = -5
+        feed_path.write_text(json.dumps(bad_feed), encoding="utf-8")
+        with pytest.raises(RuntimeError, match="credentials.feed.json failed schema"):
+            publish_staged.main(
+                ["--root-dir", str(temp_dir), "--promote-stage", stage_rel]
+            )
+
+        # 3. Invalid NDJSON record fails validation before promotion
+        feed_path.write_text(orig_feed, encoding="utf-8")
+        ndjson_path.write_text('{"id": "bad-ndjson"}\n', encoding="utf-8")
+        with pytest.raises(RuntimeError, match="credentials.ndjson line 1 failed"):
+            publish_staged.validate_staged_schemas(stage_dir)
+
 
 class TestValidatorFeedAndL1Parity:
     """Verify cross_artifact_validator checks for L1 hash parity, feeds, and UTC dates."""
