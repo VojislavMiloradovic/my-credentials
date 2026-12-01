@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-01T14:22:06.092339+00:00",
+  "timestamp": "2026-12-01T14:51:12.853496+00:00",
   "summary": {
-    "total": 120,
-    "passed": 120,
+    "total": 119,
+    "passed": 119,
     "failed": 0,
     "warnings": 0
   },
@@ -60,9 +60,9 @@
       "jsonld_count": 860,
       "llms_txt_count": 860,
       "llms_full_count": 1,
-      "retired_in_source": 10,
-      "retired_in_archive": 10,
-      "retired_in_jsonld": 10,
+      "retired_in_source": 0,
+      "retired_in_archive": 0,
+      "retired_in_jsonld": 0,
       "latest_record_date_source": "2026-12-01T00:00:00+00:00",
       "latest_record_date_archive": "2026-12-01T00:00:00+00:00",
       "latest_record_date_jsonld": "2026-12-01T00:00:00+00:00"
@@ -132,7 +132,7 @@
       "passed": true,
       "expected": "> 0",
       "actual": 860,
-      "message": "Source snapshot has 860 records (10 retired)",
+      "message": "Source snapshot has 860 records (0 retired)",
       "severity": "warning"
     },
     {
@@ -186,7 +186,7 @@
       "passed": true,
       "expected": "> 0",
       "actual": 860,
-      "message": "Complete archive has 860 records (10 retired)",
+      "message": "Complete archive has 860 records (0 retired)",
       "severity": "error"
     },
     {
@@ -375,7 +375,7 @@
       "passed": true,
       "expected": "> 0",
       "actual": 860,
-      "message": "JSON-LD has 860 credentials (10 retired)",
+      "message": "JSON-LD has 860 credentials (0 retired)",
       "severity": "error"
     },
     {
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=df0a3b688b083313... with compatibilityPolicy",
-      "actual": "snapshotId=1.0:df0a3b688b083313, contentHash=df0a3b688b083313..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.0:df0a3b688b083313) and contentHash verified",
+      "expected": "contentHash=962e9f46b766dcbd... with compatibilityPolicy",
+      "actual": "snapshotId=1.0:962e9f46b766dcbd, contentHash=962e9f46b766dcbd..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.0:962e9f46b766dcbd) and contentHash verified",
       "severity": "error"
     },
     {
@@ -948,15 +948,6 @@
       "actual": "included",
       "message": "llms-full.txt includes credly-complete.md",
       "severity": "error"
-    },
-    {
-      "check": "retired_consistency_archive_vs_jsonld",
-      "platform": "credly",
-      "passed": true,
-      "expected": 10,
-      "actual": 10,
-      "message": "Retired count: archive=10 vs jsonld=10 [OK]",
-      "severity": "warning"
     },
     {
       "check": "count_consistency_complete_vs_index",
