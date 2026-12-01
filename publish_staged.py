@@ -19,6 +19,7 @@ Supports:
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import shlex
 import shutil
@@ -28,6 +29,9 @@ import tempfile
 import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
+from typing import Any
+
+import jsonschema
 
 ROOT_CODE_GLOBS = ("*.py",)
 ROOT_STATIC_FILES = (
@@ -207,7 +211,158 @@ class _PromotionRollbackLog:
                 pass
 
 
-def promote_staged_artifacts(root_dir: Path, stage_dir: Path) -> list[str]:
+def _item_schema_from_feed_schema(
+    schema_doc: dict[str, Any],
+) -> dict[str, Any] | None:
+    """Resolve credential record schema using shared $defs when available."""
+    defs = schema_doc.get("$defs")
+    if isinstance(defs, dict) and "credentialRecord" in defs:
+        return {
+            "$schema": schema_doc.get(
+                "$schema", "http://json-schema.org/draft-07/schema#"
+            ),
+            "$defs": defs,
+            "$ref": "#/$defs/credentialRecord",
+        }
+    raw_items = schema_doc.get("properties", {}).get("credentials", {}).get("items")
+    return raw_items if isinstance(raw_items, dict) else None
+
+
+def validate_staged_schemas(stage_dir: Path) -> None:
+    """
+    Validate staged credentials.feed.json, credentials.delta.json, and
+    credentials.ndjson against staged credentials.feed.schema.json.
+    """
+    stage_resolved = stage_dir.resolve()
+    schema_path = stage_resolved / "credentials.feed.schema.json"
+    feed_path = stage_resolved / "credentials.feed.json"
+    delta_path = stage_resolved / "credentials.delta.json"
+    ndjson_path = stage_resolved / "credentials.ndjson"
+
+    for req_path, label in (
+        (schema_path, "credentials.feed.schema.json"),
+        (feed_path, "credentials.feed.json"),
+        (delta_path, "credentials.delta.json"),
+    ):
+        if not req_path.is_file():
+            raise RuntimeError(f"Staged schema check failed: missing {label}")
+
+    try:
+        schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
+        feed_data = json.loads(feed_path.read_text(encoding="utf-8"))
+        delta_data = json.loads(delta_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(
+            f"Staged schema check failed to parse JSON: {exc}"
+        ) from exc
+
+    if not isinstance(schema_doc, dict):
+        raise RuntimeError(
+            "Staged credentials.feed.schema.json must be a JSON object"
+        )
+
+    try:
+        jsonschema.Draft7Validator.check_schema(schema_doc)
+        jsonschema.validate(instance=feed_data, schema=schema_doc)
+    except (
+        jsonschema.exceptions.SchemaError,
+        jsonschema.exceptions.ValidationError,
+    ) as exc:
+        raise RuntimeError(
+            f"Staged credentials.feed.json failed schema validation: {exc.message}"
+        ) from exc
+
+    feed_creds = feed_data.get("credentials", [])
+    if feed_data.get("totalCount") != len(feed_creds):
+        raise RuntimeError(
+            "Staged credentials.feed.json totalCount does not match credentials length"
+        )
+    seen_ids: set[str] = set()
+    for item in feed_creds:
+        item_id = str(item.get("id") or "").strip() if isinstance(item, dict) else ""
+        if not item_id or item_id in seen_ids:
+            raise RuntimeError(
+                f"Staged credentials.feed.json has empty or duplicate id: {item_id!r}"
+            )
+        seen_ids.add(item_id)
+
+    defs = schema_doc.get("$defs")
+    item_schema = _item_schema_from_feed_schema(schema_doc)
+    if isinstance(defs, dict) and "deltaFeed" in defs:
+        delta_schema = {
+            "$schema": schema_doc.get(
+                "$schema", "http://json-schema.org/draft-07/schema#"
+            ),
+            "$defs": defs,
+            "$ref": "#/$defs/deltaFeed",
+        }
+        try:
+            jsonschema.validate(instance=delta_data, schema=delta_schema)
+        except (
+            jsonschema.exceptions.SchemaError,
+            jsonschema.exceptions.ValidationError,
+        ) as exc:
+            raise RuntimeError(
+                f"Staged credentials.delta.json failed schema validation: {exc.message}"
+            ) from exc
+    else:
+        if not isinstance(delta_data, dict):
+            raise RuntimeError("Staged credentials.delta.json must be a JSON object")
+        for key in ("added", "updated"):
+            entries = delta_data.get(key)
+            if not isinstance(entries, list):
+                raise RuntimeError(
+                    f"Staged credentials.delta.json '{key}' must be a list"
+                )
+            if item_schema is not None:
+                for entry in entries:
+                    try:
+                        jsonschema.validate(instance=entry, schema=item_schema)
+                    except jsonschema.exceptions.ValidationError as exc:
+                        raise RuntimeError(
+                            f"Staged delta '{key}' record failed schema: {exc.message}"
+                        ) from exc
+
+    if ndjson_path.is_file() and item_schema is not None:
+        validator = jsonschema.Draft7Validator(item_schema)
+        for idx, raw_line in enumerate(
+            ndjson_path.read_text(encoding="utf-8").splitlines(), start=1
+        ):
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+                validator.validate(rec)
+            except (
+                json.JSONDecodeError,
+                jsonschema.exceptions.ValidationError,
+            ) as exc:
+                raise RuntimeError(
+                    f"Staged credentials.ndjson line {idx} failed validation: {exc}"
+                ) from exc
+
+
+def _should_verify_schemas(root_resolved: Path, stage_resolved: Path) -> bool:
+    if (stage_resolved / "credentials.feed.schema.json").is_file():
+        return True
+    return any(
+        (stage_resolved / name).is_file()
+        and _files_differ(stage_resolved / name, root_resolved / name)
+        for name in (
+            "credentials.feed.json",
+            "credentials.delta.json",
+            "credentials.ndjson",
+        )
+    )
+
+
+def promote_staged_artifacts(
+    root_dir: Path,
+    stage_dir: Path,
+    *,
+    verify_schemas: bool | None = None,
+) -> list[str]:
     """
     Atomically promote generated outputs, baselines, fixtures, and archive deletions
     from stage_dir into root_dir. Rolls back all changes if any replacement fails.
@@ -216,6 +371,14 @@ def promote_staged_artifacts(root_dir: Path, stage_dir: Path) -> list[str]:
     stage_resolved = stage_dir.resolve()
     if not stage_resolved.is_dir():
         raise FileNotFoundError(f"Staging directory does not exist: {stage_resolved}")
+
+    must_verify = (
+        verify_schemas
+        if verify_schemas is not None
+        else _should_verify_schemas(root_resolved, stage_resolved)
+    )
+    if must_verify:
+        validate_staged_schemas(stage_resolved)
 
     promoted_paths: list[str] = []
     backup_dir = Path(
@@ -393,6 +556,8 @@ def run_staged_validations(
     python_exe: str = sys.executable,
 ) -> None:
     """Validate staged artifacts inside stage_dir before promotion."""
+    validate_staged_schemas(stage_dir)
+
     if not skip_cross_validation:
         resolved_report = (
             str(report_path.resolve())
@@ -518,7 +683,11 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.promote_stage:
         stage_dir = _resolve_stage_path(root_dir, args.promote_stage)
-        promoted = promote_staged_artifacts(root_dir, stage_dir)
+        promoted = promote_staged_artifacts(
+            root_dir,
+            stage_dir,
+            verify_schemas=not args.skip_validation,
+        )
         print(
             f"[STAGE] Promoted {len(promoted)} changed path(s) atomically: "
             f"{', '.join(promoted) if promoted else '(no changes)'}"
@@ -557,7 +726,11 @@ def main(argv: list[str] | None = None) -> int:
                 report_path=report_path,
             )
 
-        promoted = promote_staged_artifacts(root_dir, stage_dir)
+        promoted = promote_staged_artifacts(
+            root_dir,
+            stage_dir,
+            verify_schemas=not args.skip_validation,
+        )
         print(
             f"[STAGE] Validation passed. Promoted {len(promoted)} changed path(s) atomically: "
             f"{', '.join(promoted) if promoted else '(no changes)'}"
