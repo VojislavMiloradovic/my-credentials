@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # Credly Verified Credentials -- Part 16
 
-> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-11-part-17.md](./credly-2026-11-part-17.md) | [Complete Archive](./credly-complete.md)
+> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-12-part-17.md](./credly-2026-12-part-17.md) | [Complete Archive](./credly-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
@@ -72,5 +72,5 @@ artifacts: complete, index
 | 2026-10-28 | [Streamline Identity Governance with Workflows](https://www.credly.com/badges/984861ae-3ade-45cf-bf5b-b7a99316dab6/public_url) | Okta | Credly Verified Badge |
 
 ---
-> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-11-part-17.md](./credly-2026-11-part-17.md)
+> **Navigation:** Prev: [credly-2026-10-part-15.md](./credly-2026-10-part-15.md) | [Index](./credly-index.md) | Next: [credly-2026-12-part-17.md](./credly-2026-12-part-17.md)
 

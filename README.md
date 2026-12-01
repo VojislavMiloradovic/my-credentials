@@ -142,15 +142,16 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 859
-**Total Verified Skills Mapped:** 3037
+**Total Portfolio Credentials:** 860
+**Total Verified Skills Mapped:** 3043
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 859 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-11-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-11-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 860 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-01 | [Data Science with Scala](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url) | IBM | Credly Verified Badge |
 | 2026-11-30 | [Getting Started with Microservices with Istio and IBM Cloud Kubernetes Service](https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/public_url) | IBM | Credly Verified Badge |
 | 2026-11-29 | [Cloud DevOps](https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/public_url) | Intel | Credly Verified Badge |
 | 2026-11-29 | [Ethernet Fundamentals](https://www.credly.com/badges/ca5d1d24-f255-4b41-84ac-71c7635343a1/public_url) | Intel | Credly Verified Badge |
@@ -160,7 +161,6 @@ Showing latest 10 of 859 credentials. View full dataset via [Platform Archive In
 | 2026-11-27 | [Grow Your Monetization with Google Ad Manager](https://www.credential.net/0ac62d3d-c98d-421a-9865-88b141305660) | Skillshop | Credly External Badge |
 | 2026-11-27 | [Search Ads 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/339d7cc4-4f60-4e8d-9d50-c97d6cf17f77) | Skillshop | Credly External Badge |
 | 2026-11-26 | [Campaign manager 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/ab09b555-47f4-4d26-9197-e1c6e2113de6) | Skillshop | Credly External Badge |
-| 2026-11-26 | [Display & Video 360 Certification (2026)](https://api.accredible.com/v1/obi/badge_assertions/22d872d3-a573-4ca0-b4d4-02aab9193c4a) | Skillshop | Credly External Badge |
 <!-- CREDLY_BADGES_END -->
 
 
