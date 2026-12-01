@@ -257,9 +257,7 @@ def validate_staged_schemas(stage_dir: Path) -> None:
         ) from exc
 
     if not isinstance(schema_doc, dict):
-        raise RuntimeError(
-            "Staged credentials.feed.schema.json must be a JSON object"
-        )
+        raise TypeError("Staged credentials.feed.schema.json must be a JSON object")
 
     try:
         jsonschema.Draft7Validator.check_schema(schema_doc)
@@ -307,13 +305,11 @@ def validate_staged_schemas(stage_dir: Path) -> None:
             ) from exc
     else:
         if not isinstance(delta_data, dict):
-            raise RuntimeError("Staged credentials.delta.json must be a JSON object")
+            raise TypeError("Staged credentials.delta.json must be a JSON object")
         for key in ("added", "updated"):
             entries = delta_data.get(key)
             if not isinstance(entries, list):
-                raise RuntimeError(
-                    f"Staged credentials.delta.json '{key}' must be a list"
-                )
+                raise TypeError(f"Staged credentials.delta.json '{key}' must be a list")
             if item_schema is not None:
                 for entry in entries:
                     try:
