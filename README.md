@@ -236,8 +236,8 @@ All structured machine outputs are generated directly from normalized L1 records
 - **[credentials.jsonld](./credentials.jsonld)** — Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` linked data for Semantic Web and JSON-LD consumers.
 - **[credentials.feed.json](./credentials.feed.json)** — Compact, minified single-file JSON feed (`schemaVersion: "1.0"`) with `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential objects (omitting Schema.org `@context`/`@type` boilerplate) for token-efficient AI and programmatic ingestion.
 - **[credentials.ndjson](./credentials.ndjson)** — Newline-delimited JSON stream (one compact credential record per line) for streaming parsers, `jq`, and RAG chunking.
-- **[credentials.feed.schema.json](./credentials.feed.schema.json)** — Published Draft-07 JSON Schema and explicit SemVer compatibility contract (additive optional fields preserve `1.x` compatibility; breaking changes bump the major `schemaVersion`).
-- **[credentials.delta.json](./credentials.delta.json)** — Incremental delta and changelog feed (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can check for changes without re-downloading the full compact feed.
+- **[credentials.feed.schema.json](./credentials.feed.schema.json)** — Published Draft-07 JSON Schema (sharing `#/$defs/credentialRecord` and `#/$defs/deltaFeed`) and explicit SemVer compatibility contract enforced before staged promotion.
+- **[credentials.delta.json](./credentials.delta.json)** — Semantic incremental delta feed (`snapshotId`, `previousSnapshotId`, `contentHash`, `summaryByPlatform`, `metadataRefreshedCount`, `added`, `updated` with `changedFields`, `removed`), filtering out volatile `retrievedAt`-only scrape refreshes so consumers fetch only real credential changes.
 
 ## Other Profiles
 * [Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)
