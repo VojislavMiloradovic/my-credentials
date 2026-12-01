@@ -23,7 +23,7 @@ from loss_guard import (
 )
 
 # Current fingerprint schema version - must match loss_guard.CURRENT_FINGERPRINT_SCHEMA_VERSION
-TEST_FINGERPRINT_SCHEMA_VERSION = 2
+TEST_FINGERPRINT_SCHEMA_VERSION = 3
 
 
 class TestComputeContentHash:
@@ -110,6 +110,39 @@ class TestComputeContentHash:
         assert compute_content_hash(record1, "id") == compute_content_hash(
             record2, "id"
         )
+
+    def test_compute_content_hash_ignores_retired_metadata_in_schemas(self):
+        """Post-guard retired enrichment must not alter schema-driven content hashes."""
+        from models.fingerprint_schemas import FINGERPRINT_SCHEMAS
+
+        for platform, schema in FINGERPRINT_SCHEMAS.items():
+            assert "retired" not in schema["fields"], f"{platform} schema must exclude 'retired'"
+            base_record = {
+                "id": "rec-1",
+                "license": "lic-1",
+                "title": "Sample Credential",
+                "date": "2026-01-01",
+                "grantedOn": "2026-01-01",
+                "issued": "2026-01-01",
+                "category": "Badge",
+                "issuer_name": "Microsoft",
+                "authority": "Microsoft",
+                "type": "Applied Skills",
+                "description": "Completed lab",
+                "source": "external",
+                "verify_url": "https://example.com/verify/1",
+                "retired": False,
+            }
+            retired_record = {
+                **base_record,
+                "retired": True,
+                "retirement_reason": "Retired by provider",
+                "retired_at": "2026-11-28",
+            }
+            id_field = schema.get("id_field", "id")
+            base_hash = compute_content_hash(base_record, id_field, platform)
+            retired_hash = compute_content_hash(retired_record, id_field, platform)
+            assert base_hash == retired_hash
 
 
 class TestExtractRecordId:
