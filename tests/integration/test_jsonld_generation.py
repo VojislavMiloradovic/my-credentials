@@ -16,6 +16,7 @@ from generate_jsonld import (
     MARKER_START,
     _infer_date_precision,
     build_compact_feed_payload,
+    build_delta_schema_document,
     build_feed_delta_payload,
     build_feed_schema_document,
     clean_str,
@@ -25,6 +26,7 @@ from generate_jsonld import (
     main,
     parse_archive_monoliths,
     to_compact_record,
+    validate_delta_payload,
     validate_feed_payload,
     validate_jsonld,
 )
@@ -647,6 +649,7 @@ class TestJsonLdMain:
         ]
         prev_feed = build_compact_feed_payload(prev_creds)
         schema_doc = build_feed_schema_document()
+        delta_schema = build_delta_schema_document(schema_doc)
         jsonschema.validate(instance=prev_feed, schema=schema_doc)
 
         # Identical items produce identical contentHash even across calls
@@ -657,7 +660,25 @@ class TestJsonLdMain:
         no_change_delta = build_feed_delta_payload(prev_feed_2, prev_feed)
         assert no_change_delta["changed"] is False
         assert no_change_delta["unchangedCount"] == 3
+        assert no_change_delta["metadataRefreshedCount"] == 0
         assert no_change_delta["counts"] == {"added": 0, "updated": 0, "removed": 0}
+        assert no_change_delta["summaryByPlatform"] == {}
+        jsonschema.validate(instance=no_change_delta, schema=delta_schema)
+
+        # Volatile retrievedAt-only refreshes do not inflate updated[]
+        refreshed_creds = [
+            {**c, "retrievedAt": "2026-11-05T00:00:00+00:00"} for c in prev_creds
+        ]
+        refreshed_feed = build_compact_feed_payload(
+            refreshed_creds, previous_content_hash=prev_feed["contentHash"]
+        )
+        refreshed_delta = build_feed_delta_payload(refreshed_feed, prev_feed)
+        assert refreshed_delta["changed"] is False
+        assert refreshed_delta["unchangedCount"] == 3
+        assert refreshed_delta["metadataRefreshedCount"] == 3
+        assert refreshed_delta["counts"] == {"added": 0, "updated": 0, "removed": 0}
+        assert refreshed_delta["summaryByPlatform"] == {}
+        jsonschema.validate(instance=refreshed_delta, schema=delta_schema)
 
         curr_creds = [
             prev_creds[0],
@@ -692,7 +713,15 @@ class TestJsonLdMain:
         assert delta["previousSnapshotId"] == prev_feed["snapshotId"]
         assert delta["snapshotId"] == curr_feed["snapshotId"]
         assert delta["unchangedCount"] == 1
+        assert delta["metadataRefreshedCount"] == 0
         assert delta["counts"] == {"added": 1, "updated": 1, "removed": 1}
+        assert delta["summaryByPlatform"] == {
+            "aws-skills": {"added": 1, "updated": 0, "removed": 0},
+            "credly": {"added": 0, "updated": 1, "removed": 1},
+        }
         assert [x["id"] for x in delta["added"]] == ["aws-skills:add-1"]
         assert [x["id"] for x in delta["updated"]] == ["credly:upd-1"]
+        assert delta["updated"][0]["changedFields"] == ["name", "sourceHash"]
         assert [x["id"] for x in delta["removed"]] == ["credly:rem-1"]
+        jsonschema.validate(instance=delta, schema=delta_schema)
+        validate_delta_payload(delta)
