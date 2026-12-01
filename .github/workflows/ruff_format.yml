@@ -1,0 +1,53 @@
+name: Ruff Format Fix
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: git-push-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ruff-format:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
+        with:
+          version: "0.12.3"
+          python-version: "3.11"
+          cache-dependency-glob: "uv.lock"
+
+      - name: Install dependencies
+        run: uv sync --frozen --extra dev
+
+      - name: Run ruff format
+        run: uv run ruff format .
+
+      - name: Verify ruff format
+        run: uv run ruff format --check .
+
+      - name: Commit and push formatting fixes
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo "All Python files are already formatted. Nothing to commit."
+            exit 0
+          fi
+
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add -u
+          git commit -m "style: apply ruff format"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
