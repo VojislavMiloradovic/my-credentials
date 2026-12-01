@@ -291,10 +291,96 @@ FEED_JSON_SCHEMA = {
     "$id": FEED_SCHEMA_URL,
     "title": "Compact Credentials Machine Feed Schema",
     "description": (
-        "Versioned public contract for credentials.feed.json and credentials.ndjson. "
-        "Additive optional fields preserve 1.x compatibility; breaking changes bump "
-        "schemaVersion major version."
+        "Versioned public contract for credentials.feed.json, credentials.ndjson, "
+        "and credentials.delta.json. Additive optional fields preserve 1.x "
+        "compatibility; breaking changes bump schemaVersion major version."
     ),
+    "$defs": {
+        "credentialRecord": COMPACT_ITEM_SCHEMA,
+        "removedRecord": {
+            "type": "object",
+            "properties": {
+                "id": {"type": "string"},
+                "platform": {"type": ["string", "null"]},
+                "sourceRecordId": {"type": ["string", "null"]},
+                "name": {"type": ["string", "null"]},
+            },
+            "required": ["id"],
+        },
+        "deltaUpdateRecord": {
+            "allOf": [
+                {"$ref": "#/$defs/credentialRecord"},
+                {
+                    "type": "object",
+                    "properties": {
+                        "changedFields": {
+                            "type": "array",
+                            "items": {"type": "string"},
+                        }
+                    },
+                },
+            ]
+        },
+        "platformDeltaSummary": {
+            "type": "object",
+            "properties": {
+                "added": {"type": "integer", "minimum": 0},
+                "updated": {"type": "integer", "minimum": 0},
+                "removed": {"type": "integer", "minimum": 0},
+            },
+            "required": ["added", "updated", "removed"],
+        },
+        "deltaFeed": {
+            "type": "object",
+            "properties": {
+                "$schema": {"type": "string"},
+                "schemaVersion": {"type": "string"},
+                "generatedAt": {"type": ["string", "null"]},
+                "snapshotId": {"type": "string"},
+                "contentHash": {"type": "string"},
+                "previousSnapshotId": {"type": ["string", "null"]},
+                "previousContentHash": {"type": ["string", "null"]},
+                "previousGeneratedAt": {"type": ["string", "null"]},
+                "hasPreviousSnapshot": {"type": "boolean"},
+                "changed": {"type": "boolean"},
+                "fullFeedUrl": {"type": "string"},
+                "totalCount": {"type": "integer", "minimum": 0},
+                "unchangedCount": {"type": "integer", "minimum": 0},
+                "metadataRefreshedCount": {"type": "integer", "minimum": 0},
+                "counts": {"$ref": "#/$defs/platformDeltaSummary"},
+                "summaryByPlatform": {
+                    "type": "object",
+                    "additionalProperties": {"$ref": "#/$defs/platformDeltaSummary"},
+                },
+                "added": {
+                    "type": "array",
+                    "items": {"$ref": "#/$defs/credentialRecord"},
+                },
+                "updated": {
+                    "type": "array",
+                    "items": {"$ref": "#/$defs/deltaUpdateRecord"},
+                },
+                "removed": {
+                    "type": "array",
+                    "items": {"$ref": "#/$defs/removedRecord"},
+                },
+            },
+            "required": [
+                "schemaVersion",
+                "generatedAt",
+                "snapshotId",
+                "contentHash",
+                "hasPreviousSnapshot",
+                "changed",
+                "totalCount",
+                "unchangedCount",
+                "counts",
+                "added",
+                "updated",
+                "removed",
+            ],
+        },
+    },
     "type": "object",
     "properties": {
         "$schema": {"type": "string"},
@@ -334,7 +420,7 @@ FEED_JSON_SCHEMA = {
         },
         "credentials": {
             "type": "array",
-            "items": COMPACT_ITEM_SCHEMA,
+            "items": {"$ref": "#/$defs/credentialRecord"},
         },
     },
     "required": [
@@ -354,6 +440,21 @@ def build_feed_schema_document() -> dict[str, Any]:
     schema_doc["x-schemaVersion"] = FEED_SCHEMA_VERSION
     schema_doc["x-compatibilityPolicy"] = FEED_COMPATIBILITY_POLICY
     return schema_doc
+
+
+def build_delta_schema_document(
+    feed_schema_doc: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Derive Draft-07 delta validation schema from feed schema $defs."""
+    base = feed_schema_doc or FEED_JSON_SCHEMA
+    defs = base.get("$defs")
+    if not isinstance(defs, dict) or "deltaFeed" not in defs:
+        raise ValueError("Feed schema missing '$defs.deltaFeed'.")
+    return {
+        "$schema": base.get("$schema", "http://json-schema.org/draft-07/schema#"),
+        "$defs": defs,
+        "$ref": "#/$defs/deltaFeed",
+    }
 
 
 def _atomic_write_text(filepath: str, content: str) -> None:
@@ -533,6 +634,21 @@ def validate_feed_payload(feed_payload: dict[str, Any]) -> None:
         sys.exit(1)
 
     print("Compact Machine Feed Schema Validation Passed successfully.")
+
+
+def validate_delta_payload(delta_payload: dict[str, Any]) -> None:
+    """Validates delta changelog payload against the shared schema contract."""
+    try:
+        delta_schema = build_delta_schema_document()
+        jsonschema.validate(instance=delta_payload, schema=delta_schema)
+    except jsonschema.exceptions.ValidationError as e:
+        print(f"Delta Feed Validation Error: {e.message}", file=sys.stderr)
+        sys.exit(1)
+    except (jsonschema.exceptions.SchemaError, ValueError) as e:
+        print(f"Delta Feed Schema Error: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    print("Delta Feed Schema Validation Passed successfully.")
 
 
 def extract_retrieved_at(lines: list[str]) -> str | None:
@@ -1297,19 +1413,41 @@ def build_compact_feed_payload(
     }
 
 
+DELTA_VOLATILE_FIELDS = frozenset({"retrievedAt"})
+
+
+def _semantic_record(item: dict[str, Any]) -> dict[str, Any]:
+    """Return a copy omitting volatile scrape-only fields (retrievedAt)."""
+    return {k: v for k, v in item.items() if k not in DELTA_VOLATILE_FIELDS}
+
+
+def _bump_platform_summary(
+    summary: dict[str, dict[str, int]], platform: Any, bucket: str
+) -> None:
+    plat = str(platform or "unknown")
+    if plat not in summary:
+        summary[plat] = {"added": 0, "updated": 0, "removed": 0}
+    summary[plat][bucket] += 1
+
+
 def build_feed_delta_payload(
     feed_payload: dict[str, Any],
     previous_feed: dict[str, Any] | None,
 ) -> dict[str, Any]:
-    """Build an incremental changelog/delta payload against the previous snapshot."""
+    """Build a semantic incremental changelog payload against the previous snapshot."""
     curr_items: list[dict[str, Any]] = [
         item for item in feed_payload.get("credentials", []) if isinstance(item, dict)
     ]
     curr_hash = str(feed_payload.get("contentHash") or "")
     curr_snapshot_id = str(feed_payload.get("snapshotId") or "")
+    delta_schema_ref = f"{FEED_SCHEMA_URL}#/$defs/deltaFeed"
 
     if previous_feed is None:
+        summary_by_platform: dict[str, dict[str, int]] = {}
+        for item in curr_items:
+            _bump_platform_summary(summary_by_platform, item.get("platform"), "added")
         return {
+            "$schema": delta_schema_ref,
             "schemaVersion": FEED_SCHEMA_VERSION,
             "generatedAt": feed_payload.get("generatedAt"),
             "snapshotId": curr_snapshot_id,
@@ -1322,11 +1460,13 @@ def build_feed_delta_payload(
             "fullFeedUrl": FEED_FULL_URL,
             "totalCount": len(curr_items),
             "unchangedCount": 0,
+            "metadataRefreshedCount": 0,
             "counts": {
                 "added": len(curr_items),
                 "updated": 0,
                 "removed": 0,
             },
+            "summaryByPlatform": dict(sorted(summary_by_platform.items())),
             "added": curr_items,
             "updated": [],
             "removed": [],
@@ -1349,30 +1489,46 @@ def build_feed_delta_payload(
 
     added: list[dict[str, Any]] = []
     updated: list[dict[str, Any]] = []
+    summary_by_platform = {}
     unchanged_count = 0
+    metadata_refreshed_count = 0
 
     for item in curr_items:
         item_id = str(item.get("id") or "")
         prev_item = prev_by_id.get(item_id)
         if prev_item is None:
             added.append(item)
-        elif item != prev_item:
-            updated.append(item)
+            _bump_platform_summary(summary_by_platform, item.get("platform"), "added")
+        elif _semantic_record(item) != _semantic_record(prev_item):
+            changed_fields = sorted(
+                k
+                for k in (set(item) | set(prev_item))
+                if k not in DELTA_VOLATILE_FIELDS and item.get(k) != prev_item.get(k)
+            )
+            updated_entry = dict(item)
+            updated_entry["changedFields"] = changed_fields
+            updated.append(updated_entry)
+            _bump_platform_summary(summary_by_platform, item.get("platform"), "updated")
         else:
             unchanged_count += 1
+            if item.get("retrievedAt") != prev_item.get("retrievedAt"):
+                metadata_refreshed_count += 1
 
-    removed: list[dict[str, Any]] = [
-        {
-            "id": str(item["id"]),
-            "platform": item.get("platform"),
-            "sourceRecordId": item.get("sourceRecordId"),
-            "name": item.get("name"),
-        }
-        for item in prev_items
-        if str(item["id"]) not in curr_by_id
-    ]
+    removed: list[dict[str, Any]] = []
+    for item in prev_items:
+        if str(item["id"]) not in curr_by_id:
+            removed.append(
+                {
+                    "id": str(item["id"]),
+                    "platform": item.get("platform"),
+                    "sourceRecordId": item.get("sourceRecordId"),
+                    "name": item.get("name"),
+                }
+            )
+            _bump_platform_summary(summary_by_platform, item.get("platform"), "removed")
 
     return {
+        "$schema": delta_schema_ref,
         "schemaVersion": FEED_SCHEMA_VERSION,
         "generatedAt": feed_payload.get("generatedAt"),
         "snapshotId": curr_snapshot_id,
@@ -1381,15 +1537,17 @@ def build_feed_delta_payload(
         "previousContentHash": prev_hash,
         "previousGeneratedAt": previous_feed.get("generatedAt"),
         "hasPreviousSnapshot": True,
-        "changed": bool(added or updated or removed or prev_hash != curr_hash),
+        "changed": bool(added or updated or removed),
         "fullFeedUrl": FEED_FULL_URL,
         "totalCount": len(curr_items),
         "unchangedCount": unchanged_count,
+        "metadataRefreshedCount": metadata_refreshed_count,
         "counts": {
             "added": len(added),
             "updated": len(updated),
             "removed": len(removed),
         },
+        "summaryByPlatform": dict(sorted(summary_by_platform.items())),
         "added": added,
         "updated": updated,
         "removed": removed,
@@ -1547,6 +1705,7 @@ def main(argv: list[str] | None = None):
     # Validate everything BEFORE writing any output (fail-closed)
     validate_jsonld(payload)
     validate_feed_payload(feed_payload)
+    validate_delta_payload(delta_payload)
 
     jsonld_serialized = json.dumps(payload, indent=2, ensure_ascii=False)
     feed_json_serialized = json.dumps(
