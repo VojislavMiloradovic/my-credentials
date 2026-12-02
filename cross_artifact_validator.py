@@ -1331,7 +1331,19 @@ class CrossArtifactValidator:
             )
 
         changelog_content = self._read_file_safe(feed_changelog_path)
-        if changelog_content is not None:
+        if changelog_content is None:
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_changelog_exists",
+                    platform=None,
+                    passed=False,
+                    expected="file exists",
+                    actual="missing",
+                    message=f"Rolling changelog missing: {feed_changelog_path}",
+                    severity=severity,
+                )
+            )
+        else:
             changelog_ok = True
             changelog_entries: list[dict[str, Any]] = []
             changelog_err = "ok"
@@ -1370,6 +1382,12 @@ class CrossArtifactValidator:
                     changelog_err = f"line {idx}: {e}"
                     break
 
+            if changelog_ok and len(changelog_entries) > 20:
+                changelog_ok = False
+                changelog_err = (
+                    f"changelog has {len(changelog_entries)} entries (max 20)"
+                )
+
             if (
                 changelog_ok
                 and isinstance(feed_data, dict)
@@ -1377,15 +1395,18 @@ class CrossArtifactValidator:
             ):
                 try:
                     parsed_delta = json.loads(delta_content)
-                    if (
-                        isinstance(parsed_delta, dict)
-                        and parsed_delta.get("changed")
-                        and changelog_entries
-                        and changelog_entries[-1].get("snapshotId")
-                        != parsed_delta.get("snapshotId")
-                    ):
-                        changelog_ok = False
-                        changelog_err = "latest changelog snapshotId != credentials.delta.json snapshotId"
+                    if isinstance(parsed_delta, dict) and parsed_delta.get("changed"):
+                        if not changelog_entries:
+                            changelog_ok = False
+                            changelog_err = (
+                                "credentials.changelog.ndjson is empty despite "
+                                "changed=true delta"
+                            )
+                        elif changelog_entries[-1].get(
+                            "snapshotId"
+                        ) != parsed_delta.get("snapshotId"):
+                            changelog_ok = False
+                            changelog_err = "latest changelog snapshotId != credentials.delta.json snapshotId"
                 except json.JSONDecodeError:
                     pass
 
