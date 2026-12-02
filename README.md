@@ -231,13 +231,14 @@ Showing latest 10 merged activities. View full data via [Platform Archive Index]
 
 ## Machine-Readable Structured Data & Feeds
 
-All structured machine outputs are generated directly from normalized L1 records (`for_validation/*.json`) and preserve globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates with explicit `datePrecision` (`day | month | year | unknown`), retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
+All structured machine outputs are generated directly from normalized L1 records (`for_validation/*.json`) and preserve globally unique `id`, optional cross-provider `claimId`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates with explicit `datePrecision` (`day | month | year | unknown`), retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, deterministic `snapshotId`/`previousSnapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
 - **[credentials.jsonld](./credentials.jsonld)** — Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` linked data for Semantic Web and JSON-LD consumers.
-- **[credentials.feed.json](./credentials.feed.json)** — Compact, minified single-file JSON feed (`schemaVersion: "1.0"`) with `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential objects (omitting Schema.org `@context`/`@type` boilerplate) for token-efficient AI and programmatic ingestion.
+- **[credentials.feed.json](./credentials.feed.json)** — Compact, minified single-file JSON feed (`schemaVersion: "1.1"`) with `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential objects (omitting Schema.org `@context`/`@type` boilerplate) for token-efficient AI and programmatic ingestion.
 - **[credentials.ndjson](./credentials.ndjson)** — Newline-delimited JSON stream (one compact credential record per line) for streaming parsers, `jq`, and RAG chunking.
 - **[credentials.feed.schema.json](./credentials.feed.schema.json)** — Published Draft-07 JSON Schema (sharing `#/$defs/credentialRecord` and `#/$defs/deltaFeed`) and explicit SemVer compatibility contract enforced before staged promotion.
-- **[credentials.delta.json](./credentials.delta.json)** — Semantic incremental delta feed (`snapshotId`, `previousSnapshotId`, `contentHash`, `summaryByPlatform`, `metadataRefreshedCount`, `added`, `updated` with `changedFields`, `removed`), filtering out volatile `retrievedAt`-only scrape refreshes so consumers fetch only real credential changes.
+- **[credentials.delta.json](./credentials.delta.json)** — Semantic incremental delta feed (`snapshotId`, `previousSnapshotId`, `contentHash`, `summaryByPlatform`, `metadataRefreshedCount`, `added`, `updated` with `changedFields`, `removed`, `retiredIds`, `reinstatedIds`), filtering out volatile `retrievedAt`-only scrape refreshes so consumers fetch only real credential changes.
+- **[credentials.changelog.ndjson](./credentials.changelog.ndjson)** — Bounded NDJSON rolling changelog (up to the latest 20 non-empty delta snapshots) so AI agents and RAG pipelines can catch up incrementally across multiple runs without repository bloat.
 
 ## Other Profiles
 * [Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)

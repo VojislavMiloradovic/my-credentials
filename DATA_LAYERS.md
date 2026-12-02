@@ -57,20 +57,21 @@ Platform-specific normalization stored in `for_validation/`:
 - **Archive files**: `{platform}-complete.md` (all records), `{platform}-index.md` (summary)
 - **Cross-platform (`generate_jsonld.py`)**: Generated directly from normalized L1 records (`for_validation/*.json`) rather than reconstructed from Markdown archive tables:
   - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates + `datePrecision`, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` (`data/active_verifications.json`).
-  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "1.0"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), `snapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
+  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "1.1"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), optional cross-provider `claimId`, `snapshotId`, `previousSnapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
   - `credentials.ndjson`: Streaming newline-delimited JSON feed (one compact record per line) for streaming parsers, `jq`, and RAG chunking.
   - `credentials.feed.schema.json`: Versioned Draft-07 JSON Schema with shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` (including `#/$defs/deltaUpdateRecord`, `#/$defs/removedRecord`, and `#/$defs/platformDeltaSummary`) definitions plus explicit SemVer compatibility policy for external consumers.
-  - `credentials.delta.json`: Incremental semantic diff (`$schema`, `added`, `updated`, `removed`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) comparing the current snapshot against the prior `credentials.feed.json` keyed by `id` and semantic fields. Volatile `retrievedAt`-only refreshes are excluded from `updated[]` and tracked under `metadataRefreshedCount`, while substantive updates include `changedFields`.
+  - `credentials.delta.json`: Incremental semantic diff (`$schema`, `added`, `updated`, `removed`, `retiredIds`, `reinstatedIds`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) comparing the current snapshot against the prior `credentials.feed.json` keyed by `id` and semantic fields. Volatile `retrievedAt`-only refreshes are excluded from `updated[]` and tracked under `metadataRefreshedCount`, while substantive updates include `changedFields`.
+  - `credentials.changelog.ndjson`: Bounded rolling NDJSON changelog (up to the latest 20 non-empty `changed: true` delta snapshots) for multi-run incremental catch-up without repository bloat.
 
 ### L3_display - Display Metrics
 - **README.md**: Human-readable summary with metrics tables and direct structured feed documentation/links
-- **llms.txt**: LLM-friendly index with archive links and structured feed references (`credentials.jsonld`, `credentials.feed.json`, `credentials.ndjson`, `credentials.feed.schema.json`, `credentials.delta.json`)
-- **llms-full.txt**: Consolidated context referencing all structured feeds, schema contract, and delta feed
+- **llms.txt**: LLM-friendly index with archive links and structured feed references (`credentials.jsonld`, `credentials.feed.json`, `credentials.ndjson`, `credentials.feed.schema.json`, `credentials.delta.json`, `credentials.changelog.ndjson`)
+- **llms-full.txt**: Consolidated context referencing all structured feeds, schema contract, delta feed, and rolling changelog
 - **Metrics**: Platform-specific counts (total, active, retired, by category, etc.)
 
 ## Cross-Artifact Validation
 
-The `cross_artifact_validator.py` validates that record counts flow correctly across layers using **manifest-declared transforms** (not hardcoded tolerances), alongside strict L1-to-L2 provenance hash parity, published schema conformance (`feed_schema_valid`), snapshot integrity (`feed_snapshot_integrity`), and delta parity (`feed_delta_parity`).
+The `cross_artifact_validator.py` validates that record counts flow correctly across layers using **manifest-declared transforms** (not hardcoded tolerances), alongside strict L1-to-L2 provenance hash parity, published schema conformance (`feed_schema_valid`), snapshot integrity (`feed_snapshot_integrity`), delta parity (`feed_delta_parity`), and rolling changelog validity (`feed_changelog_valid`).
 
 ### Validation Rules (from manifest)
 
@@ -273,10 +274,11 @@ def main():
 
 ### Cross-Platform
 - `credentials.jsonld` - L1-sourced Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph
-- `credentials.feed.json` - Minified compact JSON machine feed (`snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + lean records)
+- `credentials.feed.json` - Minified compact JSON machine feed (`schemaVersion: "1.1"`, `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + optional `claimId` + lean records)
 - `credentials.ndjson` - Streaming newline-delimited JSON machine feed (one compact record per line)
 - `credentials.feed.schema.json` - Published Draft-07 JSON Schema (`#/$defs/credentialRecord`, `#/$defs/deltaFeed`) and SemVer compatibility contract
-- `credentials.delta.json` - Incremental changelog/delta feed (`$schema`, `changed`, `added`, `updated` with `changedFields`, `removed`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) against prior snapshot
+- `credentials.delta.json` - Incremental changelog/delta feed (`$schema`, `changed`, `added`, `updated` with `changedFields`, `removed`, `retiredIds`, `reinstatedIds`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) against prior snapshot
+- `credentials.changelog.ndjson` - Bounded NDJSON rolling changelog (up to 20 recent non-empty delta snapshots) for multi-run catch-up
 - `data/active_verifications.json` - Persistent 30-day TTL cache of HTTP assertion probe results
 - `README.md` - Human-readable dashboard linking all machine feeds
 - `llms.txt` - LLM index with archive links and machine feed references
@@ -284,12 +286,13 @@ def main():
 
 ## Machine Feed Contract & Compatibility Policy
 
-- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"1.0"`). Additive optional top-level or credential properties preserve `1.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"2.0"`).
-- **Identity Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier.
-- **Incremental Polling**: Consumers can inspect `changed`, `snapshotId`, `contentHash`, `metadataRefreshedCount`, and `summaryByPlatform` in `credentials.delta.json` (plus `previousContentHash`) before fetching the full `credentials.feed.json`, applying only substantive `added`, `updated` (with `changedFields`), and `removed` entries keyed by `id` while ignoring volatile `retrievedAt`-only refreshes.
+- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"1.1"`). Additive optional top-level or credential properties preserve `1.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"2.0"`).
+- **Identity & Linking Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier; optional `claimId` links cross-provider observations of the same achievement without auto-merging records.
+- **Incremental Polling**: Consumers can inspect `changed`, `snapshotId`, `previousSnapshotId`, `contentHash`, `metadataRefreshedCount`, `retiredIds`, `reinstatedIds`, and `summaryByPlatform` in `credentials.delta.json` (plus `previousContentHash`) or catch up across missed runs via `credentials.changelog.ndjson` before fetching the full `credentials.feed.json`, applying only substantive `added`, `updated` (with `changedFields`), and `removed` entries keyed by `id` while ignoring volatile `retrievedAt`-only refreshes.
 
 ## Version History
 
 - **v1.0** (2025): Initial 4-layer architecture with 6 platforms, manifest-driven validation
 - **v1.1** (2026): Published `credentials.feed.schema.json`, `credentials.delta.json`, deterministic `snapshotId`/`contentHash`, globally unique feed `id`s, and explicit `datePrecision` metadata
 - **v1.2** (2026): Added automated pre-promotion JSON Schema validation in `publish_staged.py` (`validate_staged_schemas`) using shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` definitions, plus semantic delta optimization (`metadataRefreshedCount`, volatile `retrievedAt` suppression, `changedFields`, and `summaryByPlatform`)
+- **v1.3** (2026): Bumped compact feed contract to `schemaVersion: "1.1"` with `previousSnapshotId` on `credentials.feed.json`, optional cross-provider `claimId` linking, explicit `retiredIds`/`reinstatedIds` lifecycle lists in `credentials.delta.json`, and bounded rolling `credentials.changelog.ndjson` (20-snapshot ring buffer)

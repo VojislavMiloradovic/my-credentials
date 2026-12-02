@@ -41,15 +41,18 @@ FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
 FEED_SCHEMA_PATH = "credentials.feed.schema.json"
 FEED_DELTA_PATH = "credentials.delta.json"
+FEED_CHANGELOG_PATH = "credentials.changelog.ndjson"
+CHANGELOG_MAX_ENTRIES = 20
 ACTIVE_VERIFICATIONS_PATH = DEFAULT_ACTIVE_VERIFICATIONS_PATH
 ACTIVE_VERIFICATION_TTL_DAYS = DEFAULT_ACTIVE_VERIFICATION_TTL_DAYS
 
-FEED_SCHEMA_VERSION = "1.0"
+FEED_SCHEMA_VERSION = "1.1"
 RAW_REPO_BASE_URL = (
     "https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main"
 )
 FEED_SCHEMA_URL = f"{RAW_REPO_BASE_URL}/credentials.feed.schema.json"
 FEED_FULL_URL = f"{RAW_REPO_BASE_URL}/credentials.feed.json"
+FEED_CHANGELOG_URL = f"{RAW_REPO_BASE_URL}/credentials.changelog.ndjson"
 FEED_COMPATIBILITY_POLICY = {
     "versioning": "semver-major-minor",
     "currentVersion": FEED_SCHEMA_VERSION,
@@ -227,6 +230,7 @@ COMPACT_ITEM_SCHEMA = {
     "type": "object",
     "properties": {
         "id": {"type": "string"},
+        "claimId": {"type": "string"},
         "sourceRecordId": {"type": ["string", "null"]},
         "sourceHash": {"type": ["string", "null"]},
         "platform": {"type": "string"},
@@ -364,6 +368,14 @@ FEED_JSON_SCHEMA = {
                     "type": "array",
                     "items": {"$ref": "#/$defs/removedRecord"},
                 },
+                "retiredIds": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                },
+                "reinstatedIds": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                },
             },
             "required": [
                 "schemaVersion",
@@ -387,6 +399,7 @@ FEED_JSON_SCHEMA = {
         "schemaVersion": {"type": "string"},
         "generatedAt": {"type": "string"},
         "snapshotId": {"type": "string"},
+        "previousSnapshotId": {"type": ["string", "null"]},
         "contentHash": {"type": "string"},
         "previousContentHash": {"type": ["string", "null"]},
         "compatibilityPolicy": {
@@ -1291,6 +1304,32 @@ def parse_archive_monoliths(platform_keys: list[str] | None = None):
     return credentials
 
 
+def compute_claim_id(cred: dict[str, Any]) -> str | None:
+    """Derive an optional deterministic cross-provider claim key without merging records."""
+    for url_key in ("verifyUrl", "url", "sourceUrl"):
+        raw_url = cred.get(url_key)
+        if isinstance(raw_url, str) and raw_url:
+            credly_match = re.search(
+                r"credly\.com/badges/([0-9a-fA-F-]{8,})", raw_url, re.IGNORECASE
+            )
+            if credly_match:
+                return f"credly-badge:{credly_match.group(1).lower()}"
+
+    issuer = cred.get("issuer")
+    if not issuer and isinstance(cred.get("recognizedBy"), dict):
+        issuer = cred["recognizedBy"].get("name")
+    title = cred.get("name")
+    if isinstance(issuer, str) and isinstance(title, str):
+        norm_issuer = re.sub(r"[^a-z0-9]+", " ", issuer.lower()).strip()
+        norm_title = re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+        if norm_issuer and norm_title:
+            digest = hashlib.sha256(f"{norm_issuer}|{norm_title}".encode()).hexdigest()[
+                :16
+            ]
+            return f"issuer-title:{digest}"
+    return None
+
+
 def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
     """Convert a JSON-LD credential object into a lean, AI-friendly machine feed record."""
     platform = str(cred.get("platform") or cred.get("sourcePlatform") or "unknown")
@@ -1301,6 +1340,7 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
     retired = cred.get("credentialStatus") == "Retired"
     date_created = cred.get("dateCreated")
     date_precision = cred.get("datePrecision") or _infer_date_precision(date_created)
+    claim_id = cred.get("claimId") or compute_claim_id(cred)
 
     compact: dict[str, Any] = {
         "id": record_id,
@@ -1317,6 +1357,8 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
         "verificationUrlKind": cred.get("verificationUrlKind", "none"),
         "retired": retired,
     }
+    if claim_id:
+        compact["claimId"] = claim_id
 
     optional_fields = (
         ("issuer", "issuer"),
@@ -1371,6 +1413,7 @@ def build_compact_feed_payload(
     credentials: list[dict[str, Any]],
     *,
     previous_content_hash: str | None = None,
+    previous_snapshot_id: str | None = None,
 ) -> dict[str, Any]:
     """Build compact JSON feed payload and counts with globally unique item IDs."""
     compact_items: list[dict[str, Any]] = []
@@ -1400,6 +1443,7 @@ def build_compact_feed_payload(
         "schemaVersion": FEED_SCHEMA_VERSION,
         "generatedAt": datetime.now(UTC).isoformat(),
         "snapshotId": snapshot_id,
+        "previousSnapshotId": previous_snapshot_id,
         "contentHash": content_hash,
         "previousContentHash": previous_content_hash,
         "compatibilityPolicy": FEED_COMPATIBILITY_POLICY,
@@ -1470,6 +1514,12 @@ def build_feed_delta_payload(
             "added": curr_items,
             "updated": [],
             "removed": [],
+            "retiredIds": [
+                str(item["id"])
+                for item in curr_items
+                if item.get("retired") and item.get("id")
+            ],
+            "reinstatedIds": [],
         }
 
     prev_items = [
@@ -1489,6 +1539,8 @@ def build_feed_delta_payload(
 
     added: list[dict[str, Any]] = []
     updated: list[dict[str, Any]] = []
+    retired_ids: list[str] = []
+    reinstated_ids: list[str] = []
     summary_by_platform = {}
     unchanged_count = 0
     metadata_refreshed_count = 0
@@ -1498,6 +1550,8 @@ def build_feed_delta_payload(
         prev_item = prev_by_id.get(item_id)
         if prev_item is None:
             added.append(item)
+            if item.get("retired") and item_id:
+                retired_ids.append(item_id)
             _bump_platform_summary(summary_by_platform, item.get("platform"), "added")
         elif _semantic_record(item) != _semantic_record(prev_item):
             changed_fields = sorted(
@@ -1508,6 +1562,10 @@ def build_feed_delta_payload(
             updated_entry = dict(item)
             updated_entry["changedFields"] = changed_fields
             updated.append(updated_entry)
+            if not prev_item.get("retired") and item.get("retired") and item_id:
+                retired_ids.append(item_id)
+            elif prev_item.get("retired") and not item.get("retired") and item_id:
+                reinstated_ids.append(item_id)
             _bump_platform_summary(summary_by_platform, item.get("platform"), "updated")
         else:
             unchanged_count += 1
@@ -1551,7 +1609,49 @@ def build_feed_delta_payload(
         "added": added,
         "updated": updated,
         "removed": removed,
+        "retiredIds": retired_ids,
+        "reinstatedIds": reinstated_ids,
     }
+
+
+def build_changelog_entries(
+    changelog_path: str,
+    delta_payload: dict[str, Any],
+    *,
+    max_entries: int = CHANGELOG_MAX_ENTRIES,
+) -> list[dict[str, Any]]:
+    """Load existing changelog NDJSON entries and append delta_payload if changed (bounded)."""
+    entries: list[dict[str, Any]] = []
+    if changelog_path and os.path.isfile(changelog_path):
+        try:
+            with open(changelog_path, "r", encoding="utf-8") as f:
+                for raw_line in f:
+                    line = raw_line.strip()
+                    if not line:
+                        continue
+                    try:
+                        parsed = json.loads(line)
+                        if isinstance(parsed, dict):
+                            entries.append(parsed)
+                    except json.JSONDecodeError:
+                        continue
+        except OSError:
+            pass
+
+    if delta_payload.get("changed"):
+        curr_snap = delta_payload.get("snapshotId")
+        prev_snap = delta_payload.get("previousSnapshotId")
+        is_dup = bool(
+            entries
+            and entries[-1].get("snapshotId") == curr_snap
+            and entries[-1].get("previousSnapshotId") == prev_snap
+        )
+        if not is_dup:
+            entries.append(delta_payload)
+
+    if max_entries > 0 and len(entries) > max_entries:
+        entries = entries[-max_entries:]
+    return entries
 
 
 def cleanup_readme(readme_path: str | None = None):
@@ -1599,6 +1699,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--feed-ndjson", default=None)
     parser.add_argument("--feed-schema", default=None)
     parser.add_argument("--feed-delta", default=None)
+    parser.add_argument("--feed-changelog", default=None)
     parser.add_argument("--active-verifications", default=None)
     parser.add_argument(
         "--legacy-markdown",
@@ -1611,7 +1712,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def main(argv: list[str] | None = None):
     global VALIDATION_DIR, ARCHIVE_DIR, README_PATH, JSONLD_PATH
     global FEED_JSON_PATH, FEED_NDJSON_PATH, FEED_SCHEMA_PATH
-    global FEED_DELTA_PATH, ACTIVE_VERIFICATIONS_PATH
+    global FEED_DELTA_PATH, FEED_CHANGELOG_PATH, ACTIVE_VERIFICATIONS_PATH
 
     args = parse_args([] if argv is None else argv)
     if args.validation_dir:
@@ -1632,6 +1733,8 @@ def main(argv: list[str] | None = None):
             FEED_SCHEMA_PATH = os.path.join(out_dir, "credentials.feed.schema.json")
         if not args.feed_delta and out_dir:
             FEED_DELTA_PATH = os.path.join(out_dir, "credentials.delta.json")
+        if not args.feed_changelog and out_dir:
+            FEED_CHANGELOG_PATH = os.path.join(out_dir, "credentials.changelog.ndjson")
     if args.feed_json:
         FEED_JSON_PATH = args.feed_json
     if args.feed_ndjson:
@@ -1640,6 +1743,8 @@ def main(argv: list[str] | None = None):
         FEED_SCHEMA_PATH = args.feed_schema
     if args.feed_delta:
         FEED_DELTA_PATH = args.feed_delta
+    if args.feed_changelog:
+        FEED_CHANGELOG_PATH = args.feed_changelog
     if args.active_verifications:
         ACTIVE_VERIFICATIONS_PATH = args.active_verifications
 
@@ -1648,6 +1753,7 @@ def main(argv: list[str] | None = None):
     target_feed_ndjson = FEED_NDJSON_PATH
     target_feed_schema = FEED_SCHEMA_PATH
     target_feed_delta = FEED_DELTA_PATH
+    target_feed_changelog = FEED_CHANGELOG_PATH
     jsonld_dir = os.path.dirname(JSONLD_PATH) or "."
     if (
         JSONLD_PATH != "credentials.jsonld"
@@ -1666,6 +1772,11 @@ def main(argv: list[str] | None = None):
         and FEED_DELTA_PATH == "credentials.delta.json"
     ):
         target_feed_delta = os.path.join(jsonld_dir, "credentials.delta.json")
+    if (
+        JSONLD_PATH != "credentials.jsonld"
+        and FEED_CHANGELOG_PATH == "credentials.changelog.ndjson"
+    ):
+        target_feed_changelog = os.path.join(jsonld_dir, "credentials.changelog.ndjson")
 
     credentials = build_credentials(force_markdown=args.legacy_markdown)
 
@@ -1683,6 +1794,7 @@ def main(argv: list[str] | None = None):
 
     previous_feed = _load_previous_feed_snapshot(target_feed_json)
     previous_hash = None
+    previous_snapshot_id = None
     if previous_feed is not None:
         previous_hash = previous_feed.get("contentHash") or compute_feed_content_hash(
             [
@@ -1691,15 +1803,26 @@ def main(argv: list[str] | None = None):
                 if isinstance(item, dict)
             ]
         )
+        prev_ver = previous_feed.get("schemaVersion", FEED_SCHEMA_VERSION)
+        previous_snapshot_id = previous_feed.get("snapshotId") or (
+            f"{prev_ver}:{str(previous_hash)[:16]}" if previous_hash else None
+        )
 
     feed_payload = build_compact_feed_payload(
-        credentials, previous_content_hash=previous_hash
+        credentials,
+        previous_content_hash=previous_hash,
+        previous_snapshot_id=previous_snapshot_id,
     )
     schema_doc = build_feed_schema_document()
     delta_payload = build_feed_delta_payload(feed_payload, previous_feed)
+    changelog_entries = build_changelog_entries(target_feed_changelog, delta_payload)
     ndjson_lines = [
         json.dumps(item, separators=(",", ":"), ensure_ascii=False)
         for item in feed_payload["credentials"]
+    ]
+    changelog_lines = [
+        json.dumps(entry, separators=(",", ":"), ensure_ascii=False)
+        for entry in changelog_entries
     ]
 
     # Validate everything BEFORE writing any output (fail-closed)
@@ -1716,16 +1839,20 @@ def main(argv: list[str] | None = None):
     delta_serialized = json.dumps(
         delta_payload, separators=(",", ":"), ensure_ascii=False
     )
+    changelog_serialized = "\n".join(changelog_lines) + (
+        "\n" if changelog_lines else ""
+    )
 
     _atomic_write_text(JSONLD_PATH, jsonld_serialized)
     _atomic_write_text(target_feed_json, feed_json_serialized)
     _atomic_write_text(target_feed_ndjson, ndjson_serialized)
     _atomic_write_text(target_feed_schema, schema_serialized)
     _atomic_write_text(target_feed_delta, delta_serialized)
+    _atomic_write_text(target_feed_changelog, changelog_serialized)
 
     print(
         f"\n Successfully generated {JSONLD_PATH}, {target_feed_json}, "
-        f"{target_feed_ndjson}, {target_feed_schema}, and {target_feed_delta} "
+        f"{target_feed_ndjson}, {target_feed_schema}, {target_feed_delta}, and {target_feed_changelog} "
         f"with {len(credentials)} total credential(s)."
     )
     cleanup_readme(README_PATH)

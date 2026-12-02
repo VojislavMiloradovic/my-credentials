@@ -462,7 +462,7 @@ uv run python verify_assertions.py --limit 10 --dry-run
 
 ## Testing Staged Fail-Closed Publication & L1-First Feeds
 
-- `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, preservation of `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 timestamps, retirement metadata, compact `credentials.feed.json`, `credentials.ndjson`, shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed` schema validation, semantic `credentials.delta.json` (`changedFields`, `summaryByPlatform`, `retrievedAt` noise suppression), and discovery references in `llms.txt` / `llms-full.txt`.
+- `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, preservation of `sourceRecordId`, optional cross-provider `claimId`, deterministic `sourceHash`, full ISO-8601 timestamps, retirement metadata, compact `credentials.feed.json` (`schemaVersion: "1.1"`, `previousSnapshotId`), `credentials.ndjson`, shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed` schema validation, semantic `credentials.delta.json` (`changedFields`, `summaryByPlatform`, `retiredIds`, `reinstatedIds`, `retrievedAt` noise suppression), bounded rolling `credentials.changelog.ndjson`, and discovery references in `llms.txt` / `llms-full.txt`.
 - `tests/unit/test_staged_publication.py` verifies `PipelineBase._enrich_record_list_provenance`, `publish_staged.py` stage isolation, `validate_staged_schemas` pre-promotion checks, fail-closed abort before live mutation, atomic promotion with rollback, and `cross_artifact_validator.py` L1-to-JSON-LD `sourceHash` & machine-feed parity checks.
 
 ```bash

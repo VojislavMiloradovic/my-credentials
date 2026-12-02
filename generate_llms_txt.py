@@ -25,6 +25,7 @@ FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
 FEED_SCHEMA_PATH = "credentials.feed.schema.json"
 FEED_DELTA_PATH = "credentials.delta.json"
+FEED_CHANGELOG_PATH = "credentials.changelog.ndjson"
 RAW_REPO_BASE_URL = (
     "https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main"
 )
@@ -422,18 +423,26 @@ For tools with large context windows, complete datasets are available:
         and FEED_DELTA_PATH == "credentials.delta.json"
         else FEED_DELTA_PATH
     )
+    resolved_changelog_path = (
+        os.path.join(feed_dir, "credentials.changelog.ndjson")
+        if FEED_JSON_PATH != "credentials.feed.json"
+        and FEED_CHANGELOG_PATH == "credentials.changelog.ndjson"
+        else FEED_CHANGELOG_PATH
+    )
     feed_schema_kb = _get_size_kb(resolved_schema_path)
     feed_delta_kb = _get_size_kb(resolved_delta_path)
+    feed_changelog_kb = _get_size_kb(resolved_changelog_path)
 
     content += f"""
 ## JSON-LD Structured Data & Compact Machine Feeds
-Generated directly from normalized L1 records (`for_validation/*.json`) with globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates + `datePrecision` (`day | month | year | unknown`), retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
+Generated directly from normalized L1 records (`for_validation/*.json`) with globally unique `id`, optional cross-provider `claimId`, provider-native `sourceRecordId`, deterministic `sourceHash`, ISO-8601 dates + `datePrecision` (`day | month | year | unknown`), retirement metadata, evidence classification (`evidenceLevel`, `verificationUrlKind`), deterministic `snapshotId`/`previousSnapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps:
 
 - **Schema.org Linked Data (`credentials.jsonld`)**: Full `ProfilePage` / `EducationalOccupationalCredential` graph for Semantic Web and JSON-LD consumers. File: [credentials.jsonld](./credentials.jsonld) (`{jsonld_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.jsonld
-- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.0"`) containing `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`{feed_json_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.json
+- **Compact JSON Machine Feed (`credentials.feed.json`)**: Minified, token-optimized single-file JSON (`schemaVersion: "1.1"`) containing `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records (no repeated `@context`/`@type` boilerplate) for AI agents and full-portfolio loading. File: [credentials.feed.json](./credentials.feed.json) (`{feed_json_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.json
 - **Streaming NDJSON Machine Feed (`credentials.ndjson`)**: Newline-delimited JSON with one compact credential record per line, ideal for streaming parsers, `jq`, and RAG chunking. File: [credentials.ndjson](./credentials.ndjson) (`{feed_ndjson_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.ndjson
 - **Feed JSON Schema & Compatibility Contract (`credentials.feed.schema.json`)**: Versioned Draft-07 JSON Schema and explicit SemVer compatibility policy (additive optional fields keep `1.x`; breaking changes bump major version). File: [credentials.feed.schema.json](./credentials.feed.schema.json) (`{feed_schema_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.feed.schema.json
-- **Incremental Delta & Changelog Feed (`credentials.delta.json`)**: Diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`{feed_delta_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.delta.json
+- **Incremental Delta Feed (`credentials.delta.json`)**: Latest diff against the prior snapshot (`snapshotId`, `previousSnapshotId`, `contentHash`, `added`, `updated`, `removed`, `retiredIds`, `reinstatedIds`) so consumers can poll for changes without re-downloading the full compact feed. File: [credentials.delta.json](./credentials.delta.json) (`{feed_delta_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.delta.json
+- **Rolling Delta Changelog (`credentials.changelog.ndjson`)**: Bounded NDJSON ring buffer of recent non-empty delta snapshots (up to 20) for multi-run incremental catch-up. File: [credentials.changelog.ndjson](./credentials.changelog.ndjson) (`{feed_changelog_kb:.2f} KB`) | Raw: {RAW_REPO_BASE_URL}/credentials.changelog.ndjson
 
 ---
 *Generated automatically from live archive data. See [GitHub Actions](https://github.com/VojislavMiloradovic/my-credentials/actions) for build logs.*

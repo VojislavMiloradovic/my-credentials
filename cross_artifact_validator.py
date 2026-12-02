@@ -56,6 +56,7 @@ FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
 FEED_SCHEMA_PATH = "credentials.feed.schema.json"
 FEED_DELTA_PATH = "credentials.delta.json"
+FEED_CHANGELOG_PATH = "credentials.changelog.ndjson"
 LLMS_PATH = "llms.txt"
 LLMS_FULL_PATH = "llms-full.txt"
 VALIDATION_DIR = "for_validation"
@@ -847,6 +848,9 @@ class CrossArtifactValidator:
         feed_delta_path = self._resolve_companion_path(
             JSONLD_PATH, FEED_DELTA_PATH, "credentials.delta.json"
         )
+        feed_changelog_path = self._resolve_companion_path(
+            JSONLD_PATH, FEED_CHANGELOG_PATH, "credentials.changelog.ndjson"
+        )
 
         # 1. Validate credentials.feed.json
         feed_data: Any = None
@@ -1321,6 +1325,81 @@ class CrossArtifactValidator:
                         "credentials.delta.json matches feed snapshot and counts"
                         if delta_ok
                         else f"credentials.delta.json validation failed: {delta_detail}"
+                    ),
+                    severity=severity,
+                )
+            )
+
+        changelog_content = self._read_file_safe(feed_changelog_path)
+        if changelog_content is not None:
+            changelog_ok = True
+            changelog_entries: list[dict[str, Any]] = []
+            changelog_err = "ok"
+            delta_schema_for_log = (
+                {
+                    "$schema": schema_obj.get(
+                        "$schema", "http://json-schema.org/draft-07/schema#"
+                    ),
+                    "$defs": schema_obj["$defs"],
+                    "$ref": "#/$defs/deltaFeed",
+                }
+                if isinstance(schema_obj, dict)
+                and isinstance(schema_obj.get("$defs"), dict)
+                and "deltaFeed" in schema_obj["$defs"]
+                else None
+            )
+            for idx, raw_line in enumerate(changelog_content.splitlines(), start=1):
+                line = raw_line.strip()
+                if not line:
+                    continue
+                try:
+                    entry = json.loads(line)
+                    if not isinstance(entry, dict):
+                        changelog_ok = False
+                        changelog_err = f"line {idx} is not an object"
+                        break
+                    if delta_schema_for_log is not None:
+                        jsonschema.validate(instance=entry, schema=delta_schema_for_log)
+                    changelog_entries.append(entry)
+                except (
+                    json.JSONDecodeError,
+                    jsonschema.exceptions.ValidationError,
+                    jsonschema.exceptions.SchemaError,
+                ) as e:
+                    changelog_ok = False
+                    changelog_err = f"line {idx}: {e}"
+                    break
+
+            if (
+                changelog_ok
+                and isinstance(feed_data, dict)
+                and delta_content is not None
+            ):
+                try:
+                    parsed_delta = json.loads(delta_content)
+                    if (
+                        isinstance(parsed_delta, dict)
+                        and parsed_delta.get("changed")
+                        and changelog_entries
+                        and changelog_entries[-1].get("snapshotId")
+                        != parsed_delta.get("snapshotId")
+                    ):
+                        changelog_ok = False
+                        changelog_err = "latest changelog snapshotId != credentials.delta.json snapshotId"
+                except json.JSONDecodeError:
+                    pass
+
+            self.add_result(
+                ValidationResult(
+                    check_name="feed_changelog_valid",
+                    platform=None,
+                    passed=changelog_ok,
+                    expected="valid NDJSON delta entries matching #/$defs/deltaFeed",
+                    actual=changelog_err,
+                    message=(
+                        f"credentials.changelog.ndjson valid ({len(changelog_entries)} snapshot entries)"
+                        if changelog_ok
+                        else f"credentials.changelog.ndjson validation failed: {changelog_err}"
                     ),
                     severity=severity,
                 )

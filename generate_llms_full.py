@@ -25,6 +25,7 @@ FEED_JSON_PATH = "credentials.feed.json"
 FEED_NDJSON_PATH = "credentials.ndjson"
 FEED_SCHEMA_PATH = "credentials.feed.schema.json"
 FEED_DELTA_PATH = "credentials.delta.json"
+FEED_CHANGELOG_PATH = "credentials.changelog.ndjson"
 LLMS_FULL_PATH = "llms-full.txt"
 
 
@@ -147,6 +148,7 @@ def generate_llms_full():
     feed_ndjson_name = os.path.basename(FEED_NDJSON_PATH)
     feed_schema_name = os.path.basename(FEED_SCHEMA_PATH)
     feed_delta_name = os.path.basename(FEED_DELTA_PATH)
+    feed_changelog_name = os.path.basename(FEED_CHANGELOG_PATH)
 
     content_parts.append(
         "--- BEGIN SECTION: STRUCTURED DATA & COMPACT MACHINE FEEDS ---"
@@ -154,9 +156,9 @@ def generate_llms_full():
     content_parts.append("")
     content_parts.append(
         "All structured outputs below are generated directly from normalized L1 records (`for_validation/*.json`) "
-        "and preserve globally unique `id`, provider-native `sourceRecordId`, deterministic `sourceHash`, "
+        "and preserve globally unique `id`, optional cross-provider `claimId`, provider-native `sourceRecordId`, deterministic `sourceHash`, "
         "ISO-8601 dates + `datePrecision`, retirement metadata, `evidenceLevel`, `verificationStatus`, "
-        "`verificationUrlKind`, deterministic `snapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps. "
+        "`verificationUrlKind`, deterministic `snapshotId`/`previousSnapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps. "
         "They are referenced here rather than embedded verbatim to avoid duplicating the markdown archive tables above."
     )
     content_parts.append("")
@@ -166,7 +168,7 @@ def generate_llms_full():
     )
     content_parts.append(
         f"- **Compact JSON Machine Feed (`{feed_json_name}`)**: Available at [{feed_json_name}]({raw_base}/{feed_json_name}). "
-        "Minified, token-optimized single-file JSON with `snapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean records."
+        "Minified, token-optimized single-file JSON with `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean records."
     )
     content_parts.append(
         f"- **Streaming NDJSON Machine Feed (`{feed_ndjson_name}`)**: Available at [{feed_ndjson_name}]({raw_base}/{feed_ndjson_name}). "
@@ -177,8 +179,12 @@ def generate_llms_full():
         "Published Draft-07 schema and SemVer compatibility rules for external consumers."
     )
     content_parts.append(
-        f"- **Incremental Delta & Changelog Feed (`{feed_delta_name}`)**: Available at [{feed_delta_name}]({raw_base}/{feed_delta_name}). "
-        "Incremental diff (`added`, `updated`, `removed`) between snapshots so clients can sync without fetching the full feed."
+        f"- **Incremental Delta Feed (`{feed_delta_name}`)**: Available at [{feed_delta_name}]({raw_base}/{feed_delta_name}). "
+        "Incremental diff (`added`, `updated`, `removed`, `retiredIds`, `reinstatedIds`) between snapshots so clients can sync without fetching the full feed."
+    )
+    content_parts.append(
+        f"- **Rolling Delta Changelog (`{feed_changelog_name}`)**: Available at [{feed_changelog_name}]({raw_base}/{feed_changelog_name}). "
+        "Bounded NDJSON ring buffer of recent non-empty delta snapshots (up to 20) for multi-run catch-up."
     )
     content_parts.append("")
     content_parts.append("--- END SECTION: STRUCTURED DATA & COMPACT MACHINE FEEDS ---")

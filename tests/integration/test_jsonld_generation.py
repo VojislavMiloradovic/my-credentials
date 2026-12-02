@@ -509,14 +509,16 @@ class TestJsonLdMain:
         # Published schema and delta feed exist alongside credentials.feed.json
         schema_path = temp_dir / "credentials.feed.schema.json"
         delta_path = temp_dir / "credentials.delta.json"
+        changelog_path = temp_dir / "credentials.changelog.ndjson"
         assert schema_path.exists()
         assert delta_path.exists()
+        assert changelog_path.exists()
 
         import jsonschema
 
         schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
         jsonschema.validate(instance=feed_data, schema=schema_doc)
-        assert feed_data["snapshotId"].startswith("1.0:")
+        assert feed_data["snapshotId"].startswith("1.1:")
         assert len(feed_data["contentHash"]) == 64
         assert "compatibilityPolicy" in feed_data
 
@@ -699,8 +701,12 @@ class TestJsonLdMain:
             },
         ]
         curr_feed = build_compact_feed_payload(
-            curr_creds, previous_content_hash=prev_feed["contentHash"]
+            curr_creds,
+            previous_content_hash=prev_feed["contentHash"],
+            previous_snapshot_id=prev_feed["snapshotId"],
         )
+        assert curr_feed["schemaVersion"] == "1.1"
+        assert curr_feed["previousSnapshotId"] == prev_feed["snapshotId"]
         assert curr_feed["previousContentHash"] == prev_feed["contentHash"]
         assert curr_feed["contentHash"] == compute_feed_content_hash(
             curr_feed["credentials"]
@@ -723,5 +729,103 @@ class TestJsonLdMain:
         assert [x["id"] for x in delta["updated"]] == ["credly:upd-1"]
         assert delta["updated"][0]["changedFields"] == ["name", "sourceHash"]
         assert [x["id"] for x in delta["removed"]] == ["credly:rem-1"]
+        assert delta["retiredIds"] == []
+        assert delta["reinstatedIds"] == []
         jsonschema.validate(instance=delta, schema=delta_schema)
         validate_delta_payload(delta)
+
+    def test_claim_id_retired_ids_and_bounded_changelog(self, temp_dir):
+        """Verify cross-provider claimId linking, retiredIds/reinstatedIds, and bounded changelog."""
+        import jsonschema
+
+        from generate_jsonld import (
+            build_changelog_entries,
+            build_compact_feed_payload,
+            build_delta_schema_document,
+            build_feed_delta_payload,
+            build_feed_schema_document,
+            to_compact_record,
+        )
+
+        credly_item = to_compact_record(
+            {
+                "platform": "credly",
+                "name": "Data Science with Scala",
+                "issuer": "IBM",
+                "sourceRecordId": "4525ed58-8c2d-4339-ba5f-a4423dc10878",
+                "verifyUrl": "https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url",
+            }
+        )
+        linkedin_item = to_compact_record(
+            {
+                "platform": "linkedin-certifications",
+                "name": "Data Science with Scala",
+                "issuer": "IBM",
+                "sourceRecordId": "li-1",
+                "url": "https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/linked_in_profile",
+            }
+        )
+        assert (
+            credly_item["claimId"]
+            == "credly-badge:4525ed58-8c2d-4339-ba5f-a4423dc10878"
+        )
+        assert credly_item["claimId"] == linkedin_item["claimId"]
+        assert credly_item["id"] != linkedin_item["id"]
+
+        # Retired / reinstated lifecycle tracking
+        f1 = build_compact_feed_payload(
+            [
+                {"platform": "credly", "name": "A", "sourceRecordId": "1"},
+                {
+                    "platform": "credly",
+                    "name": "B",
+                    "sourceRecordId": "2",
+                    "credentialStatus": "Retired",
+                },
+            ]
+        )
+        f2 = build_compact_feed_payload(
+            [
+                {
+                    "platform": "credly",
+                    "name": "A",
+                    "sourceRecordId": "1",
+                    "credentialStatus": "Retired",
+                },
+                {"platform": "credly", "name": "B", "sourceRecordId": "2"},
+            ],
+            previous_content_hash=f1["contentHash"],
+            previous_snapshot_id=f1["snapshotId"],
+        )
+        d = build_feed_delta_payload(f2, f1)
+        assert d["retiredIds"] == ["credly:1"]
+        assert d["reinstatedIds"] == ["credly:2"]
+        delta_schema = build_delta_schema_document(build_feed_schema_document())
+        jsonschema.validate(instance=d, schema=delta_schema)
+
+        # Rolling changelog respects max_entries and deduplicates identical consecutive snapshots
+        changelog_path = temp_dir / "credentials.changelog.ndjson"
+        entries = build_changelog_entries(str(changelog_path), d, max_entries=2)
+        assert len(entries) == 1
+        changelog_path.write_text(
+            "\n".join(json.dumps(e) for e in entries) + "\n", encoding="utf-8"
+        )
+        entries_dup = build_changelog_entries(str(changelog_path), d, max_entries=2)
+        assert len(entries_dup) == 1
+
+        d2 = dict(
+            d, snapshotId="1.1:2222222222222222", previousSnapshotId=d["snapshotId"]
+        )
+        entries_2 = build_changelog_entries(str(changelog_path), d2, max_entries=2)
+        assert len(entries_2) == 2
+        changelog_path.write_text(
+            "\n".join(json.dumps(e) for e in entries_2) + "\n", encoding="utf-8"
+        )
+        d3 = dict(
+            d, snapshotId="1.1:3333333333333333", previousSnapshotId=d2["snapshotId"]
+        )
+        entries_3 = build_changelog_entries(str(changelog_path), d3, max_entries=2)
+        assert [e["snapshotId"] for e in entries_3] == [
+            "1.1:2222222222222222",
+            "1.1:3333333333333333",
+        ]

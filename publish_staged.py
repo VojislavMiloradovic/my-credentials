@@ -45,6 +45,7 @@ ROOT_STATIC_FILES = (
     "credentials.ndjson",
     "credentials.feed.schema.json",
     "credentials.delta.json",
+    "credentials.changelog.ndjson",
     "llms.txt",
     "llms-full.txt",
 )
@@ -63,6 +64,7 @@ PROMOTE_ROOT_FILES = (
     "credentials.ndjson",
     "credentials.feed.schema.json",
     "credentials.delta.json",
+    "credentials.changelog.ndjson",
     "llms.txt",
     "llms-full.txt",
     "retired_urls.json",
@@ -238,6 +240,7 @@ def validate_staged_schemas(stage_dir: Path) -> None:
     feed_path = stage_resolved / "credentials.feed.json"
     delta_path = stage_resolved / "credentials.delta.json"
     ndjson_path = stage_resolved / "credentials.ndjson"
+    changelog_path = stage_resolved / "credentials.changelog.ndjson"
 
     for req_path, label in (
         (schema_path, "credentials.feed.schema.json"),
@@ -336,6 +339,32 @@ def validate_staged_schemas(stage_dir: Path) -> None:
                     f"Staged credentials.ndjson line {idx} failed validation: {exc}"
                 ) from exc
 
+    if changelog_path.is_file() and isinstance(defs, dict) and "deltaFeed" in defs:
+        delta_schema = {
+            "$schema": schema_doc.get(
+                "$schema", "http://json-schema.org/draft-07/schema#"
+            ),
+            "$defs": defs,
+            "$ref": "#/$defs/deltaFeed",
+        }
+        changelog_validator = jsonschema.Draft7Validator(delta_schema)
+        for idx, raw_line in enumerate(
+            changelog_path.read_text(encoding="utf-8").splitlines(), start=1
+        ):
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                entry = json.loads(line)
+                changelog_validator.validate(entry)
+            except (
+                json.JSONDecodeError,
+                jsonschema.exceptions.ValidationError,
+            ) as exc:
+                raise RuntimeError(
+                    f"Staged credentials.changelog.ndjson line {idx} failed validation: {exc}"
+                ) from exc
+
 
 def _should_verify_schemas(root_resolved: Path, stage_resolved: Path) -> bool:
     if (stage_resolved / "credentials.feed.schema.json").is_file():
@@ -347,6 +376,7 @@ def _should_verify_schemas(root_resolved: Path, stage_resolved: Path) -> bool:
             "credentials.feed.json",
             "credentials.delta.json",
             "credentials.ndjson",
+            "credentials.changelog.ndjson",
         )
     )
 
