@@ -376,7 +376,9 @@ class TestStagedPublicationOrchestrator:
         # 4. Invalid or missing changelog fails validation before promotion
         ndjson_path.write_text(orig_ndjson, encoding="utf-8")
         changelog_path.write_text('{"snapshotId": "bad-entry"}\n', encoding="utf-8")
-        with pytest.raises(RuntimeError, match="credentials.changelog.ndjson line 1 failed"):
+        with pytest.raises(
+            RuntimeError, match="credentials.changelog.ndjson line 1 failed"
+        ):
             publish_staged.validate_staged_schemas(stage_dir)
 
         changelog_path.unlink()
