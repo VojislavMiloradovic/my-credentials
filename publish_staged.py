@@ -232,8 +232,9 @@ def _item_schema_from_feed_schema(
 
 def validate_staged_schemas(stage_dir: Path) -> None:
     """
-    Validate staged credentials.feed.json, credentials.delta.json, and
-    credentials.ndjson against staged credentials.feed.schema.json.
+    Validate staged credentials.feed.json, credentials.delta.json,
+    credentials.ndjson, and credentials.changelog.ndjson against staged
+    credentials.feed.schema.json.
     """
     stage_resolved = stage_dir.resolve()
     schema_path = stage_resolved / "credentials.feed.schema.json"
@@ -246,6 +247,7 @@ def validate_staged_schemas(stage_dir: Path) -> None:
         (schema_path, "credentials.feed.schema.json"),
         (feed_path, "credentials.feed.json"),
         (delta_path, "credentials.delta.json"),
+        (changelog_path, "credentials.changelog.ndjson"),
     ):
         if not req_path.is_file():
             raise RuntimeError(f"Staged schema check failed: missing {label}")
