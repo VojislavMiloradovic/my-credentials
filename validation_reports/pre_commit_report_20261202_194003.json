@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-02T17:51:56.123389+00:00",
+  "timestamp": "2026-12-02T19:40:04.997015+00:00",
   "summary": {
-    "total": 119,
-    "passed": 119,
+    "total": 120,
+    "passed": 120,
     "failed": 0,
     "warnings": 0
   },
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=2c3e6d3aad1433ce... with compatibilityPolicy",
-      "actual": "snapshotId=1.0:2c3e6d3aad1433ce, contentHash=2c3e6d3aad1433ce..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.0:2c3e6d3aad1433ce) and contentHash verified",
+      "expected": "contentHash=07bee12d46d12051... with compatibilityPolicy",
+      "actual": "snapshotId=1.1:07bee12d46d12051, contentHash=07bee12d46d12051..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.1:07bee12d46d12051) and contentHash verified",
       "severity": "error"
     },
     {
@@ -525,6 +525,15 @@
       "expected": "valid credentials.delta.json matching feed snapshot and counts",
       "actual": "ok",
       "message": "credentials.delta.json matches feed snapshot and counts",
+      "severity": "error"
+    },
+    {
+      "check": "feed_changelog_valid",
+      "platform": null,
+      "passed": true,
+      "expected": "valid NDJSON delta entries matching #/$defs/deltaFeed",
+      "actual": "ok",
+      "message": "credentials.changelog.ndjson valid (0 snapshot entries)",
       "severity": "error"
     },
     {
