@@ -7,7 +7,7 @@
 <!-- artifacts: complete, index -->
 
 
-<!-- retrieved_at: 2026-12-02T00:50:21.968708+00:00 -->
+<!-- retrieved_at: 2026-12-02T17:51:45.907097+00:00 -->
 
 
 
@@ -15,21 +15,21 @@ This directory provides chunked, AI-readable historical records for microsoft-le
 
 ## Archive Overview
 
-- **Total Records Archived:** 5094
-- **Monolithic File Size:** ~922.76 KB (236,589 tokens)
+- **Total Records Archived:** 5096
+- **Monolithic File Size:** ~923.12 KB (236,679 tokens)
 - **Total Chunk Parts:** 100 chunk(s)
 
 ### Monolithic Archive (Complete)
 
 | File Name | Size (KB) | Tokens | Recommended For | Direct Raw URL |
 | :--- | :---: | :---: | :--- | :--- |
-| [`microsoft-learn-complete.md`](./microsoft-learn-complete.md) | 922.76 KB | 236,589 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-complete.md) |
+| [`microsoft-learn-complete.md`](./microsoft-learn-complete.md) | 923.12 KB | 236,679 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-complete.md) |
 
 ### Chunked Archive Parts (~10 KB Slices)
 
 | Part | File Name | Date Range | Entries | Size (KB) | Tokens | Direct Raw URL |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| Part 100 | [`microsoft-learn-2026-11-part-100.md`](./microsoft-learn-2026-11-part-100.md) | `2026-11-23 to 2026-11-28` | 42 | 8.54 KB | 2,272 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-11-part-100.md) |
+| Part 100 | [`microsoft-learn-2026-12-part-100.md`](./microsoft-learn-2026-12-part-100.md) | `2026-11-23 to 2026-12-02` | 44 | 8.9 KB | 2,362 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-100.md) |
 | Part 99 | [`microsoft-learn-2026-11-part-99.md`](./microsoft-learn-2026-11-part-99.md) | `2026-10-15 to 2026-11-23` | 53 | 10.15 KB | 2,679 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-11-part-99.md) |
 | Part 98 | [`microsoft-learn-2026-10-part-98.md`](./microsoft-learn-2026-10-part-98.md) | `2026-10-11 to 2026-10-15` | 55 | 10.17 KB | 2,685 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-10-part-98.md) |
 | Part 97 | [`microsoft-learn-2026-10-part-97.md`](./microsoft-learn-2026-10-part-97.md) | `2026-10-02 to 2026-10-11` | 51 | 10.17 KB | 2,781 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-10-part-97.md) |
@@ -115,14 +115,14 @@ This directory provides chunked, AI-readable historical records for microsoft-le
 | Part 17 | [`microsoft-learn-2025-12-part-17.md`](./microsoft-learn-2025-12-part-17.md) | `2025-12-18 to 2025-12-19` | 53 | 10.14 KB | 2,681 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-17.md) |
 | Part 16 | [`microsoft-learn-2025-12-part-16.md`](./microsoft-learn-2025-12-part-16.md) | `2025-12-16 to 2025-12-18` | 53 | 10.21 KB | 2,716 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-16.md) |
 | Part 15 | [`microsoft-learn-2025-12-part-15.md`](./microsoft-learn-2025-12-part-15.md) | `2025-12-14 to 2025-12-16` | 55 | 10.21 KB | 2,724 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-15.md) |
-| Part 14 | [`microsoft-learn-2025-12-part-14.md`](./microsoft-learn-2025-12-part-14.md) | `2025-12-11 to 2025-12-14` | 51 | 10.07 KB | 2,693 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-14.md) |
-| Part 13 | [`microsoft-learn-2025-12-part-13.md`](./microsoft-learn-2025-12-part-13.md) | `2025-12-10 to 2025-12-11` | 52 | 10.13 KB | 2,666 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-13.md) |
-| Part 12 | [`microsoft-learn-2025-12-part-12.md`](./microsoft-learn-2025-12-part-12.md) | `2025-12-07 to 2025-12-10` | 52 | 10.11 KB | 2,690 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-12.md) |
-| Part 11 | [`microsoft-learn-2025-12-part-11.md`](./microsoft-learn-2025-12-part-11.md) | `2025-12-04 to 2025-12-07` | 52 | 10.2 KB | 2,687 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-11.md) |
-| Part 10 | [`microsoft-learn-2025-12-part-10.md`](./microsoft-learn-2025-12-part-10.md) | `2025-12-01 to 2025-12-04` | 53 | 10.07 KB | 2,676 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-10.md) |
-| Part 09 | [`microsoft-learn-2025-12-part-09.md`](./microsoft-learn-2025-12-part-09.md) | `2025-11-28 to 2025-12-01` | 52 | 10.25 KB | 2,740 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-09.md) |
-| Part 08 | [`microsoft-learn-2025-11-part-08.md`](./microsoft-learn-2025-11-part-08.md) | `2025-11-26 to 2025-11-28` | 51 | 10.25 KB | 2,741 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-08.md) |
-| Part 07 | [`microsoft-learn-2025-11-part-07.md`](./microsoft-learn-2025-11-part-07.md) | `2025-11-24 to 2025-11-26` | 50 | 10.11 KB | 2,701 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-07.md) |
+| Part 14 | [`microsoft-learn-2025-12-part-14.md`](./microsoft-learn-2025-12-part-14.md) | `2025-12-11 to 2025-12-14` | 52 | 10.23 KB | 2,736 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-14.md) |
+| Part 13 | [`microsoft-learn-2025-12-part-13.md`](./microsoft-learn-2025-12-part-13.md) | `2025-12-10 to 2025-12-11` | 52 | 10.13 KB | 2,664 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-13.md) |
+| Part 12 | [`microsoft-learn-2025-12-part-12.md`](./microsoft-learn-2025-12-part-12.md) | `2025-12-07 to 2025-12-10` | 53 | 10.19 KB | 2,722 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-12.md) |
+| Part 11 | [`microsoft-learn-2025-12-part-11.md`](./microsoft-learn-2025-12-part-11.md) | `2025-12-04 to 2025-12-07` | 51 | 10.14 KB | 2,657 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-11.md) |
+| Part 10 | [`microsoft-learn-2025-12-part-10.md`](./microsoft-learn-2025-12-part-10.md) | `2025-12-01 to 2025-12-04` | 54 | 10.19 KB | 2,718 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-10.md) |
+| Part 09 | [`microsoft-learn-2025-12-part-09.md`](./microsoft-learn-2025-12-part-09.md) | `2025-11-28 to 2025-12-01` | 51 | 10.12 KB | 2,701 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-12-part-09.md) |
+| Part 08 | [`microsoft-learn-2025-11-part-08.md`](./microsoft-learn-2025-11-part-08.md) | `2025-11-26 to 2025-11-28` | 50 | 10.09 KB | 2,699 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-08.md) |
+| Part 07 | [`microsoft-learn-2025-11-part-07.md`](./microsoft-learn-2025-11-part-07.md) | `2025-11-24 to 2025-11-26` | 50 | 10.09 KB | 2,697 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-07.md) |
 | Part 06 | [`microsoft-learn-2025-11-part-06.md`](./microsoft-learn-2025-11-part-06.md) | `2025-11-21 to 2025-11-24` | 53 | 10.21 KB | 2,761 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-06.md) |
 | Part 05 | [`microsoft-learn-2025-11-part-05.md`](./microsoft-learn-2025-11-part-05.md) | `2025-11-19 to 2025-11-21` | 54 | 10.11 KB | 2,738 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-05.md) |
 | Part 04 | [`microsoft-learn-2025-11-part-04.md`](./microsoft-learn-2025-11-part-04.md) | `2025-11-16 to 2025-11-19` | 50 | 10.1 KB | 2,718 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-04.md) |

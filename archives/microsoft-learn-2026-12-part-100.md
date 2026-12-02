@@ -1,9 +1,9 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 100 of 100
-date_range: 2026-11-23 to 2026-11-28
-total_entries: 42
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-11-part-100.md
+date_range: 2026-11-23 to 2026-12-02
+total_entries: 44
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-100.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
@@ -15,6 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Azure virtual machine scale set recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-scale-set-recovery/) |
+| **Azure virtual machine regional disaster recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-regional-disaster-recovery/) |
 | **Optimize Azure reliability by using Azure SRE Agent** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-azure-reliability-with-sre-agent/) |
 | **Optimize DevOps with AI agents on Azure** | Learningpaths | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/optimize-devops-ai-agents-azure/) |
 | **AZ-401: Operate and evolve agentic DevOps systems** | Learningpaths | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/az-401-operate-evolve-agentic-devops/) |

@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # microsoft-learn -- Part 99
 
-> **Navigation:** Prev: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-11-part-100.md](./microsoft-learn-2026-11-part-100.md) | [Complete Archive](./microsoft-learn-complete.md)
+> **Navigation:** Prev: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-100.md](./microsoft-learn-2026-12-part-100.md) | [Complete Archive](./microsoft-learn-complete.md)
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
@@ -70,5 +70,5 @@ artifacts: complete, index
 | **Extend Dataverse with code and Azure compute** | Learningpaths | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/paths/extend-dataverse-code-azure/) |
 
 ---
-> **Navigation:** Prev: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-11-part-100.md](./microsoft-learn-2026-11-part-100.md)
+> **Navigation:** Prev: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-100.md](./microsoft-learn-2026-12-part-100.md)
 
