@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 10 of 38
+chunk_part: 10 of 39
 date_range: 2026-05-26 to 2026-05-26
 total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-10.md
@@ -15,8 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-26 | **Preprocessing BigQuery Data with PySpark on Dataproc** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/pyspark-bigquery |
-| 2026-05-26 | **MDC-111 Android: Incorporating Material Components into your codebase (Java)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-111-java |
 | 2026-05-26 | **Recognize, Identify Language and Translate text with ML Kit and CameraX: Android** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mlkit-android-translate |
 | 2026-05-26 | **Cloud Function for content summarization using PaLM Vertex AI API and Google Cloud Storage** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/llm-summarizer-palm-gcs |
 | 2026-05-26 | **Looker PSC Northbound Regional External L7 ALB** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-ext-northbound-l7 |
@@ -52,6 +50,7 @@ artifacts: complete, index
 | 2026-05-26 | **How to use Ollama as a sidecar with Cloud Run GPUs and Open WebUI as a frontend ingress container** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-use-ollama-sidecar-open-webui-frontend-cloud-run-gpu |
 | 2026-05-26 | **From Web Component to Lit Element** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/the-lit-path |
 | 2026-05-26 | **Getting Started with DNS Armor's Advanced Threat Detection** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dns-armor-getting-started |
+| 2026-05-26 | **MDC-103 Android: Material Theming with Color, Elevation and Type (Kotlin)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-103-kotlin |
 | 2026-05-26 | **Getting started with Spanner Cassandra Adapter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/spanner-cassandra-adapter-getting-started |
 | 2026-05-26 | **MDC-101 Flutter: Material Components Basics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-101-flutter |
 | 2026-05-26 | **Otel Cloudtrace** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/otel-cloudtrace [WARN] *Content retired* |
@@ -62,6 +61,7 @@ artifacts: complete, index
 | 2026-05-26 | **Getting started with Spanner Graph** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/spanner-graph-getting-started |
 | 2026-05-26 | **Update your app to support future predictive back gesture** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/handling-gesture-back-navigation |
 | 2026-05-26 | **How to configure a Cloud Run service to access an internal Cloud Run service using direct VPC egress** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-configure-cloud-run-service-direct-vpc-egress |
+| 2026-05-26 | **Create Spark ML models with Managed Service for Apache Spark** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dataproc-spark-ml |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-09.md](./google-developer-2026-05-part-09.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-11.md](./google-developer-2026-05-part-11.md)

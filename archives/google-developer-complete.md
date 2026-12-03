@@ -1,17 +1,43 @@
 # Complete google-developer Archive
 
-This document represents a unified, verifiable list of all 1788 records.
+This document represents a unified, verifiable list of all 1821 records.
 
 <!-- layer: L2_published -->
 <!-- transform: unknown -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-01T23:50:35.208596+00:00 -->
+<!-- retrieved_at: 2026-12-03T21:16:39.844210+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
+| 2026-12-03 | **Progressive Web Apps: From Tab to Taskbar** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa4-tab_to_taskbar |
+| 2026-12-03 | **Enterprise AI Agents with Agent Substrate and Gemini platform on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/agent-substrate-gemini-platform |
+| 2026-12-03 | **Govern Gemini Enterprise Workspace Actions with Agent Gateway and Deterministic Domain Guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-enterprise-agw-domain-guardrail |
+| 2026-12-03 | **Optimize your camera app on foldable devices with Jetpack WindowManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-camera-foldables |
+| 2026-12-03 | **Fine-grained demand forecasting in BigQuery: governed zero-shot forecasts, promotion lift, and anomaly guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-science-bigquery-fine-grained-demand-forecasting |
+| 2026-12-03 | **Develop Android Home API App using Home API Knowledge Base and Gemini** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-android-knowledge-base |
+| 2026-12-03 | **PetVerse: Enrich, Forecast, and Chat with Multimodal Pet Data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/petverse-analytics |
+| 2026-12-03 | **Make your first API call using gRPC** | Verified Google Developer learning activity. URL: https://developers.google.com/health/codelabs/make-your-first-api-call-using-grpc |
+| 2026-12-03 | **Codelab: Service Extensions on Cloud CDN and Global External Application Load Balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/service-extensions-cloudcdn-l7xlb |
+| 2026-12-03 | **Modernize enterprise PostgreSQL with AlloyDB cross-region replication, Private Service Connect, and Columnar Engine** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-modernization-alloydb-crr-columnar-engine |
+| 2026-12-03 | **Build and Test Java Data Layers Across AlloyDB Express and AlloyDB Omni** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/java-alloydb-express-omni |
+| 2026-12-03 | **Build and Deploy Multi-Platform Applications on GKE Autopilot** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/multi-platform-gke |
+| 2026-12-03 | **5 Agent Orchestration Patterns Backed by Research in Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agent-orchestration-patterns-antigravity |
+| 2026-12-03 | **Agent Substrate in a nutshell** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-substrate-nutshell |
+| 2026-12-03 | **Build multi-agent teams with AlloyDB PostgreSQL for Agents** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-express-to-agent-teams |
+| 2026-12-03 | **Multimodal Vector Search with K-NN and ANN Indexing in Spanner** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/spanner-multimodal-vector-retail |
+| 2026-12-03 | **Build intelligent applications with AlloyDB AI functions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-ai-functions |
+| 2026-12-03 | **Automatic Code Evaluation with Agent Substrate and Antigravity SDK on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/agent-substrate-code-evaluation |
+| 2026-12-03 | **Adding Your Progressive Web App to Google Play** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-in-play |
+| 2026-12-03 | **Log-based Metrics for Smart Home** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/log-based-metrics |
+| 2026-12-03 | **Untrusted Code on Secure Runtimes: Agent Substrate on Kubernetes** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/agent-substrate |
+| 2026-12-03 | **Build event-driven reverse ETL with BigQuery continuous queries, Spanner, Pub/Sub, and ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-streaming-continuous-queries-reverse-etl-spanner-adk |
+| 2026-12-03 | **Productionizing MCP, A2A & ADK on Google Cloud** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/productionizing-mcp-a2a-adk |
+| 2026-12-03 | **Working Remotely with Google Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/working-remotely-with-google-antigravity |
+| 2026-12-03 | **Accelerate In-Database AI Queries with Smart Batching in AlloyDB for PostgreSQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-ai-smart-batching |
+| 2026-12-03 | **Regional Private Service Connect and Packet Analysis with Antigravity CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/antigravity-cli-vm-psc |
 | 2026-11-18 | **Build an integration with an AI agent and Application Integration agent skills** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/application-integration/build-integration-ai-agent-skills |
 | 2026-11-18 | **Debugging Matter Integrations** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/debugging-matter |
 | 2026-11-18 | **Create a scripted automation** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/create-a-scripted-automation |
@@ -131,7 +157,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-09-22 | **Build and Deploy an Autonomous Hyper-Personalized CX & Fulfillment Agent Using ADK 2.0 & MCP** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/devsite/codelabs/adk-mcp-fulfillment-agent |
 | 2026-09-22 | **Improve app performance with Baseline Profiles** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-baseline-profiles-improve |
 | 2026-09-22 | **Inspect app performance with Macrobenchmark** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-macrobenchmark-inspect |
-| 2026-09-22 | **Working with Preferences DataStore** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-preferences-datastore |
+| 2026-09-22 | **Android Preferences Datastore** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-preferences-datastore [WARN] *Content retired* |
 | 2026-09-22 | **Sharing the Thread Network With Google Thread Credentials APIs** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/thread-sharing-apis |
 | 2026-09-22 | **Beyond vibe coding for the web** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/beyond-vibe-coding-for-the-web |
 | 2026-09-15 | **Agw Cuj Arun Manual Multiproject** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agw-cuj-arun-manual-multiproject [WARN] *Content retired* |
@@ -153,7 +179,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-09-08 | **Make your Android app more accessible** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/make-your-android-app-accessible |
 | 2026-09-08 | **Generative Insights with BigQuery SQL and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/generative-insights-sqlonly |
 | 2026-09-08 | **Server-side tagging fundamentals** | Verified Google Developer learning activity. URL: https://developers.google.com/tag-platform/learn/sst-fundamentals |
-| 2026-09-08 | **Create haikus about Google products with the PaLM API and Flutter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/haiku-generator |
+| 2026-09-08 | **Haiku Generator** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/haiku-generator [WARN] *Content retired* |
 | 2026-09-08 | **Agentic workflow with ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/vibe-studio-lab/instructions |
 | 2026-09-08 | **The Buildyard — Workflows at Agent Valley** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-valley-buildyard/instructions |
 | 2026-09-03 | **Run a personal agent (coffee shop assistant) on a Cloud Run instance** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-instances-coffee-shop-assistant |
@@ -190,7 +216,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-08-22 | **Wrangling unstructured data with LLM-driven vector embedding** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/smart-bookmark-agent-antigravity/instructions |
 | 2026-08-22 | **Getting started with vector embeddings in Cloud SQL for PostgreSQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/csql-pg-ai-embedding |
 | 2026-08-22 | **Semantic Analysis in BigQuery with managed AI functions and SQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bigquery-managed-ai-operators |
-| 2026-08-22 | **(Deprecated) Login with Biometrics on Android** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/biometric-login |
+| 2026-08-22 | **Biometric Login** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/biometric-login [WARN] *Content retired* |
 | 2026-08-22 | **Table for N: eval as the gate, evolution as the loop** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/loop-lab-table/instructions |
 | 2026-08-22 | **How to build long-term AI agent memory with AlloyDB AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-agentic-tiered-memory |
 | 2026-08-22 | **Serving AVIF Images** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/avif |
@@ -291,7 +317,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-30 | **Adapt for different screen sizes** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-3 |
 | 2026-06-30 | **Introduction to programming in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-1 |
 | 2026-06-30 | **Add a button to an app** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-2-pathway-2 |
-| 2026-06-30 | **Lesson 1.1 - Get started** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.1 |
+| 2026-06-30 | **Android Development Kotlin 1.1** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.1 [WARN] *Content retired* |
 | 2026-06-30 | **Get started with comment-spam detection** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/get-started-text-classification-web |
 | 2026-06-30 | **How to do local testing of an ADK agent that writes to a Google Sheet before deploying to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/local-testing-cloud-run-google-sheets-adk-agent |
 | 2026-06-30 | **Build apps with Android Enterprise** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-enterprise-build-apps |
@@ -422,7 +448,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-22 | **Building a board game with TensorFlow Agents and Flutter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/tfagents-flutter |
 | 2026-06-22 | **Code Lab: NCC Gateway with PANW SSE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/ncc-gateway |
 | 2026-06-22 | **Connect Gemini CLI to Looker with MCP Toolbox** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/looker-mcp-toolbox |
-| 2026-06-22 | **Codelab: Service Extensions on Cloud CDN and Global External Application Load Balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/service-extensions-cloudcdn-l7xlb |
+| 2026-06-22 | **Basic Android Compose Calculate Tip** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-calculate-tip |
 | 2026-06-22 | **Create passes on Web using the Google Wallet API** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/add-to-wallet-web |
 | 2026-06-22 | **Connect Looker Cloud over hybrid networking** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/looker-hybrid-networking |
 | 2026-06-22 | **Creating IPv6-only VM instances and enabling NAT64/DNS64** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/ipv6-publicnat64-dns64 |
@@ -434,7 +460,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-22 | **Connect AlloyDB to Oracle through Google VPN** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/alloydb-oracle-fdw-vpn |
 | 2026-06-22 | **Control a PLAYBULB candle with Web Bluetooth** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/candle-bluetooth |
 | 2026-06-20 | **Build Event-Driven AI Agents with Eventarc, Cloud Run and ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/eventarc-ai-agents |
-| 2026-06-20 | **Building a Kotlin extensions library** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/building-kotlin-extensions-library |
+| 2026-06-20 | **Building Kotlin Extensions Library** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/building-kotlin-extensions-library [WARN] *Content retired* |
 | 2026-06-20 | **Build Powerful, Stateful, E2E AI Agent Apps in Java with ADK, AlloyDB & Gemini!!** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/patent-search-java-adk |
 | 2026-06-20 | **Way Back Home - Level 1: Pinpoint Location** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/way-back-home-level-1/instructions |
 | 2026-06-20 | **Build a Match 3 Arcade Game With Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/gemini-cli-match3-golang |
@@ -735,7 +761,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-09 | **Generative AI powered chat with users and docs in Java with PaLM and LangChain4J** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/genai-chat-java-palm-langchain4j |
 | 2026-06-09 | **Ingest FHIR (Fast Healthcare Interoperability Resources) to BigQuery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/fhir-to-bq |
 | 2026-06-07 | **Build Multimodal Apps and Custom Managed Agents with the Gemini Interactions Java SDK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-interactions-java-sdk |
-| 2026-06-07 | **Controlling media through MediaSession** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/supporting-mediasession |
+| 2026-06-07 | **Supporting Mediasession** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/supporting-mediasession |
 | 2026-06-07 | **Mdc Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/mdc-kotlin [WARN] *Content retired* |
 | 2026-06-07 | **Deploy a basic "Google Translate" Express.js app on App Engine, Cloud Functions, and Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-nebulous-serverless-nodejs |
 | 2026-06-07 | **LiteRT CLI 101: Streamline your Edge AI Workflows** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/litert-cli/101 |
@@ -745,8 +771,8 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-07 | **Hello Cloud Run with C#** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run-hello-csharp |
 | 2026-06-07 | **Cast-enable an Android TV app** | Verified Google Developer learning activity. URL: https://developers.google.com/cast/codelabs/cast-connect-atv |
 | 2026-06-07 | **Vertex AI: Use autopackaging to fine tune Bert with Hugging Face on Vertex AI Training** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-training-autopkg |
-| 2026-06-07 | **MDC-104 Android: Material Advanced Components (Kotlin)** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-104-kotlin |
-| 2026-06-07 | **MDC-103 Android: Material Theming with Color, Elevation and Type (Kotlin)** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-103-kotlin |
+| 2026-06-07 | **Mdc 104 Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-104-kotlin |
+| 2026-06-07 | **Mdc 103 Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-103-kotlin |
 | 2026-06-07 | **Build convolutional neural networks (CNNs) to enhance computer vision** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/tensorflow-4-cnns |
 | 2026-06-07 | **Use convolutional neural networks (CNNs) with complex images** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/tensorflow-5-compleximages |
 | 2026-06-07 | **Vertex AI: Multi-Worker Training and Transfer Learning with TensorFlow** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex_multiworker_training |
@@ -756,20 +782,20 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-07 | **Optimizing the price of retail products** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/retail-price-optimization |
 | 2026-06-07 | **Prototype to Production: Distributed training on Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-p2p-distributed |
 | 2026-06-07 | **Reverse ETL from Snowflake to Spanner using CSV** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/snowflake-csv-spanner |
-| 2026-06-07 | **MDC-102 Android: Material Structure and Layout (Kotlin)** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-102-kotlin |
-| 2026-06-07 | **Raise engagement on Android TV by integrating with the Play Next row** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/tv-watch-next |
+| 2026-06-07 | **Mdc 102 Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mdc-102-kotlin |
+| 2026-06-07 | **Tv Watch Next** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/tv-watch-next [WARN] *Content retired* |
 | 2026-06-07 | **Build a fast checkout experience on the web with Google Pay** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/pay-web-checkout |
 | 2026-06-07 | **Using the Video Intelligence API with C#** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-video-int-csharp |
 | 2026-06-07 | **Vertex AI Pipelines PSC Interface SWP** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/pipelines-psc-interface-swp |
 | 2026-06-07 | **Getting Started with CameraX** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/camerax-getting-started |
 | 2026-06-07 | **Secure Serverless Application with Identity Aware Proxy (IAP)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/secure-serverless-application-with-identity-aware-proxy |
 | 2026-06-07 | **Build Agentic AI Applications in Java with LangChain4j and Google GenAI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/langchain4j-google-genai-agents |
-| 2026-06-07 | **(Deprecated) People: Conversations and Bubbles** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-people |
+| 2026-06-07 | **Android People** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-people [WARN] *Content retired* |
 | 2026-06-07 | **Quality Controlled RAG with AlloyDB's latest Vector Search Features!** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/patent-search-rag-recall |
 | 2026-06-07 | **Code Lab: NCC VPC as a Spoke** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/ncc-vpc-as-spoke |
 | 2026-06-07 | **Vertex AI Vision Motion Filter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-ai-vision-motion-filter |
 | 2026-06-07 | **Codelab: Spanner MCP Server** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/spanner-mcp-server |
-| 2026-06-07 | **Install Android 11 GSI for App Testing** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/using-android-q-gsi |
+| 2026-06-07 | **Using Android Q Gsi** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/using-android-q-gsi [WARN] *Content retired* |
 | 2026-06-07 | **Composite Health for Private Service Connect** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/psc-health-ga |
 | 2026-06-07 | **Pic-a-daily: Lab 5—Cleanup after image deletion** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-picadaily-lab5 |
 | 2026-06-07 | **Visualizing dynamic color in your app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/visualize-dynamic-color |
@@ -788,7 +814,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-07 | **Say hello to the "Hello, World" of machine learning** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/tensorflow-1-helloworld |
 | 2026-06-07 | **Private Service Connect 66** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/psc-psc66 |
 | 2026-06-07 | **Codelab - Build a Movie Recommendation Chatbot using Neo4j and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/neo4j-vertexai-movie-recommender-python |
-| 2026-06-07 | **(Deprecated) Using Hilt in your Android app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-hilt |
+| 2026-06-07 | **Android Hilt** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-hilt [WARN] *Content retired* |
 | 2026-06-07 | **Build multi-cluster GKE Inference Gateway, with TPUs , Cloud Storage FUSE and managed DRANET** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke-inference-gateway-multi-cluster-tpus-dranet |
 | 2026-06-07 | **Cloud Spanner with Terraform** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-spanner-terraform |
 | 2026-06-07 | **Vertex AI: Hyperparameter Tuning** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex_hyperparameter_tuning |
@@ -805,17 +831,18 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-07 | **Building a financial ML model with the What-If Tool and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-xgb-wit |
 | 2026-06-07 | **Practical observability techniques for Generative AI application in Javascript** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gen-ai-o11y-for-devs/gen-ai-o11y-nodejs |
 | 2026-06-07 | **Django CMS on Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run-djangocms |
+| 2026-06-07 | **Mlkit Android Translate** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/mlkit-android-translate |
 | 2026-06-07 | **Build a computer vision model with TensorFlow** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/tensorflow-2-computervision |
 | 2026-06-07 | **How to Schedule a Cloud Run Job within a VPC Service Controls perimeter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/how-to-schedule-cloud-run-job-inside-vpc-sc-perimeter |
 | 2026-06-07 | **Intro to Vertex Pipelines** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-pipelines-intro |
 | 2026-06-07 | **Vertex AI: Building a fraud detection model with AutoML** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-automl-tabular |
-| 2026-06-07 | **(Deprecated) Converting to Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/java-to-kotlin |
+| 2026-06-07 | **Java To Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/java-to-kotlin [WARN] *Content retired* |
 | 2026-06-07 | **Build an AI-powered outfit recommendation app with AlloyDB and serverless runtimes** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/smart-stylist-app |
 | 2026-06-07 | **Integrate the Vision API with Dialogflow** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/chatbots-dialogflow-visionAPI |
 | 2026-06-07 | **Vertex Mlmd Pipelines** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-mlmd-pipelines [WARN] *Content retired* |
 | 2026-06-07 | **TCP Proxy Codelab - Rate limiting and IP Deny list with TCP Proxy Load balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/tcp-proxylb-ssl-proxylb |
-| 2026-06-07 | **(Deprecated) Use Kotlin Coroutines in your Android App** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/kotlin-coroutines |
-| 2026-06-07 | **(Deprecated) Android Paging Advanced codelab** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-paging |
+| 2026-06-07 | **Kotlin Coroutines** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/kotlin-coroutines [WARN] *Content retired* |
+| 2026-06-07 | **Android Paging** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-paging [WARN] *Content retired* |
 | 2026-06-07 | **Vertex AI: Co-host models on the same VM for predictions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-cohost-prediction |
 | 2026-06-07 | **Vertex AI Vision Traffic Monitoring App** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-ai-vision-traffic-monitoring |
 | 2026-06-07 | **End-to-End Migration: CloudSQL Database to Cloud Spanner (GoogleSQL)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/cloudsql-to-spanner-migration |
@@ -854,14 +881,16 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-06 | **Use Room for data persistence** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-6-pathway-2 |
 | 2026-06-06 | **Introduction to Coroutines in Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-coroutines-android-studio |
 | 2026-06-06 | **Basic Android Kotlin Compose Emulator** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-emulator [WARN] *Content retired* |
+| 2026-06-06 | **Material Motion Android** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/material-motion-android |
 | 2026-06-06 | **Accessibility, testing, and performance** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/jetpack-compose-for-android-developers-4/jetpack-compose-for-android-developers-4 |
 | 2026-06-06 | **Save preferences locally with DataStore** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-datastore |
-| 2026-06-06 | **Functions** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-2.1 |
+| 2026-06-06 | **Android Development Kotlin 2.1** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-2.1 [WARN] *Content retired* |
 | 2026-06-06 | **Build a simple app with text composables** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-text-composables |
 | 2026-06-06 | **Basic Android Kotlin Compose Connect Device** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-connect-device [WARN] *Content retired* |
-| 2026-06-06 | **(Deprecated) Build an app that runs on a work profile** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/work-profile-apps |
+| 2026-06-06 | **Work Profile Apps** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/work-profile-apps [WARN] *Content retired* |
 | 2026-06-06 | **Calculate a custom tip** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-calculate-tip |
 | 2026-06-06 | **Persist data with Room** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-persisting-data-room |
+| 2026-06-06 | **MDC-102 Android: Material Structure and Layout (Kotlin)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-102-kotlin |
 | 2026-06-06 | **Create and use functions in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-functions |
 | 2026-06-06 | **Introduction to Coroutines in Kotlin Playground** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-coroutines-kotlin-playground |
 | 2026-06-06 | **Change the app icon** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-training-change-app-icon |
@@ -878,7 +907,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-06 | **Use function types and lambda expressions in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-function-types-and-lambda |
 | 2026-06-06 | **Generics, objects, and extensions** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-generics |
 | 2026-06-06 | **Use the debugger in Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-intro-debugger |
-| 2026-06-06 | **Using Classes and Objects in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.1 |
+| 2026-06-06 | **Android Development Kotlin 3.1** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.1 [WARN] *Content retired* |
 | 2026-06-06 | **Your first program in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-first-program |
 | 2026-06-06 | **Stages of the Activity lifecycle** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-activity-lifecycle |
 | 2026-06-06 | **Practice: Water Me! app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-water-me-app |
@@ -888,12 +917,12 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-06 | **Adaptive layouts** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/android-basics-compose-unit-4-pathway-3/android-basics-compose-unit-4-pathway-3 |
 | 2026-06-06 | **Set up Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/android-basics-compose-unit-1-pathway-2/android-basics-compose-unit-1-pathway-2 |
 | 2026-06-06 | **Practical performance problem solving in Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-performance |
-| 2026-06-06 | **Pairs/triples, collections, constants, and writing extension functions** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.2 |
+| 2026-06-06 | **Android Development Kotlin 3.2** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.2 [WARN] *Content retired* |
 | 2026-06-06 | **Practice: Click behavior** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-button-click-practice-problem |
 | 2026-06-06 | **Build an app with an adaptive layout** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-adaptive-content-for-large-screens |
 | 2026-06-06 | **Project: Create a Flight Search app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-flight-search |
 | 2026-06-06 | **Form factors** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/jetpack-compose-for-android-developers-5/jetpack-compose-for-android-developers-5 |
-| 2026-06-06 | **Kotlin basics** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.2 |
+| 2026-06-06 | **Android Development Kotlin 1.2** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.2 [WARN] *Content retired* |
 | 2026-06-06 | **Practice: Add navigation** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-navigation |
 | 2026-06-06 | **Practice: Kotlin Fundamentals** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-kotlin-fundamentals-practice-problems |
 | 2026-06-06 | **Create and use variables in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-variables |
@@ -1149,7 +1178,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-06-03 | **Quiz: Use MFA, blocking functions, and cross-service Security Rules** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/firebase-mfa-security-rules |
 | 2026-06-03 | **Test Your App With Firebase And Continuous Integration** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-continuous-integration/test-your-app-with-firebase-and-continuous-integration |
 | 2026-06-03 | **Protect your app from abuse with App Check quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-app-check/protect-your-app-from-abuse-with-app-check |
-| 2026-06-03 | **Migrate existing apps to Room KMP** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/kmp-migrate-room |
+| 2026-06-03 | **Kmp Migrate Room** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/kmp-migrate-room [WARN] *Content retired* |
 | 2026-06-03 | **Revision 2025 Q4: Learn how to simplify auth journeys using Credential Manager API in your Android app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/credential-manager-api-for-android |
 | 2026-06-03 | **Instrument your Unity game with Firebase Remote Config** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/instrument-your-game-with-firebase-remote-config |
 | 2026-06-03 | **Create fast and stable apps with Firebase quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-apps/create-fast-stable-apps |
@@ -1332,6 +1361,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-26 | **Ingest CSV (Comma-separated values) data to BigQuery using Cloud Data Fusion - Real time ingestion** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/real-time-csv-cdf-bq |
 | 2026-05-26 | **Measure performance with web-vitals.js, Google Analytics and BigQuery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/web-vitals-google-analytics-bigquery |
 | 2026-05-26 | **How to Use Cloud Run with Gemini Function Calling** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-cloud-run-gemini-function-calling |
+| 2026-05-26 | **Controlling media through MediaSession** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/supporting-mediasession |
 | 2026-05-26 | **Reverse ETL from Databricks to Spanner using CSV** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/databricks-csv-spanner |
 | 2026-05-26 | **Dependency management with Artifact Registry** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dependency-management-artifact-registry |
 | 2026-05-26 | **Preprocessing BigQuery Data with PySpark on Dataproc** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/pyspark-bigquery |
@@ -1371,6 +1401,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-26 | **How to use Ollama as a sidecar with Cloud Run GPUs and Open WebUI as a frontend ingress container** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-use-ollama-sidecar-open-webui-frontend-cloud-run-gpu |
 | 2026-05-26 | **From Web Component to Lit Element** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/the-lit-path |
 | 2026-05-26 | **Getting Started with DNS Armor's Advanced Threat Detection** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dns-armor-getting-started |
+| 2026-05-26 | **MDC-103 Android: Material Theming with Color, Elevation and Type (Kotlin)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-103-kotlin |
 | 2026-05-26 | **Getting started with Spanner Cassandra Adapter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/spanner-cassandra-adapter-getting-started |
 | 2026-05-26 | **MDC-101 Flutter: Material Components Basics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-101-flutter |
 | 2026-05-26 | **Otel Cloudtrace** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/otel-cloudtrace [WARN] *Content retired* |
@@ -1390,6 +1421,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-26 | **Legal Eagles in the Cloud: Hacking the Court System (Legally) with Google** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/legal-eagle-rag/instructions |
 | 2026-05-26 | **Looker PSC Southbound SSH Internet NEG** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-internet-neg-ssh |
 | 2026-05-26 | **Recognize text and facial features ML Kit: iOS** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mlkit-ios |
+| 2026-05-26 | **MDC-104 Android: Material Advanced Components (Kotlin)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-104-kotlin |
 | 2026-05-26 | **Lab: NCC Site to Site with flexiWAN SD-WAN Appliance** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/ncc-3pnva-site-to-site |
 | 2026-05-26 | **Chat With Your Data using BigQuery Agents & Antigravity IDE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-agents-in-agy-and-bq |
 | 2026-05-26 | **Looker PSC Southbound access to Cloud SQL PSC** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-cloudsql |
@@ -1432,7 +1464,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-24 | **Managed Service for Apache Spark** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dataproc-serverless |
 | 2026-05-24 | **How to Host a single-turn ADK Agent on a Cloud Run worker pool** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/host-adk-agent-worker-pool-single-turn |
 | 2026-05-24 | **Getting Stylish with Gemini Code Assist** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/stylish-with-duet |
-| 2026-05-24 | **Drag and Drop in Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/codelab-dnd-compose |
+| 2026-05-24 | **Codelab Dnd Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/codelab-dnd-compose [WARN] *Content retired* |
 | 2026-05-24 | **Hello Cloud Run with Python (Gradio)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-hello-gradio |
 | 2026-05-24 | **Codelab - Managing Kubernetes with kubectl-ai, an AI powered Kubernetes Assistant** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/kubernetes-with-kubectl-ai |
 | 2026-05-24 | **Recognize Flowers with TensorFlow Lite on Android** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/recognize-flowers-with-tensorflow-on-android |
@@ -1655,16 +1687,16 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-21 | **Stateful Data Science Agent on Agent Runtime** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/adk-deploy-scale |
 | 2026-05-21 | **Platform Engineering AI with GKE and Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/platform-engineering-ai-tools |
 | 2026-05-20 | **Add Sign in with Google to an iOS app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/sign-in-with-google-ios |
-| 2026-05-20 | **Approximate location** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/approximate-location |
+| 2026-05-20 | **Approximate Location** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/approximate-location [WARN] *Content retired* |
 | 2026-05-20 | **Agents CLI in Agent Platform: From Development to Production** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agents-cli-agent-platform/agents-cli-agent-platform |
-| 2026-05-20 | **Activity Recognition Transition API Codelab** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/activity-recognition-transition |
+| 2026-05-20 | **Activity Recognition Transition** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/activity-recognition-transition [WARN] *Content retired* |
 | 2026-05-20 | **Anthos Service Mesh Workshop: Lab Guide - Japanese** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/anthos-service-mesh-workshop-jp |
 | 2026-05-20 | **Apply responsible AI principles when building remote sensing datasets, such as Dynamic World** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/apply-responsible-ai-practices-for-ml-derived-datasets |
 | 2026-05-20 | **Analyzing Movie Posters in BigQuery with Remote Models** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bigquery-image-analysis-gemini |
 | 2026-05-20 | **Bookshelf Analytics: Use Gemini to build a Java Cloud Run Application that takes BigQuery data to the web** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bookshelf-duetai-web-cloudrun |
 | 2026-05-20 | **Agentverse - The Guardian's Bastion - Secure scalable Inference for AgentOps** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentverse-devopssre/instructions |
 | 2026-05-20 | **Authoring Google Antigravity Skills** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/getting-started-with-antigravity-skills |
-| 2026-05-20 | **Background Work with WorkManager - Java** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-workmanager-java |
+| 2026-05-20 | **Android Workmanager Java** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-workmanager-java [WARN] *Content retired* |
 | 2026-05-20 | **Add Compose to a View-based app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-training-compose-add-compose-to-a-view-based-app |
 | 2026-05-20 | **AlloyDB Quick Setup Lab** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/easy-alloydb-setup |
 | 2026-05-20 | **Automatically Deploy Generative AI Go Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-go |
@@ -1692,16 +1724,16 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **AlloyDB Agentic RAG Application with MCP Toolbox** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/genai-db-retrieval-app |
 | 2026-05-20 | **ARCore Raw Depth** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/arcore-rawdepthapi |
 | 2026-05-20 | **Add push notifications to a web app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/push-notifications |
-| 2026-05-20 | **Android VTS v10.0 Codelab (2019 Version)** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-vts-2019 |
+| 2026-05-20 | **Android Vts 2019** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-vts-2019 [WARN] *Content retired* |
 | 2026-05-20 | **Access Google APIs from on-premises hosts using IPv6 addresses** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/ipv6-googleapis-on-prem |
 | 2026-05-20 | **Add keyboard, mouse, trackpad, and stylus support with Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/large-screens/add-keyboard-and-mouse-support-with-compose |
-| 2026-05-20 | **Android Testing Codelab** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-testing |
+| 2026-05-20 | **Android Testing** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-testing [WARN] *Content retired* |
 | 2026-05-20 | **Alerts: Log-Based Errors to Pub/Sub Topics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alert-errors-pubsub |
 | 2026-05-20 | **Accelerated data-driven development with MCP Toolbox for AlloyDB using Gemini CLI on Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/search-app-with-geminicli |
 | 2026-05-20 | **Battle Jamón Terms and Conditions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/battle-jamon-terms-and-conditions |
 | 2026-05-20 | **Accelerating Development with Gemini Code Assist** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/genai-for-dev-gca-dev-use-cases |
 | 2026-05-20 | **Agentverse - The Scholar's Grimoire - Building Knowledge Engines with RAG** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentverse-dataengineer/instructions |
-| 2026-05-20 | **Add Play Integrity to your Android application** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/add-play-integrity |
+| 2026-05-20 | **Add Play Integrity** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/add-play-integrity [WARN] *Content retired* |
 | 2026-05-20 | **Automatically Deploy Generative AI Svelte Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-svelte |
 | 2026-05-20 | **Bookshelf Analytics: Use Gemini to build SQL applications with BigQuery and Generative AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bookshelf-duetai-bq-sql |
 | 2026-05-20 | **Add Firebase Phone Number Verification to your Android app** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/firebase-pnv-android |
@@ -1710,8 +1742,8 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **Adding an AdMob app open ad to a Unity app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-appopen-unity |
 | 2026-05-20 | **Automated Classification of Data Uploaded to Cloud Storage with the DLP API and Cloud Functions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-storage-dlp-functions |
 | 2026-05-20 | **Advanced WorkManager and Testing** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-verify-background-work |
-| 2026-05-20 | **Add Nearby Messages to your app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-nearby-messages |
-| 2026-05-20 | **Add Rewarded Video Ads to your Android App** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/admob-rewarded-video-android |
+| 2026-05-20 | **Android Nearby Messages** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-nearby-messages [WARN] *Content retired* |
+| 2026-05-20 | **Admob Rewarded Video Android** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/admob-rewarded-video-android [WARN] *Content retired* |
 | 2026-05-20 | **Add Firestore Vector Search to your mobile apps with Firebase Extensions** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/firestore-vectorsearch-ios |
 | 2026-05-20 | **Add images to your Android app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-add-images |
 | 2026-05-20 | **Add pre-order offers for one-time products** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/play-billing-create-preorder-offers |
@@ -1726,7 +1758,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **Automatically Deploy Generative AI Next.js Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-nextjs |
 | 2026-05-20 | **AdMob+Firebase 102 Unity: Fine-tune the app behavior without an app update** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-102-unity |
 | 2026-05-20 | **Agentverse - The Shadowblade's Codex - Vibecoding with Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentverse-developer/instructions |
-| 2026-05-20 | **Advanced activity embedding** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/large-screens/advanced-activity-embedding |
+| 2026-05-20 | **Advanced Activity Embedding** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/large-screens/advanced-activity-embedding [WARN] *Content retired* |
 | 2026-05-20 | **Accessing multi-regional MongoDB Atlas with Private Service Connect** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/psc-mongo-globalaccess |
 | 2026-05-20 | **Author LookML with Agentic Coding Tools** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/looker-agentic-lookml |
 | 2026-05-20 | **Adding Google Maps to a Flutter app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/google-maps-in-flutter |
@@ -1739,7 +1771,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **Artifact Registry Deep Dive** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/artifact-registry-deepdive |
 | 2026-05-20 | **Automatically Deploy Generative AI Python Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-python |
 | 2026-05-20 | **Basic layouts in Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-layouts |
-| 2026-05-20 | **Before you begin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-before-you-begin |
+| 2026-05-20 | **Basic Android Compose Training Before You Begin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-before-you-begin [WARN] *Content retired* |
 | 2026-05-20 | **Automatically Deploy Generative AI Go with Genkit Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/genkit-go |
 | 2026-05-20 | **Advanced WorkManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-adv-workmanager |
 | 2026-05-20 | **Adding a Home Screen widget to your Flutter App** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/flutter-home-screen-widgets |
@@ -1747,7 +1779,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **Agents at Scale: Multi-Agent Architecture with A2A Protocol on Agent Runtime and ADK Integration** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-a2a-agent-runtime |
 | 2026-05-20 | **Accelerated Mobile Pages Advanced Concepts** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/accelerated-mobile-pages-advanced |
 | 2026-05-20 | **Add a scrollable list** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-training-add-scrollable-list |
-| 2026-05-20 | **Android fundamentals 02.2: Activity lifecycle and state** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-fundamentals-02-2-activity-lifecycle-and-state |
+| 2026-05-20 | **Android Fundamentals 02 2 Activity Lifecycle And State** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-fundamentals-02-2-activity-lifecycle-and-state [WARN] *Content retired* |
 | 2026-05-20 | **Apps Script: Vibe-code a Gmail add-on with Gemini CLI and MCP servers** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/apps-script-vibe-code-gmail-add-on-gemini-cli-mcp-servers |
 | 2026-05-20 | **Automatically Deploy Generative AI Java Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-java |
 | 2026-05-20 | **AdMob+Firebase 102 Android: Fine-tune the app behavior without an app update** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-102-android |
@@ -1763,6 +1795,7 @@ This document represents a unified, verifiable list of all 1788 records.
 | 2026-05-20 | **Add repository and Manual DI** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-add-repository |
 | 2026-05-20 | **Automatically Deploy Generative AI Node.js Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-nodejs |
 | 2026-05-20 | **Accelerating analytical queries with columnar engine in AlloyDB Omni.** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-omni-columnar |
+| 2026-05-20 | **Basic Android Compose Training Add Scrollable List** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-add-scrollable-list |
 | 2026-05-20 | **Background Work with WorkManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-workmanager |
 | 2026-05-20 | **App Onboarding** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/app-onboarding |
 | 2026-05-20 | **Battle Peach - A Microservices Battle Ground** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/battle-peach |

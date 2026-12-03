@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 19 of 38
+chunk_part: 19 of 39
 date_range: 2026-06-05 to 2026-06-06
 total_entries: 50
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-19.md
@@ -15,10 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-06 | **Introduction to Coroutines in Kotlin Playground** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-coroutines-kotlin-playground |
-| 2026-06-06 | **Change the app icon** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-training-change-app-icon |
-| 2026-06-06 | **Practice: Build Amphibians app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-amphibians-app |
-| 2026-06-06 | **Build a scrollable list** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/android-basics-compose-unit-3-pathway-2/android-basics-compose-unit-3-pathway-2 |
 | 2026-06-06 | **Project: Create a My City app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-my-city |
 | 2026-06-06 | **Practice: Add a ViewModel to Dessert Clicker** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-viewmodel |
 | 2026-06-06 | **Basic Android Kotlin Compose Install Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-install-android-studio [WARN] *Content retired* |
@@ -30,7 +26,7 @@ artifacts: complete, index
 | 2026-06-06 | **Use function types and lambda expressions in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-function-types-and-lambda |
 | 2026-06-06 | **Generics, objects, and extensions** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-generics |
 | 2026-06-06 | **Use the debugger in Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-intro-debugger |
-| 2026-06-06 | **Using Classes and Objects in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.1 |
+| 2026-06-06 | **Android Development Kotlin 3.1** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.1 [WARN] *Content retired* |
 | 2026-06-06 | **Your first program in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-first-program |
 | 2026-06-06 | **Stages of the Activity lifecycle** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-activity-lifecycle |
 | 2026-06-06 | **Practice: Water Me! app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-water-me-app |
@@ -40,12 +36,12 @@ artifacts: complete, index
 | 2026-06-06 | **Adaptive layouts** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/android-basics-compose-unit-4-pathway-3/android-basics-compose-unit-4-pathway-3 |
 | 2026-06-06 | **Set up Android Studio** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/android-basics-compose-unit-1-pathway-2/android-basics-compose-unit-1-pathway-2 |
 | 2026-06-06 | **Practical performance problem solving in Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-performance |
-| 2026-06-06 | **Pairs/triples, collections, constants, and writing extension functions** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.2 |
+| 2026-06-06 | **Android Development Kotlin 3.2** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-3.2 [WARN] *Content retired* |
 | 2026-06-06 | **Practice: Click behavior** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-button-click-practice-problem |
 | 2026-06-06 | **Build an app with an adaptive layout** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-adaptive-content-for-large-screens |
 | 2026-06-06 | **Project: Create a Flight Search app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-flight-search |
 | 2026-06-06 | **Form factors** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/quizzes/jetpack-compose-for-android-developers-5/jetpack-compose-for-android-developers-5 |
-| 2026-06-06 | **Kotlin basics** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.2 |
+| 2026-06-06 | **Android Development Kotlin 1.2** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.2 [WARN] *Content retired* |
 | 2026-06-06 | **Practice: Add navigation** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-practice-navigation |
 | 2026-06-06 | **Practice: Kotlin Fundamentals** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-kotlin-fundamentals-practice-problems |
 | 2026-06-06 | **Create and use variables in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-variables |
@@ -65,6 +61,10 @@ artifacts: complete, index
 | 2026-06-05 | **Android Basics Compose Unit 5 Pathway 1** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 5 pathway 1). |
 | 2026-06-05 | **Accelerated Machine Learning With Google Cloud And Nvidia** | Official Google Developer platform achievement (Learning Pathway: accelerated machine learning with google cloud and nvidia). |
 | 2026-06-05 | **Learn Html** | Official Google Developer platform achievement (Learning Pathway: learn html). |
+| 2026-06-05 | **Get Started Object Detection** | Official Google Developer platform achievement (Learning Pathway: get started object detection). |
+| 2026-06-05 | **Jetpack Compose For Android Developers 3** | Official Google Developer platform achievement (Learning Pathway: jetpack compose for android developers 3). |
+| 2026-06-05 | **Speed Up Data Analytics Gpus** | Official Google Developer platform achievement (Learning Pathway: speed up data analytics GPUs). |
+| 2026-06-05 | **Firebase Continuous Integration** | Official Google Developer platform achievement (Learning Pathway: firebase continuous integration). |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-18.md](./google-developer-2026-06-part-18.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-20.md](./google-developer-2026-06-part-20.md)

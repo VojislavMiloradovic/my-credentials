@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 18 of 38
+chunk_part: 18 of 39
 date_range: 2026-06-05 to 2026-06-05
 total_entries: 68
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-18.md
@@ -15,10 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Get Started Object Detection** | Official Google Developer platform achievement (Learning Pathway: get started object detection). |
-| 2026-06-05 | **Jetpack Compose For Android Developers 3** | Official Google Developer platform achievement (Learning Pathway: jetpack compose for android developers 3). |
-| 2026-06-05 | **Speed Up Data Analytics Gpus** | Official Google Developer platform achievement (Learning Pathway: speed up data analytics GPUs). |
-| 2026-06-05 | **Firebase Continuous Integration** | Official Google Developer platform achievement (Learning Pathway: firebase continuous integration). |
 | 2026-06-05 | **Android Development With Kotlin 13** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 13). |
 | 2026-06-05 | **Data Cards Playbook** | Official Google Developer platform achievement (Learning Pathway: data cards playbook). |
 | 2026-06-05 | **Android Development With Kotlin 10** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 10). |
@@ -83,6 +79,10 @@ artifacts: complete, index
 | 2026-06-05 | **Learn Testing** | Official Google Developer platform achievement (Learning Pathway: learn testing). |
 | 2026-06-05 | **Improve User Experience** | Official Google Developer platform achievement (Learning Pathway: improve user experience). |
 | 2026-06-05 | **Material Design Web** | Official Google Developer platform achievement (Learning Pathway: material design web). |
+| 2026-06-05 | **Get Started Text Classification Web** | Official Google Developer platform achievement (Learning Pathway: get started text classification web). |
+| 2026-06-05 | **Add Firebase To Flutter** | Official Google Developer platform achievement (Learning Pathway: add_firebase_to_flutter). |
+| 2026-06-05 | **Llm On Android** | Official Google Developer platform achievement (Learning Pathway: llm on android). |
+| 2026-06-05 | **Fugu Apis** | Official Google Developer platform achievement (Learning Pathway: fugu apis). |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-17.md](./google-developer-2026-06-part-17.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-19.md](./google-developer-2026-06-part-19.md)

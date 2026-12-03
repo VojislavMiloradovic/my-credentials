@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 2 of 38
+chunk_part: 2 of 39
 date_range: 2026-05-20 to 2026-05-20
-total_entries: 47
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-02.md
 layer: L2_published
 transform: unknown
@@ -15,14 +15,12 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-20 | **Add Firebase Phone Number Verification to your Android app** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/firebase-pnv-android |
-| 2026-05-20 | **Apache Spark and Jupyter Notebooks on Managed Service for Apache Spark** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/spark-jupyter-dataproc |
 | 2026-05-20 | **Adaptive apps** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/codelab-adaptive-apps |
 | 2026-05-20 | **Adding an AdMob app open ad to a Unity app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-appopen-unity |
 | 2026-05-20 | **Automated Classification of Data Uploaded to Cloud Storage with the DLP API and Cloud Functions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-storage-dlp-functions |
 | 2026-05-20 | **Advanced WorkManager and Testing** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-verify-background-work |
-| 2026-05-20 | **Add Nearby Messages to your app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-nearby-messages |
-| 2026-05-20 | **Add Rewarded Video Ads to your Android App** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/admob-rewarded-video-android |
+| 2026-05-20 | **Android Nearby Messages** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-nearby-messages [WARN] *Content retired* |
+| 2026-05-20 | **Admob Rewarded Video Android** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/admob-rewarded-video-android [WARN] *Content retired* |
 | 2026-05-20 | **Add Firestore Vector Search to your mobile apps with Firebase Extensions** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/firestore-vectorsearch-ios |
 | 2026-05-20 | **Add images to your Android app** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-add-images |
 | 2026-05-20 | **Add pre-order offers for one-time products** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/play-billing-create-preorder-offers |
@@ -37,7 +35,7 @@ artifacts: complete, index
 | 2026-05-20 | **Automatically Deploy Generative AI Next.js Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-nextjs |
 | 2026-05-20 | **AdMob+Firebase 102 Unity: Fine-tune the app behavior without an app update** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-102-unity |
 | 2026-05-20 | **Agentverse - The Shadowblade's Codex - Vibecoding with Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentverse-developer/instructions |
-| 2026-05-20 | **Advanced activity embedding** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/large-screens/advanced-activity-embedding |
+| 2026-05-20 | **Advanced Activity Embedding** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/large-screens/advanced-activity-embedding [WARN] *Content retired* |
 | 2026-05-20 | **Accessing multi-regional MongoDB Atlas with Private Service Connect** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/psc-mongo-globalaccess |
 | 2026-05-20 | **Author LookML with Agentic Coding Tools** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/looker-agentic-lookml |
 | 2026-05-20 | **Adding Google Maps to a Flutter app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/google-maps-in-flutter |
@@ -50,7 +48,7 @@ artifacts: complete, index
 | 2026-05-20 | **Artifact Registry Deep Dive** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/artifact-registry-deepdive |
 | 2026-05-20 | **Automatically Deploy Generative AI Python Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-python |
 | 2026-05-20 | **Basic layouts in Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-layouts |
-| 2026-05-20 | **Before you begin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-before-you-begin |
+| 2026-05-20 | **Basic Android Compose Training Before You Begin** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-before-you-begin [WARN] *Content retired* |
 | 2026-05-20 | **Automatically Deploy Generative AI Go with Genkit Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/genkit-go |
 | 2026-05-20 | **Advanced WorkManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-adv-workmanager |
 | 2026-05-20 | **Adding a Home Screen widget to your Flutter App** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/flutter-home-screen-widgets |
@@ -58,10 +56,11 @@ artifacts: complete, index
 | 2026-05-20 | **Agents at Scale: Multi-Agent Architecture with A2A Protocol on Agent Runtime and ADK Integration** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-a2a-agent-runtime |
 | 2026-05-20 | **Accelerated Mobile Pages Advanced Concepts** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/accelerated-mobile-pages-advanced |
 | 2026-05-20 | **Add a scrollable list** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-training-add-scrollable-list |
-| 2026-05-20 | **Android fundamentals 02.2: Activity lifecycle and state** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-fundamentals-02-2-activity-lifecycle-and-state |
+| 2026-05-20 | **Android Fundamentals 02 2 Activity Lifecycle And State** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-fundamentals-02-2-activity-lifecycle-and-state [WARN] *Content retired* |
 | 2026-05-20 | **Apps Script: Vibe-code a Gmail add-on with Gemini CLI and MCP servers** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/apps-script-vibe-code-gmail-add-on-gemini-cli-mcp-servers |
 | 2026-05-20 | **Automatically Deploy Generative AI Java Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-java |
 | 2026-05-20 | **AdMob+Firebase 102 Android: Fine-tune the app behavior without an app update** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-102-android |
+| 2026-05-20 | **AdMob+Firebase 101 Android: Setup & Analytics Basics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-101-android |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-01.md](./google-developer-2026-05-part-01.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-03.md](./google-developer-2026-05-part-03.md)

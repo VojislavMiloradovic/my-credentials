@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 4 of 38
+chunk_part: 4 of 39
 date_range: 2026-05-20 to 2026-05-21
 total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-04.md
@@ -15,8 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-21 | **🪐 Build & Ship an AI App with Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/coding-jam/instructions |
-| 2026-05-21 | **Building a Governed Iceberg Lakehouse with Google Cloud Lakehouse and Knowledge Catalog** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/governed-lakehouse-compute-delegation |
 | 2026-05-21 | **Build a Multi-agent App with MCP Toolbox for AlloyDB & ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/multi-agent-app-toolbox-adk |
 | 2026-05-21 | **Build Autonomous Developer Pipelines using agents.md and skills.md in Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/autonomous-ai-developer-pipelines-antigravity |
 | 2026-05-21 | **Securing cross-cloud agentic enterprise deployments** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/aiinfra-learning-pod/screen1-securing-cross-cloud-agentic |
@@ -59,8 +57,10 @@ artifacts: complete, index
 | 2026-05-21 | **Stateful Data Science Agent on Agent Runtime** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/adk-deploy-scale |
 | 2026-05-21 | **Platform Engineering AI with GKE and Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/platform-engineering-ai-tools |
 | 2026-05-20 | **Add Sign in with Google to an iOS app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/sign-in-with-google-ios |
-| 2026-05-20 | **Approximate location** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/approximate-location |
+| 2026-05-20 | **Approximate Location** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/approximate-location [WARN] *Content retired* |
 | 2026-05-20 | **Agents CLI in Agent Platform: From Development to Production** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agents-cli-agent-platform/agents-cli-agent-platform |
+| 2026-05-20 | **Activity Recognition Transition** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/activity-recognition-transition [WARN] *Content retired* |
+| 2026-05-20 | **Anthos Service Mesh Workshop: Lab Guide - Japanese** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/anthos-service-mesh-workshop-jp |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-03.md](./google-developer-2026-05-part-03.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-05.md](./google-developer-2026-05-part-05.md)

@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 9 of 38
+chunk_part: 9 of 39
 date_range: 2026-05-24 to 2026-05-26
-total_entries: 46
+total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-09.md
 layer: L2_published
 transform: unknown
@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-26 | **Create Spark ML models with Managed Service for Apache Spark** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dataproc-spark-ml |
 | 2026-05-26 | **Connecting to Private CloudSQL from Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/connecting-to-private-cloudsql-from-cloud-run |
 | 2026-05-26 | **Build a Story Component with lit-element** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/lit-story-viewer |
 | 2026-05-26 | **Introduction to Gemini 2.5 Pro on Google Cloud** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/intro-gemini-25-pro-colab |
@@ -24,6 +23,7 @@ artifacts: complete, index
 | 2026-05-26 | **Legal Eagles in the Cloud: Hacking the Court System (Legally) with Google** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/legal-eagle-rag/instructions |
 | 2026-05-26 | **Looker PSC Southbound SSH Internet NEG** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-internet-neg-ssh |
 | 2026-05-26 | **Recognize text and facial features ML Kit: iOS** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mlkit-ios |
+| 2026-05-26 | **MDC-104 Android: Material Advanced Components (Kotlin)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-104-kotlin |
 | 2026-05-26 | **Lab: NCC Site to Site with flexiWAN SD-WAN Appliance** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/ncc-3pnva-site-to-site |
 | 2026-05-26 | **Chat With Your Data using BigQuery Agents & Antigravity IDE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-agents-in-agy-and-bq |
 | 2026-05-26 | **Looker PSC Southbound access to Cloud SQL PSC** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-cloudsql |
@@ -61,6 +61,7 @@ artifacts: complete, index
 | 2026-05-24 | **How to create a Private Services Connect for CloudSQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/psc-cloud-sql |
 | 2026-05-24 | **Private Service Connect Interface Managed Services** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/psc-interface-mgd-service |
 | 2026-05-24 | **Serverless MEAN Stack Application on MongoDB Atlas and Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mean-cloudrun-app |
+| 2026-05-24 | **Deploy Multihost TPU vLLM Inferencing with Ray on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/aiinfra-learning-pod/screen2-advanced-inferencing-part-1 |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-08.md](./google-developer-2026-05-part-08.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-10.md](./google-developer-2026-05-part-10.md)

@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 5 of 38
+chunk_part: 5 of 39
 date_range: 2026-05-21 to 2026-05-21
-total_entries: 47
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-05.md
 layer: L2_published
 transform: unknown
@@ -15,9 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-21 | **Codelab - Building GraphRAG Agents with ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/neo4j-adk-graphrag-agents |
-| 2026-05-21 | **Hackathon Challenge Lab** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/hackathon-challenge-lab |
-| 2026-05-21 | **Deploy Apps quickly with Application Design Center** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/adc-apps |
 | 2026-05-21 | **Prompt Encryption SDK Codelab** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/prompt-encryption-sdk |
 | 2026-05-21 | **Optimize application costs with Gemini Cloud Assist** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/gemini-cloud-assist-cost-optimization |
 | 2026-05-21 | **Database as a Tool: Agentic RAG with ADK, MCP Toolbox, and Cloud SQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentic-rag-toolbox-cloudsql |
@@ -62,6 +59,8 @@ artifacts: complete, index
 | 2026-05-21 | **Build an Event-Driven Data Agent with BigQuery and ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bigquery-adk-event-driven-agents |
 | 2026-05-21 | **Build Customer 360 recommendation applications with BigQuery Graph** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/c360-bigquery-graph |
 | 2026-05-21 | **Learn Android XR Fundamentals: Part 1 - Spaces and Spatial Panels** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/xr-fundamentals-part-1 |
+| 2026-05-21 | **🪐 Build & Ship an AI App with Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/coding-jam/instructions |
+| 2026-05-21 | **Building a Governed Iceberg Lakehouse with Google Cloud Lakehouse and Knowledge Catalog** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/governed-lakehouse-compute-delegation |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-04.md](./google-developer-2026-05-part-04.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-06.md](./google-developer-2026-05-part-06.md)

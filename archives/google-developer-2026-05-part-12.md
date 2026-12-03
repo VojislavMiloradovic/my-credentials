@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 12 of 38
+chunk_part: 12 of 39
 date_range: 2026-05-27 to 2026-05-30
-total_entries: 48
+total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-12.md
 layer: L2_published
 transform: unknown
@@ -15,9 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-30 | **Your first WebGPU app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/your-first-webgpu-app |
-| 2026-05-30 | **Running custom model training on Vertex Pipelines** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-pipelines-custom-model |
-| 2026-05-30 | **Build a Smart Shopping Assistant with AlloyDB and Vertex AI Agent Builder - Part 2** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/smart-shop-agent-vertexai |
 | 2026-05-30 | **Vertex AI Workbench: Build an image classification model with transfer learning and the notebook executor** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex_notebook_executor |
 | 2026-05-30 | **Private Service Connect with automatic DNS configuration** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/psc-automatic-dns |
 | 2026-05-30 | **Prototype to Production: Getting predictions from custom trained models** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-p2p-predictions |
@@ -63,6 +60,8 @@ artifacts: complete, index
 | 2026-05-27 | **How to use Baseline in your project** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/use-baseline-in-your-project |
 | 2026-05-27 | **Looker PSC Southbound HTTPS Internet NEG Gitlab Self-Managed** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-internet-neg-https-gitlab-on-prem |
 | 2026-05-27 | **Learn how to invoke authenticated Cloud Functions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/how-to-invoke-authenticated-cloud-function |
+| 2026-05-27 | **Use Pulumi on Google Cloud with YAML** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/use-pulumi-on-google-cloud-yaml |
+| 2026-05-27 | **Create a video scene-by-scene image description service using Cloud Run, Video Intelligence API, and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-create-cloud-run-service-for-describing-scenes-in-a-video |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-11.md](./google-developer-2026-05-part-11.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-13.md](./google-developer-2026-06-part-13.md)

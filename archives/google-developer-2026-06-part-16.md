@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 16 of 38
+chunk_part: 16 of 39
 date_range: 2026-06-05 to 2026-06-05
-total_entries: 57
+total_entries: 56
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-16.md
 layer: L2_published
 transform: unknown
@@ -15,10 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Ai Gemini Getting Started Web** | Official Google Developer platform achievement (Learning Pathway: ai gemini getting started web). |
-| 2026-06-05 | **Ai Gemini Images** | Official Google Developer platform achievement (Learning Pathway: ai gemini images). |
-| 2026-06-05 | **Android Development With Kotlin 3** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 3). |
-| 2026-06-05 | **Android 11 Week 3** | Official Google Developer platform achievement (Learning Pathway: android 11 week 3). |
 | 2026-06-05 | **Android Basics Compose Unit 1 Pathway 2** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 1 pathway 2). |
 | 2026-06-05 | **Get To Know Cloud Firestore** | Official Google Developer platform achievement (Learning Pathway: get_to_know_cloud_firestore). |
 | 2026-06-05 | **Get Started Gmp Ios** | Official Google Developer platform achievement (Learning Pathway: get_started_gmp_ios). |
@@ -72,6 +68,9 @@ artifacts: complete, index
 | 2026-06-05 | **Module 1: Ask** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/data-cards-ask |
 | 2026-06-05 | **Create your first Tile in Wear OS** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/wear-tiles |
 | 2026-06-05 | **Create a custom text-classification model with TensorFlow Lite Model Maker** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/classify-text-update-tensorflow-serving |
+| 2026-06-05 | **Follow Material Design guidelines for Android apps in Java** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/mdc-java |
+| 2026-06-05 | **Module 3: Answer** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/data-cards-answer |
+| 2026-06-05 | **Create an iOS app to predict values** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/regression-tensorflow-serving |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-15.md](./google-developer-2026-06-part-15.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-17.md](./google-developer-2026-06-part-17.md)

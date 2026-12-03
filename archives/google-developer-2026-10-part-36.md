@@ -1,7 +1,7 @@
 ---
 archive_platform: google-developer
-chunk_part: 36 of 38
-date_range: 2026-09-29 to 2026-10-21
+chunk_part: 36 of 39
+date_range: 2026-09-29 to 2026-10-17
 total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-10-part-36.md
 layer: L2_published
@@ -15,14 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-10-21 | **Build a Matter virtual device** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/matter-device-virtual |
-| 2026-10-21 | **Long-Running Agents with ADK 2 — triggers, resumable runs, workflows and a human in the loop** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/long-running-agents/instructions |
-| 2026-10-21 | **Agent Harness with the Google Cloud Developer Plugin and Workflow Skills: Migrating a Vibe-Coded App** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agent-harness-developer-plugin |
-| 2026-10-21 | **Building Intra-VPC IPv6-to-IPv4 Connectivity with Private NAT64 and DNS64** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/private-nat64 |
-| 2026-10-21 | **Build a Matter device** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/matter-device |
-| 2026-10-21 | **Simulating a Thread network using OpenThread in Docker** | Verified Google Developer learning activity. URL: https://openthread.io/codelabs/openthread-simulation |
-| 2026-10-21 | **Advanced AI with Gemma 4 and AlloyDB Omni for Regulated Industries** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemma-4-alloydb-omni |
-| 2026-10-17 | **Build an AI agent with Google ADK and MCP to interact with Looker** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-mcp-adk-codelab |
 | 2026-10-17 | **Progressive Web Apps: Working with Workbox** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa2-working_with_workbox |
 | 2026-10-17 | **How to Deploy Autonomous Agents with the Claude Agent SDK on Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/deploy-claude-agents-cloud-run |
 | 2026-10-17 | **Progressive Web Apps: Service Worker Includes** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa7-service_worker_includes |
@@ -62,6 +54,14 @@ artifacts: complete, index
 | 2026-09-29 | **Gemini Enterprise with Agent Gateway egress to private custom MCP server using Agent Registry** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agw-ge-custom-mcp-egress-vpc-registry |
 | 2026-09-29 | **Using TypeSafe AI's Jev model with AlloyDB AI Functions for High-Speed AI Queries** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-ai-jev |
 | 2026-09-29 | **Enhancing e-commerce checkout with browser AI capabilities** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/enhancing-ecommerce-web-ai |
+| 2026-09-29 | **Fe Track Planner Mcp Toolbox Adk** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/en/fe-track-planner-mcp-toolbox-adk [WARN] *Content retired* |
+| 2026-09-29 | **Your First Course on Google Cloud 2026** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-foundation-one |
+| 2026-09-29 | **Architecting Long-Term Agent Memory with BigQuery and ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-agent-long-term-memory-bigquery |
+| 2026-09-29 | **Architecting an Autonomous Software Factory: End-to-End Agentic Delivery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/software-factory-end-to-end |
+| 2026-09-29 | **Build a Multimodal Durian Sommelier with ADK and Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/durian-sommelier-multi-agent-adk |
+| 2026-09-29 | **Remote Attestation and Secure Key Release on Intel TDX Confidential VMs** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/confidential-vm-tdx |
+| 2026-09-29 | **Real-time Accelerated Image Segmentation on Android with LiteRT** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/litert-image-segmentation-android |
+| 2026-09-29 | **Build an Agentic Pitch Generator: Orchestration, Evaluation, and Analytics with Google Cloud** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bwg-agentic-masterclass |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-09-part-35.md](./google-developer-2026-09-part-35.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-11-part-37.md](./google-developer-2026-11-part-37.md)

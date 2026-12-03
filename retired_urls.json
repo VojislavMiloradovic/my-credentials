@@ -1381,6 +1381,246 @@
       "reason": "Auto-retired: removed from source data on 2026-11-26",
       "retired_at": "2026-11-26",
       "title": "Run your first app on the Android Emulator"
+    },
+    {
+      "id": "(Deprecated) Android Paging Advanced codelab",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-paging",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Android Paging Advanced codelab"
+    },
+    {
+      "id": "(Deprecated) Build an app that runs on a work profile",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/work-profile-apps",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Build an app that runs on a work profile"
+    },
+    {
+      "id": "(Deprecated) Converting to Kotlin",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/java-to-kotlin",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Converting to Kotlin"
+    },
+    {
+      "id": "(Deprecated) Login with Biometrics on Android",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/biometric-login",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Login with Biometrics on Android"
+    },
+    {
+      "id": "(Deprecated) People: Conversations and Bubbles",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-people",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) People: Conversations and Bubbles"
+    },
+    {
+      "id": "(Deprecated) Use Kotlin Coroutines in your Android App",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/kotlin-coroutines",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Use Kotlin Coroutines in your Android App"
+    },
+    {
+      "id": "(Deprecated) Using Hilt in your Android app",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-hilt",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "(Deprecated) Using Hilt in your Android app"
+    },
+    {
+      "id": "Activity Recognition Transition API Codelab",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/activity-recognition-transition",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Activity Recognition Transition API Codelab"
+    },
+    {
+      "id": "Add Nearby Messages to your app",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-nearby-messages",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Add Nearby Messages to your app"
+    },
+    {
+      "id": "Add Play Integrity to your Android application",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/add-play-integrity",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Add Play Integrity to your Android application"
+    },
+    {
+      "id": "Add Rewarded Video Ads to your Android App",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/admob-rewarded-video-android",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Add Rewarded Video Ads to your Android App"
+    },
+    {
+      "id": "Advanced activity embedding",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/large-screens/advanced-activity-embedding",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Advanced activity embedding"
+    },
+    {
+      "id": "Android Testing Codelab",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-testing",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Android Testing Codelab"
+    },
+    {
+      "id": "Android VTS v10.0 Codelab (2019 Version)",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-vts-2019",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Android VTS v10.0 Codelab (2019 Version)"
+    },
+    {
+      "id": "Android fundamentals 02.2: Activity lifecycle and state",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-fundamentals-02-2-activity-lifecycle-and-state",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Android fundamentals 02.2: Activity lifecycle and state"
+    },
+    {
+      "id": "Approximate location",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/approximate-location",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Approximate location"
+    },
+    {
+      "id": "Background Work with WorkManager - Java",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-workmanager-java",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Background Work with WorkManager - Java"
+    },
+    {
+      "id": "Before you begin",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/basic-android-compose-training-before-you-begin",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Before you begin"
+    },
+    {
+      "id": "Building a Kotlin extensions library",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/building-kotlin-extensions-library",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Building a Kotlin extensions library"
+    },
+    {
+      "id": "Create haikus about Google products with the PaLM API and Flutter",
+      "match_type": "url",
+      "url": "https://codelabs.developers.google.com/haiku-generator",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Create haikus about Google products with the PaLM API and Flutter"
+    },
+    {
+      "id": "Drag and Drop in Compose",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/codelab-dnd-compose",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Drag and Drop in Compose"
+    },
+    {
+      "id": "Functions",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-development-kotlin-2.1",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Functions"
+    },
+    {
+      "id": "Install Android 11 GSI for App Testing",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/using-android-q-gsi",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Install Android 11 GSI for App Testing"
+    },
+    {
+      "id": "Kotlin basics",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-development-kotlin-1.2",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Kotlin basics"
+    },
+    {
+      "id": "Lesson 1.1 - Get started",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-development-kotlin-1.1",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Lesson 1.1 - Get started"
+    },
+    {
+      "id": "Migrate existing apps to Room KMP",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/kmp-migrate-room",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Migrate existing apps to Room KMP"
+    },
+    {
+      "id": "Pairs/triples, collections, constants, and writing extension functions",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-development-kotlin-3.2",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Pairs/triples, collections, constants, and writing extension functions"
+    },
+    {
+      "id": "Raise engagement on Android TV by integrating with the Play Next row",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/tv-watch-next",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Raise engagement on Android TV by integrating with the Play Next row"
+    },
+    {
+      "id": "Using Classes and Objects in Kotlin",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-development-kotlin-3.1",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Using Classes and Objects in Kotlin"
+    },
+    {
+      "id": "Working with Preferences DataStore",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-preferences-datastore",
+      "reason": "Auto-retired: removed from source data on 2026-12-03",
+      "retired_at": "2026-12-03",
+      "title": "Working with Preferences DataStore"
     }
   ],
   "test-platform": [

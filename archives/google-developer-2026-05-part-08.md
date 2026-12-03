@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 8 of 38
+chunk_part: 8 of 39
 date_range: 2026-05-24 to 2026-05-24
-total_entries: 47
+total_entries: 48
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-08.md
 layer: L2_published
 transform: unknown
@@ -15,12 +15,11 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-24 | **Deploy Multihost TPU vLLM Inferencing with Ray on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/aiinfra-learning-pod/screen2-advanced-inferencing-part-1 |
 | 2026-05-24 | **Migrating to Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-migration |
 | 2026-05-24 | **Managed Service for Apache Spark** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dataproc-serverless |
 | 2026-05-24 | **How to Host a single-turn ADK Agent on a Cloud Run worker pool** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/host-adk-agent-worker-pool-single-turn |
 | 2026-05-24 | **Getting Stylish with Gemini Code Assist** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/stylish-with-duet |
-| 2026-05-24 | **Drag and Drop in Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/codelab-dnd-compose |
+| 2026-05-24 | **Codelab Dnd Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/codelab-dnd-compose [WARN] *Content retired* |
 | 2026-05-24 | **Hello Cloud Run with Python (Gradio)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-hello-gradio |
 | 2026-05-24 | **Codelab - Managing Kubernetes with kubectl-ai, an AI powered Kubernetes Assistant** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/kubernetes-with-kubectl-ai |
 | 2026-05-24 | **Recognize Flowers with TensorFlow Lite on Android** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/recognize-flowers-with-tensorflow-on-android |
@@ -62,6 +61,8 @@ artifacts: complete, index
 | 2026-05-24 | **Simple Animation with Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-woof-animation |
 | 2026-05-24 | **Microservice Rainbow Rumpus** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/rainbowrumpus |
 | 2026-05-24 | **Build and test a parked app for Android Automotive OS** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/build-a-parked-app |
+| 2026-05-24 | **State in Jetpack Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/jetpack-compose-state |
+| 2026-05-24 | **Gating Deployments with Binary Auth** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gating-deployments-with-binary-auth |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-07.md](./google-developer-2026-05-part-07.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-09.md](./google-developer-2026-05-part-09.md)

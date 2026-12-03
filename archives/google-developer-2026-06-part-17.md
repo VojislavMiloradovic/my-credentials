@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 17 of 38
+chunk_part: 17 of 39
 date_range: 2026-06-05 to 2026-06-05
 total_entries: 67
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-17.md
@@ -15,10 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Get Started Text Classification Web** | Official Google Developer platform achievement (Learning Pathway: get started text classification web). |
-| 2026-06-05 | **Add Firebase To Flutter** | Official Google Developer platform achievement (Learning Pathway: add_firebase_to_flutter). |
-| 2026-06-05 | **Llm On Android** | Official Google Developer platform achievement (Learning Pathway: llm on android). |
-| 2026-06-05 | **Fugu Apis** | Official Google Developer platform achievement (Learning Pathway: fugu apis). |
 | 2026-06-05 | **Get Started Mobile Text Classification** | Official Google Developer platform achievement (Learning Pathway: get started mobile text classification). |
 | 2026-06-05 | **Android Basics Compose Unit 6 Pathway 2** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 6 pathway 2). |
 | 2026-06-05 | **Data Visualization On Maps** | Official Google Developer platform achievement (Learning Pathway: data visualization on maps). |
@@ -82,6 +78,10 @@ artifacts: complete, index
 | 2026-06-05 | **Web Apps With Firebase** | Official Google Developer platform achievement (Learning Pathway: web apps with firebase). |
 | 2026-06-05 | **Get Started Image Product Search** | Official Google Developer platform achievement (Learning Pathway: get started image product search). |
 | 2026-06-05 | **Android 11 Week 1** | Official Google Developer platform achievement (Learning Pathway: android 11 week 1). |
+| 2026-06-05 | **Ai Gemini Getting Started Web** | Official Google Developer platform achievement (Learning Pathway: ai gemini getting started web). |
+| 2026-06-05 | **Ai Gemini Images** | Official Google Developer platform achievement (Learning Pathway: ai gemini images). |
+| 2026-06-05 | **Android Development With Kotlin 3** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 3). |
+| 2026-06-05 | **Android 11 Week 3** | Official Google Developer platform achievement (Learning Pathway: android 11 week 3). |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-16.md](./google-developer-2026-06-part-16.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-18.md](./google-developer-2026-06-part-18.md)

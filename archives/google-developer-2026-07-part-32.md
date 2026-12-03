@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 32 of 38
-date_range: 2026-06-29 to 2026-07-07
-total_entries: 47
+chunk_part: 32 of 39
+date_range: 2026-06-29 to 2026-07-02
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-07-part-32.md
 layer: L2_published
 transform: unknown
@@ -15,14 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-07-07 | **Protect your app from abuse with App Check** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/firebase/learn/pathways/firebase-app-check |
-| 2026-07-07 | **Basics of Kotlin Multiplatform** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/kotlin-multiplatform |
-| 2026-07-07 | **Agent Gateway egress from Agent Runtime to external MCP** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agw-cuj-arun-egress-emcp |
-| 2026-07-07 | **Use MFA, blocking functions, and cross-service Security Rules** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/firebase-mfa-security-rules |
-| 2026-07-07 | **Getting Started with Antigravity IDE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/getting-started-agy-ide |
-| 2026-07-07 | **Get started with Google Maps Platform for iOS** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/get-started-maps-ios |
-| 2026-07-03 | **Google Cloud MCP for AlloyDB for AI Agents** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-ai-mcp |
-| 2026-07-03 | **Vibe Coding with AlloyDB: From 0 to Prod with Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/vibe-coding-postgres-mcp |
 | 2026-07-02 | **Get to know Cloud Firestore** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-firestore/cloud-firestore |
 | 2026-07-02 | **Build with Google Maps Platform and AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/build-with-google-maps-platform-and-ai |
 | 2026-07-02 | **Build web apps backed by Cloud Firestore** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/firebase/learn/pathways/firebase-firestore |
@@ -51,7 +43,7 @@ artifacts: complete, index
 | 2026-06-30 | **Adapt for different screen sizes** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-3 |
 | 2026-06-30 | **Introduction to programming in Kotlin** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-1 |
 | 2026-06-30 | **Add a button to an app** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-2-pathway-2 |
-| 2026-06-30 | **Lesson 1.1 - Get started** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.1 |
+| 2026-06-30 | **Android Development Kotlin 1.1** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-development-kotlin-1.1 [WARN] *Content retired* |
 | 2026-06-30 | **Get started with comment-spam detection** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/get-started-text-classification-web |
 | 2026-06-30 | **How to do local testing of an ADK agent that writes to a Google Sheet before deploying to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/local-testing-cloud-run-google-sheets-adk-agent |
 | 2026-06-30 | **Build apps with Android Enterprise** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-enterprise-build-apps |
@@ -62,6 +54,13 @@ artifacts: complete, index
 | 2026-06-29 | **Android Views and Compose in Views** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-8-pathway-1 |
 | 2026-06-29 | **Fundamentals of Apps Script with Google Sheets #5: Chart and Present Data in Slides** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/apps-script-fundamentals-5 |
 | 2026-06-29 | **Implement Material Design in web apps** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/mdc-web |
+| 2026-06-29 | **Engage your web app's users with push notifications** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/pwa-push-notifications |
+| 2026-06-29 | **Wear OS** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/wear |
+| 2026-06-29 | **Boost your web apps with Fugu APIs** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/fugu-apis |
+| 2026-06-29 | **Go further with object detection** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/go-further-object-detection/go-further-object-detection |
+| 2026-06-29 | **Views in Compose** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/android-basics-compose-unit-8-pathway-2 |
+| 2026-06-29 | **Get started with image classification in web apps** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/tensorflow-serving/image-classification-in-web-apps |
+| 2026-06-29 | **Go further with product image search** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/going-further-image-product-search |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-31.md](./google-developer-2026-06-part-31.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-08-part-33.md](./google-developer-2026-08-part-33.md)

@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 1 of 38
+chunk_part: 1 of 39
 date_range: 2026-05-16 to 2026-05-20
 total_entries: 49
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-01.md
@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-20 | **AdMob+Firebase 101 Android: Setup & Analytics Basics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/admob-firebase-codelabs-101-android |
 | 2026-05-20 | **ARCore Cloud Anchors with persistent Cloud Anchors** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/arcore-cloud-anchors |
 | 2026-05-20 | **Android Privacy Codelab** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-privacy-codelab |
 | 2026-05-20 | **Adding dynamic color to your app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/apply-dynamic-color |
@@ -27,6 +26,7 @@ artifacts: complete, index
 | 2026-05-20 | **Add repository and Manual DI** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-add-repository |
 | 2026-05-20 | **Automatically Deploy Generative AI Node.js Web Application from Version Control to Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/deploy-from-github/gen-ai-nodejs |
 | 2026-05-20 | **Accelerating analytical queries with columnar engine in AlloyDB Omni.** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-omni-columnar |
+| 2026-05-20 | **Basic Android Compose Training Add Scrollable List** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-compose-training-add-scrollable-list |
 | 2026-05-20 | **Background Work with WorkManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/basic-android-kotlin-compose-workmanager |
 | 2026-05-20 | **App Onboarding** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/app-onboarding |
 | 2026-05-20 | **Battle Peach - A Microservices Battle Ground** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/battle-peach |

@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 23 of 38
+chunk_part: 23 of 39
 date_range: 2026-06-09 to 2026-06-09
 total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-23.md
@@ -15,11 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-09 | **Run inference using a Gemma model on Cloud Run with RTX 6000 Pro GPU** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-gpu-rtx-pro-6000 |
-| 2026-06-09 | **Deploy and run a container with Cloud Run on Node.js** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run-hello |
-| 2026-06-09 | **Using the Video Intelligence API with Python** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-video-intelligence-python3 |
-| 2026-06-09 | **Turn your big data into insights using Google Sheets and Slides** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/bigquery-sheets-slides |
-| 2026-06-09 | **Pic-a-daily: Lab 6—Orchestration with Workflows** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-picadaily-lab6 |
 | 2026-06-09 | **Cloud Spanner: Your First Database** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-spanner-first-db |
 | 2026-06-09 | **Exploratory data analysis of Iowa liquor sales using the BigQuery DataFrames package** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bigquery-dataframes-iowa-liquor-sales |
 | 2026-06-09 | **How to connect a Node.js application on Cloud Run to a Cloud SQL for PostgreSQL database** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-sql-nodejs-connector |
@@ -62,6 +57,11 @@ artifacts: complete, index
 | 2026-06-09 | **Dive into Dart's patterns and records** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/dart-patterns-records |
 | 2026-06-09 | **CEL-Go Codelab: Fast, safe, embedded expressions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cel-go |
 | 2026-06-09 | **Track Events in a WebView with Google Analytics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/ga4f-event-tracking-webview |
+| 2026-06-09 | **Make email more actionable with Google Workspace Add-ons** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gmail-add-ons |
+| 2026-06-09 | **Using Document AI Warehouse to Ingest, Process, and Search Documents** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/docai-warehouse |
+| 2026-06-09 | **Cloud Spanner: Create a gaming leaderboard with Go** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-spanner-leaderboard-go |
+| 2026-06-09 | **Build a Kotlin Spring Application with Google Cloud Platform** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-kotlin |
+| 2026-06-09 | **Using the Translation API with C#** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-translation-csharp |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-22.md](./google-developer-2026-06-part-22.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-24.md](./google-developer-2026-06-part-24.md)

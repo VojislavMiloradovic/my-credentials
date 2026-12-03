@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 11 of 38
+chunk_part: 11 of 39
 date_range: 2026-05-26 to 2026-05-27
-total_entries: 45
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-11.md
 layer: L2_published
 transform: unknown
@@ -15,8 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-27 | **Use Pulumi on Google Cloud with YAML** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/use-pulumi-on-google-cloud-yaml |
-| 2026-05-27 | **Create a video scene-by-scene image description service using Cloud Run, Video Intelligence API, and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-create-cloud-run-service-for-describing-scenes-in-a-video |
 | 2026-05-27 | **Looker PSC Northbound Regional Internal L7 ALB** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-psc-internal-northbound-l7 |
 | 2026-05-27 | **Building a fullstack movie recommendation system** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/tfrecommenders-flutter |
 | 2026-05-27 | **Build a Google Workspace Add-on with Node.js and Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/workspace-add-on-nodejs-cloudrun |
@@ -58,8 +56,11 @@ artifacts: complete, index
 | 2026-05-26 | **Ingest CSV (Comma-separated values) data to BigQuery using Cloud Data Fusion - Real time ingestion** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/real-time-csv-cdf-bq |
 | 2026-05-26 | **Measure performance with web-vitals.js, Google Analytics and BigQuery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/web-vitals-google-analytics-bigquery |
 | 2026-05-26 | **How to Use Cloud Run with Gemini Function Calling** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-cloud-run-gemini-function-calling |
+| 2026-05-26 | **Controlling media through MediaSession** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/supporting-mediasession |
 | 2026-05-26 | **Reverse ETL from Databricks to Spanner using CSV** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/databricks-csv-spanner |
 | 2026-05-26 | **Dependency management with Artifact Registry** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dependency-management-artifact-registry |
+| 2026-05-26 | **Preprocessing BigQuery Data with PySpark on Dataproc** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/pyspark-bigquery |
+| 2026-05-26 | **MDC-111 Android: Incorporating Material Components into your codebase (Java)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-111-java |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-10.md](./google-developer-2026-05-part-10.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-12.md](./google-developer-2026-05-part-12.md)

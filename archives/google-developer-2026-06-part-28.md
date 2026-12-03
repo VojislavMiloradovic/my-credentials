@@ -1,7 +1,7 @@
 ---
 archive_platform: google-developer
-chunk_part: 28 of 38
-date_range: 2026-06-18 to 2026-06-20
+chunk_part: 28 of 39
+date_range: 2026-06-17 to 2026-06-20
 total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-28.md
 layer: L2_published
@@ -15,13 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-20 | **Trace AI Agent Decisions with BigQuery Graph** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bqaa-context-graph |
-| 2026-06-20 | **Build with Firebase Data Connect (iOS / Swift)** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/firebase-dataconnect-ios |
-| 2026-06-20 | **Building Personalized Agents with ADK, MCP, and Memory Bank** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/christmas-card/instructions |
-| 2026-06-20 | **Build a chat app with the Conversational Analytics API for Looker and BigQuery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/looker-ca-api |
-| 2026-06-20 | **Build a Patent Search App with AlloyDB, Vector Search & Vertex AI!** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/patent-search-alloydb-gemini |
-| 2026-06-20 | **Build a complete integration with Health Connect** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/health-connect |
-| 2026-06-20 | **Building Persistent AI Agents with ADK and CloudSQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/persistent-adk-cloudsql |
 | 2026-06-20 | **Build QA Test Planner Agent using ADK, MCP, and Gemini 2.5 Flash with Thinking Mode** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/qa-test-planner-adk-mcp |
 | 2026-06-20 | **Digit Classifier Tflite** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/digit-classifier-tflite [WARN] *Content retired* |
 | 2026-06-20 | **Build, train, and deploy an XGBoost model on Cloud AI Platform** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/xgb-caip-e2e |
@@ -62,6 +55,13 @@ artifacts: complete, index
 | 2026-06-18 | **Automated UI Testing with Antigravity (AGY) CLI, BrowserMCP, Playwright, and the Browser Agent** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agentic-ui-automation-with-antigravity |
 | 2026-06-18 | **How to use AI Agent Skills (with Antigravity CLI and Agent Skills for Firebase)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/antigravity/how-to-create-agent-skills-for-antigravity-cli |
 | 2026-06-18 | **Introduction to Query Insights for Cloud SQL** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-sql-insights-intro |
+| 2026-06-18 | **Vibe Coding AI Agents: Managing the Agent Lifecycle with Agents CLI and ADK 2.0** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agents-cli-adk-lifecycle |
+| 2026-06-18 | **Build Rich Agentic Interfaces with ADK and A2UI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-gemini-a2ui |
+| 2026-06-18 | **Accelerating Development with Antigravity CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/genai-for-dev-antigravity-cli |
+| 2026-06-18 | **Google Developer Knowledge MCP server in Google Antigravity 2.0, IDE, and/or CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/developer-knowledge-mcp-antigravity |
+| 2026-06-18 | **Programmatic data quality with Knowledge Catalog and generative AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/programmatic-dq |
+| 2026-06-18 | **Connect and visualize all your data in Data Studio** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/community-connectors |
+| 2026-06-17 | **Hands-on with Antigravity CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/antigravity-cli-hands-on |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-27.md](./google-developer-2026-06-part-27.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-29.md](./google-developer-2026-06-part-29.md)

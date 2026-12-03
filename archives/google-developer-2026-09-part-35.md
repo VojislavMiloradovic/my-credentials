@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 35 of 38
-date_range: 2026-09-03 to 2026-09-29
-total_entries: 46
+chunk_part: 35 of 39
+date_range: 2026-08-31 to 2026-09-29
+total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-09-part-35.md
 layer: L2_published
 transform: unknown
@@ -11,25 +11,17 @@ artifacts: complete, index
 
 # google-developer -- Part 35
 
-> **Navigation:** Prev: [google-developer-2026-09-part-34.md](./google-developer-2026-09-part-34.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Complete Archive](./google-developer-complete.md)
+> **Navigation:** Prev: [google-developer-2026-08-part-34.md](./google-developer-2026-08-part-34.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Complete Archive](./google-developer-complete.md)
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-09-29 | **Fe Track Planner Mcp Toolbox Adk** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/en/fe-track-planner-mcp-toolbox-adk [WARN] *Content retired* |
-| 2026-09-29 | **Your First Course on Google Cloud 2026** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-foundation-one |
-| 2026-09-29 | **Architecting Long-Term Agent Memory with BigQuery and ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-agent-long-term-memory-bigquery |
-| 2026-09-29 | **Architecting an Autonomous Software Factory: End-to-End Agentic Delivery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/software-factory-end-to-end |
-| 2026-09-29 | **Build a Multimodal Durian Sommelier with ADK and Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/durian-sommelier-multi-agent-adk |
-| 2026-09-29 | **Remote Attestation and Secure Key Release on Intel TDX Confidential VMs** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/confidential-vm-tdx |
-| 2026-09-29 | **Real-time Accelerated Image Segmentation on Android with LiteRT** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/litert-image-segmentation-android |
-| 2026-09-29 | **Build an Agentic Pitch Generator: Orchestration, Evaluation, and Analytics with Google Cloud** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/bwg-agentic-masterclass |
 | 2026-09-29 | **Build a Multi-Agent Formula E Track Planner with ADK & A2A** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/formula-e-build-multi-agent-track-planner |
 | 2026-09-22 | **How to Deploy Hermes Agent on Cloud Run instances** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/deploy-hermes-cloud-run-instances |
 | 2026-09-22 | **Agent Gateway centralized governance with cross-project Agent Registry for Agent Runtime** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agw-multiproject |
 | 2026-09-22 | **Build and Deploy an Autonomous Hyper-Personalized CX & Fulfillment Agent Using ADK 2.0 & MCP** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/devsite/codelabs/adk-mcp-fulfillment-agent |
 | 2026-09-22 | **Improve app performance with Baseline Profiles** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-baseline-profiles-improve |
 | 2026-09-22 | **Inspect app performance with Macrobenchmark** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-macrobenchmark-inspect |
-| 2026-09-22 | **Working with Preferences DataStore** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-preferences-datastore |
+| 2026-09-22 | **Android Preferences Datastore** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-preferences-datastore [WARN] *Content retired* |
 | 2026-09-22 | **Sharing the Thread Network With Google Thread Credentials APIs** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/thread-sharing-apis |
 | 2026-09-22 | **Beyond vibe coding for the web** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/beyond-vibe-coding-for-the-web |
 | 2026-09-15 | **Agw Cuj Arun Manual Multiproject** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agw-cuj-arun-manual-multiproject [WARN] *Content retired* |
@@ -51,7 +43,7 @@ artifacts: complete, index
 | 2026-09-08 | **Make your Android app more accessible** | Verified Google Developer learning activity. URL: https://developer.android.com/courses/pathways/make-your-android-app-accessible |
 | 2026-09-08 | **Generative Insights with BigQuery SQL and Vertex AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/generative-insights-sqlonly |
 | 2026-09-08 | **Server-side tagging fundamentals** | Verified Google Developer learning activity. URL: https://developers.google.com/tag-platform/learn/sst-fundamentals |
-| 2026-09-08 | **Create haikus about Google products with the PaLM API and Flutter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/haiku-generator |
+| 2026-09-08 | **Haiku Generator** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/haiku-generator [WARN] *Content retired* |
 | 2026-09-08 | **Agentic workflow with ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/vibe-studio-lab/instructions |
 | 2026-09-08 | **The Buildyard — Workflows at Agent Valley** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-valley-buildyard/instructions |
 | 2026-09-03 | **Run a personal agent (coffee shop assistant) on a Cloud Run instance** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-instances-coffee-shop-assistant |
@@ -61,7 +53,16 @@ artifacts: complete, index
 | 2026-09-03 | **Speed up attention on GPU with cuDNN and TransformerEngine** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-05-attention-gpu |
 | 2026-09-03 | **FraudFinder: From raw data to AI with Vertex AI and BigQuery.** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/fraudfinder-bqml |
 | 2026-09-03 | **Your First Agent — Summoning at Agent Valley** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-valley/instructions |
+| 2026-09-03 | **Control JAX compilation with jax.jit** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-02-jit-compilation |
+| 2026-09-03 | **Export and serve a trained JAX model** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-08-serving-export |
+| 2026-09-03 | **Learn Car App Library fundamentals** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/car-app-library-fundamentals |
+| 2026-09-03 | **Train a model on GPU with JAX, Optax, and Fashion-MNIST** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-04-training-loop |
+| 2026-09-03 | **How to Run TorchServe and Stable Diffusion on Cloud Run GPUs** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/how-to-use-stable-diffusion-cloud-run-gpu |
+| 2026-09-03 | **TPU-speed data pipelines: tf.data.Dataset and TFRecords** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/keras-flowers-data |
+| 2026-09-03 | **Run your first JAX program on NVIDIA GPUs with GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-01-getting-started |
+| 2026-09-03 | **Train a transformer end to end with Flax NNX and Orbax** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/jax-gpu-07-transformer-end-to-end |
+| 2026-08-31 | **Looker PSC Southbound access to multiple Cloud SQL PSC instances through proxy** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/cloudnet-psc-looker-cloudsql-southbound-proxy |
 
 ---
-> **Navigation:** Prev: [google-developer-2026-09-part-34.md](./google-developer-2026-09-part-34.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md)
+> **Navigation:** Prev: [google-developer-2026-08-part-34.md](./google-developer-2026-08-part-34.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md)
 

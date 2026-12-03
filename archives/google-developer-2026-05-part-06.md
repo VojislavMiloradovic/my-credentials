@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 6 of 38
+chunk_part: 6 of 39
 date_range: 2026-05-21 to 2026-05-23
-total_entries: 45
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-05-part-06.md
 layer: L2_published
 transform: unknown
@@ -15,8 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-05-23 | **Scale Reinforcement Learning with GKE and Managed Lustre** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/rl-gke-lustre |
-| 2026-05-23 | **Evaluating Single LLM Outputs With Vertex AI Evaluation** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/production-ready-ai-with-gc/6-ai-evaluation/evaluating-single-llm-outputs-with-vertex-ai-evaluation |
 | 2026-05-23 | **Scale Distributed Data Processing with GKE to build a Knowledge Graph in BigQuery** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gke/ai-toolkit-lab-3 |
 | 2026-05-23 | **Use Gemini CLI Security Extension for GitHub PR reviews** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-cli/gemini-cli-security-review |
 | 2026-05-23 | **Quick guide to Gemini CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/quick-guide-to-gemini-cli |
@@ -60,6 +58,9 @@ artifacts: complete, index
 | 2026-05-21 | **Deploy an Application with Gemini CLI and CI/CD Skills** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/cicd-skills |
 | 2026-05-21 | **Build a Travel Agent using MCP Toolbox for Databases and Agent Development Kit (ADK)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/travel-agent-mcp-toolbox-adk |
 | 2026-05-21 | **MCP Toolbox for Databases: Making BigQuery datasets available to MCP clients** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/mcp-toolbox-bigquery-dataset |
+| 2026-05-21 | **Codelab - Building GraphRAG Agents with ADK** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/neo4j-adk-graphrag-agents |
+| 2026-05-21 | **Hackathon Challenge Lab** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/hackathon-challenge-lab |
+| 2026-05-21 | **Deploy Apps quickly with Application Design Center** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/adc-apps |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-05.md](./google-developer-2026-05-part-05.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-05-part-07.md](./google-developer-2026-05-part-07.md)

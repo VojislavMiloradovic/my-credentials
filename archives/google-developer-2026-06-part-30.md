@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 30 of 38
-date_range: 2026-06-24 to 2026-06-27
-total_entries: 45
+chunk_part: 30 of 39
+date_range: 2026-06-22 to 2026-06-27
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-30.md
 layer: L2_published
 transform: unknown
@@ -15,12 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-27 | **Cloud Run and serverless computing** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/cloud-run-serverless-computing |
-| 2026-06-27 | **Get started with Google Maps Platform quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/get-started-maps/get-started-google-maps-platform |
-| 2026-06-27 | **Develop Java Apps on Google Cloud - Google for Developers** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/java-cloud-fundamentals |
-| 2026-06-27 | **Use Remote Config to update your Unity game without a release** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/firebase/learn/pathways/firebase-remote-config-unity-games |
-| 2026-06-27 | **Add Firebase to your Flutter app: Advanced** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/firebase-flutter-advanced |
-| 2026-06-27 | **Get started with Google Maps Platform for Android** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/get-started-maps-android |
 | 2026-06-27 | **Understand your game's crashes using advanced Crashlytics features** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/firebase/learn/pathways/firebase-advanced-crashlytics-unity-games |
 | 2026-06-27 | **Build apps with Flutter** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/intro-to-flutter |
 | 2026-06-27 | **Build apps for Google Chat** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/google-chat-build-apps |
@@ -60,6 +54,13 @@ artifacts: complete, index
 | 2026-06-24 | **Intent to Infrastructure: Agent-Driven Migration to GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/dev-keynote/intent-to-infrastructure |
 | 2026-06-24 | **High-Performance Distributed RL on GKE Standard: The Complete Guide** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/high-performance-distributed-rl-sandbox |
 | 2026-06-24 | **Showcase of building a secure agent: protect access and data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/next26/showcase-build-secure-agent |
+| 2026-06-22 | **Cloud Function to Automate CSV data import into Google Sheets** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-function2sheet |
+| 2026-06-22 | **Data to Generative AI with Spanner and Vertex AI Imagen API** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/springboot-posegenerator-imagen |
+| 2026-06-22 | **Building Change Data Capture using Dataproc and Cloud Pub/Sub** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/cdc-using-dataproc-cloud-pubsub |
+| 2026-06-22 | **Building a gRPC service with C#** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-grpc-csharp |
+| 2026-06-22 | **Create an online banking application with Spanner** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/spanner-online-banking-app |
+| 2026-06-22 | **Calculate Revenue Buckets for SKAd Network Conversion Value Schema** | Verified Google Developer learning activity. URL: https://firebase.google.com/codelabs/ios_skancv |
+| 2026-06-22 | **Alloydb Omni Vm Deployment** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/alloydb-omni-vm-deployment [WARN] *Content retired* |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-29.md](./google-developer-2026-06-part-29.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-31.md](./google-developer-2026-06-part-31.md)

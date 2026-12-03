@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 15 of 38
+chunk_part: 15 of 39
 date_range: 2026-06-03 to 2026-06-05
-total_entries: 44
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-15.md
 layer: L2_published
 transform: unknown
@@ -15,9 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Follow Material Design guidelines for Android apps in Java** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/pathways/developers/learn/pathways/mdc-java |
-| 2026-06-05 | **Module 3: Answer** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/data-cards-answer |
-| 2026-06-05 | **Create an iOS app to predict values** | Verified Google Developer learning activity. URL: https://developers.google.com/codelabs/regression-tensorflow-serving |
 | 2026-06-05 | **Get started with text classification in Flutter apps quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/tensorflow-serving/text-classification-in-flutter-apps |
 | 2026-06-05 | **Data Cards Playbook: Transparent documentation for responsible AI quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/data-cards-playbook |
 | 2026-06-05 | **Stop online violence against women quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/womens-online-safety |
@@ -59,6 +56,8 @@ artifacts: complete, index
 | 2026-06-03 | **Quiz: Use MFA, blocking functions, and cross-service Security Rules** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/firebase-mfa-security-rules |
 | 2026-06-03 | **Test Your App With Firebase And Continuous Integration** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-continuous-integration/test-your-app-with-firebase-and-continuous-integration |
 | 2026-06-03 | **Protect your app from abuse with App Check quiz** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/firebase/learn/quizzes/firebase-app-check/protect-your-app-from-abuse-with-app-check |
+| 2026-06-03 | **Kmp Migrate Room** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/kmp-migrate-room [WARN] *Content retired* |
+| 2026-06-03 | **Revision 2025 Q4: Learn how to simplify auth journeys using Credential Manager API in your Android app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/credential-manager-api-for-android |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-14.md](./google-developer-2026-06-part-14.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-16.md](./google-developer-2026-06-part-16.md)

@@ -1,8 +1,8 @@
 ---
 archive_platform: google-developer
-chunk_part: 37 of 38
-date_range: 2026-10-21 to 2026-11-18
-total_entries: 42
+chunk_part: 37 of 39
+date_range: 2026-10-17 to 2026-11-12
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-11-part-37.md
 layer: L2_published
 transform: unknown
@@ -11,17 +11,10 @@ artifacts: complete, index
 
 # google-developer -- Part 37
 
-> **Navigation:** Prev: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-11-part-38.md](./google-developer-2026-11-part-38.md) | [Complete Archive](./google-developer-complete.md)
+> **Navigation:** Prev: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-12-part-38.md](./google-developer-2026-12-part-38.md) | [Complete Archive](./google-developer-complete.md)
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-11-18 | **Connect Java Applications to AlloyDB for PostgreSQL with IAM Authentication** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/java-alloydb-connectivity |
-| 2026-11-18 | **How to measure your product quality on the Google Home Vitals dashboard** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-vitals |
-| 2026-11-18 | **End-to-End Agentic Security Workflow with CodeMender** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/code-mender-dev-workflow |
-| 2026-11-12 | **Build an augmented reality (AR) app using the WebXR Device API** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/ar-with-webxr |
-| 2026-11-12 | **Build and Chaos-Test a Self-Healing Order Fulfillment Agent with ADK, Cloud Run, and Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/self-healing-order-agent-adk |
-| 2026-11-12 | **Secure AI Agent MCP Tools with Agent Gateway** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/secure-mcp-tools-with-agent-gateway |
-| 2026-11-12 | **Explore new and upcoming browser capabilities for your PWA: From Fugu With Love** | Verified Google Developer learning activity. URL: https://developer.chrome.com/codelabs/project-fugu |
 | 2026-11-12 | **Building AI Agents with ADK: Orchestrating Graph Workflows** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/devsite/codelabs/build-agents-with-adk-graph-workflows |
 | 2026-11-12 | **Using Antigravity to Deploy App to Google Cloud with Google Cloud Developer Plugin** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/using-antigravity-to-deploy-app-to-google-cloud-with-google-cloud-developer-plug |
 | 2026-11-12 | **Defeat Prompt Injection with ADK 2 Graph Workflows** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/ai-kopitiam-adk-graph-workflow |
@@ -57,7 +50,15 @@ artifacts: complete, index
 | 2026-10-26 | **Data Agents & GraphRAG On-Device with Spanner Omni** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/graph-rag-spanner-omni |
 | 2026-10-21 | **Evaluate agent skills using open source frameworks** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/evaluate-agent-skills-using-open-source-frameworks |
 | 2026-10-21 | **VibeStudio — Multimodal Agentic Workflow with ADK, Holiday Special** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/vibe-studio-multimodal/instructions |
+| 2026-10-21 | **Build a Matter virtual device** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/matter-device-virtual |
+| 2026-10-21 | **Long-Running Agents with ADK 2 — triggers, resumable runs, workflows and a human in the loop** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/long-running-agents/instructions |
+| 2026-10-21 | **Agent Harness with the Google Cloud Developer Plugin and Workflow Skills: Migrating a Vibe-Coded App** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agent-harness-developer-plugin |
+| 2026-10-21 | **Building Intra-VPC IPv6-to-IPv4 Connectivity with Private NAT64 and DNS64** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/private-nat64 |
+| 2026-10-21 | **Build a Matter device** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/matter-device |
+| 2026-10-21 | **Simulating a Thread network using OpenThread in Docker** | Verified Google Developer learning activity. URL: https://openthread.io/codelabs/openthread-simulation |
+| 2026-10-21 | **Advanced AI with Gemma 4 and AlloyDB Omni for Regulated Industries** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemma-4-alloydb-omni |
+| 2026-10-17 | **Build an AI agent with Google ADK and MCP to interact with Looker** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/looker-mcp-adk-codelab |
 
 ---
-> **Navigation:** Prev: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-11-part-38.md](./google-developer-2026-11-part-38.md)
+> **Navigation:** Prev: [google-developer-2026-10-part-36.md](./google-developer-2026-10-part-36.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-12-part-38.md](./google-developer-2026-12-part-38.md)
 

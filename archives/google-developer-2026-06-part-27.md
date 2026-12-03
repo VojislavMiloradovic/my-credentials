@@ -1,7 +1,7 @@
 ---
 archive_platform: google-developer
-chunk_part: 27 of 38
-date_range: 2026-06-10 to 2026-06-18
+chunk_part: 27 of 39
+date_range: 2026-06-10 to 2026-06-17
 total_entries: 48
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-27.md
 layer: L2_published
@@ -15,13 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-18 | **Vibe Coding AI Agents: Managing the Agent Lifecycle with Agents CLI and ADK 2.0** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/agents-cli-adk-lifecycle |
-| 2026-06-18 | **Build Rich Agentic Interfaces with ADK and A2UI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-gemini-a2ui |
-| 2026-06-18 | **Accelerating Development with Antigravity CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/genai-for-dev-antigravity-cli |
-| 2026-06-18 | **Google Developer Knowledge MCP server in Google Antigravity 2.0, IDE, and/or CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/developer-knowledge-mcp-antigravity |
-| 2026-06-18 | **Programmatic data quality with Knowledge Catalog and generative AI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/programmatic-dq |
-| 2026-06-18 | **Connect and visualize all your data in Data Studio** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/community-connectors |
-| 2026-06-17 | **Hands-on with Antigravity CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/antigravity-cli-hands-on |
 | 2026-06-17 | **Vibecode and Secure an AI Agent Lifecycle with Antigravity and TDD** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/secure-agentic-coding |
 | 2026-06-13 | **Vibecode an ADK 2.0 Ambient Agent with Antigravity and Agents CLI** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vibecode-ambient-expense-agent |
 | 2026-06-13 | **Lab 1: Ingest and Govern Logistics Data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-roadshow-26/lab1 |
@@ -63,6 +56,13 @@ artifacts: complete, index
 | 2026-06-10 | **Hierarchical Firewall Policy with IAM-governed tags** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/cloudnet-ngfw-hfp |
 | 2026-06-10 | **Build Actions for Google Assistant using the Actions SDK (Level 1)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/actions-sdk-1 |
 | 2026-06-10 | **Getting Started with gRPC-Go - Streaming** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/grpc/getting-started-grpc-go-streaming |
+| 2026-06-10 | **Migrate from App Engine Task Queue Push Tasks to Cloud Tasks (Module 8)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-gae-python-migrate-8-cloudtasks |
+| 2026-06-10 | **Rate Limiting with Cloud Armor** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-armor-rate-limiting |
+| 2026-06-10 | **Getting started with Angular Signals** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/angular-signals |
+| 2026-06-10 | **Connect AppSheet with Apps Script** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/appsheet-appsscript |
+| 2026-06-10 | **Getting Started with gRPC-Java - Streaming** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/grpc/getting-started-grpc-java-streaming |
+| 2026-06-10 | **Using BigQuery with Python** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-bigquery-python |
+| 2026-06-10 | **Integrate fundamental AI concepts in Google Chat apps** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/chat-apps-ai-concepts |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-26.md](./google-developer-2026-06-part-26.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-28.md](./google-developer-2026-06-part-28.md)

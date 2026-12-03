@@ -1,6 +1,6 @@
 ---
 archive_platform: google-developer
-chunk_part: 13 of 38
+chunk_part: 13 of 39
 date_range: 2026-05-30 to 2026-06-02
 total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-06-part-13.md
@@ -15,9 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-02 | **Build a word puzzle with Flutter** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/flutter-word-puzzle |
-| 2026-06-02 | **Google Pay API for Web 101: Basics** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gpay-web-101 |
-| 2026-06-02 | **Get started with object detection** | Verified Google Developer learning activity. URL: https://me.developers.google.com/learning/quizzes/developers/learn/pathways/quizzes/get-started-object-detection/get-started-object-detection |
 | 2026-06-02 | **Create a custom model for your image classifier** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/tflite-computer-vision-train-model |
 | 2026-06-02 | **MDC-102 Flutter: Material Structure and Layout** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/mdc-102-flutter |
 | 2026-06-02 | **Deploy a Spring Boot Java app to Kubernetes on Google Kubernetes Engine** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes |
@@ -62,6 +59,9 @@ artifacts: complete, index
 | 2026-05-30 | **Releasing with Cloud Deploy** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/releasing-with-cloud-deploy |
 | 2026-05-30 | **Search for and select Google APIs** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/search-for-and-select-google-apis |
 | 2026-05-30 | **Use Coral Edge TPUs to run TFlite models in Node with TensorFlow.js** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/tensorflowjs-coral-tflite-node |
+| 2026-05-30 | **Your first WebGPU app** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/your-first-webgpu-app |
+| 2026-05-30 | **Running custom model training on Vertex Pipelines** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/vertex-pipelines-custom-model |
+| 2026-05-30 | **Build a Smart Shopping Assistant with AlloyDB and Vertex AI Agent Builder - Part 2** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/smart-shop-agent-vertexai |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-05-part-12.md](./google-developer-2026-05-part-12.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-14.md](./google-developer-2026-06-part-14.md)

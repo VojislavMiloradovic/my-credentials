@@ -208,24 +208,24 @@ Showing latest 10 items. View the full dataset via [Platform Archive Index](./ar
 | Metric | Count |
 | :--- | :--- |
 | **Total Milestones & Milestone Badges** | 172 |
-| **Total Codelabs & Learning Activities** | 1,763 |
+| **Total Codelabs & Learning Activities** | 1,789 |
 
 #### Latest Achievements
 
-Showing latest 10 merged activities. View full data via [Platform Archive Index](./archives/google-developer-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-index.md)), latest slice [Latest Slice](./archives/google-developer-2026-11-part-38.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-11-part-38.md)), or [Monolithic Complete File](./archives/google-developer-complete.md).
+Showing latest 10 merged activities. View full data via [Platform Archive Index](./archives/google-developer-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-index.md)), latest slice [Latest Slice](./archives/google-developer-2026-12-part-39.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-developer-2026-12-part-39.md)), or [Monolithic Complete File](./archives/google-developer-complete.md).
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| *2026-11-18* | **Build an integration with an AI agent and Application Integration agent skills** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/application-integration/build-integration-ai-agent-skills |
-| *2026-11-18* | **Debugging Matter Integrations** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/debugging-matter |
-| *2026-11-18* | **Create a scripted automation** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/create-a-scripted-automation |
-| *2026-11-18* | **Build an Android App for Matter** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/matter-sample-app |
-| *2026-11-18* | **Build a mobile app using the Home APIs on iOS** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-ios-build-mobile-app |
-| *2026-11-18* | **Getting started with Discriminative models (Jev/Gemini Decisions)** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/discriminative-models |
-| *2026-11-18* | **Getting Started with the Gemini Decisions API** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api |
-| *2026-11-18* | **Deploy, Contain, Observe: Least-Privilege ADK Agents on Agent Runtime, from Sandbox to Trace** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/adk-agent-runtime-least-privilege |
-| *2026-11-18* | **Progressive Web Apps: Going Offline** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa1-going_offline |
-| *2026-11-18* | **Secure Vibe-Coded Applications with CodeMender and Antigravity** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/secure-vibe-coding-with-codemender |
+| *2026-12-03* | **Progressive Web Apps: From Tab to Taskbar** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa4-tab_to_taskbar |
+| *2026-12-03* | **Enterprise AI Agents with Agent Substrate and Gemini platform on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/agent-substrate-gemini-platform |
+| *2026-12-03* | **Govern Gemini Enterprise Workspace Actions with Agent Gateway and Deterministic Domain Guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-enterprise-agw-domain-guardrail |
+| *2026-12-03* | **Optimize your camera app on foldable devices with Jetpack WindowManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-camera-foldables |
+| *2026-12-03* | **Fine-grained demand forecasting in BigQuery: governed zero-shot forecasts, promotion lift, and anomaly guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-science-bigquery-fine-grained-demand-forecasting |
+| *2026-12-03* | **Develop Android Home API App using Home API Knowledge Base and Gemini** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-android-knowledge-base |
+| *2026-12-03* | **PetVerse: Enrich, Forecast, and Chat with Multimodal Pet Data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/petverse-analytics |
+| *2026-12-03* | **Make your first API call using gRPC** | Verified Google Developer learning activity. URL: https://developers.google.com/health/codelabs/make-your-first-api-call-using-grpc |
+| *2026-12-03* | **Codelab: Service Extensions on Cloud CDN and Global External Application Load Balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/service-extensions-cloudcdn-l7xlb |
+| *2026-12-03* | **Modernize enterprise PostgreSQL with AlloyDB cross-region replication, Private Service Connect, and Columnar Engine** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-modernization-alloydb-crr-columnar-engine |
 <!-- GOOGLE_DEVELOPER_END -->
 
 
