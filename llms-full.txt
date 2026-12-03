@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-03 22:34 UTC
+> **Last Generated:** 2026-12-03 23:14 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -1538,7 +1538,7 @@ This document represents a unified, verifiable list of all 860 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-02T19:39:59.293658+00:00 -->
+<!-- retrieved_at: 2026-12-03T23:14:39.610671+00:00 -->
 
 ## Verified Records Archive
 
