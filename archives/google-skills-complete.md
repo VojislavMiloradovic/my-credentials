@@ -1,17 +1,18 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 445 records.
+This document represents a unified, verifiable list of all 446 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-02T18:51:29.962902+00:00 -->
+<!-- retrieved_at: 2026-12-03T22:34:43.236837+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-03 | [[DEPRECATED] Media Rendering with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30106610) | Google Cloud | Google Skill Badge |
 | 2026-11-18 | [Google Cloud Architecture: Design Principles](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29734400) | Google Cloud | Google Skill Badge |
 | 2026-11-17 | [Draft NDA Documents with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714329) | Google Cloud | Google Skill Badge |
 | 2026-11-17 | [Use Gemini to Redact Legal Documents](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714245) | Google Cloud | Google Skill Badge |
@@ -301,7 +302,7 @@ This document represents a unified, verifiable list of all 445 records.
 | 2026-01-17 | [Google Cloud Computing Foundations: Infrastructure in Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21575365) | Google Cloud | Google Skill Badge |
 | 2026-01-14 | [Google Cloud Computing Foundations: Cloud Computing Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21520588) | Google Cloud | Google Skill Badge |
 | 2026-01-04 | [Security Practices with Google Security Operations - SIEM](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21339154) | Google Cloud | Google Skill Badge |
-| 2026-01-04 | [Configure and Maintain CCaaS as an Admin](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21338783) | Google Cloud | Google Skill Badge |
+| 2026-01-04 | [Configure And Maintain CCaaS As An Admin](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21338783) | Google Cloud | Google Skill Badge |
 | 2026-01-03 | [Change Management for Google Workspace](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21326571) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Build a Certification Study Guide: PCNE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21312822) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Manage Functions and Reporting with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296923) | Google Cloud | Google Skill Badge |

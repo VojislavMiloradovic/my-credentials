@@ -7,7 +7,7 @@
 <!-- artifacts: complete, index -->
 
 
-<!-- retrieved_at: 2026-12-02T18:51:29.962902+00:00 -->
+<!-- retrieved_at: 2026-12-03T22:34:43.236837+00:00 -->
 
 
 
@@ -15,21 +15,21 @@ This directory provides chunked, AI-readable historical records for Google Skill
 
 ## Archive Overview
 
-- **Total Records Archived:** 445
-- **Monolithic File Size:** ~85.28 KB (28,781 tokens)
+- **Total Records Archived:** 446
+- **Monolithic File Size:** ~85.47 KB (28,845 tokens)
 - **Total Chunk Parts:** 10 chunk(s)
 
 ### Monolithic Archive (Complete)
 
 | File Name | Size (KB) | Tokens | Recommended For | Direct Raw URL |
 | :--- | :---: | :---: | :--- | :--- |
-| [`google-skills-complete.md`](./google-skills-complete.md) | 85.28 KB | 28,781 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-complete.md) |
+| [`google-skills-complete.md`](./google-skills-complete.md) | 85.47 KB | 28,845 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-complete.md) |
 
 ### Chunked Archive Parts (~10 KB Slices)
 
 | Part | File Name | Date Range | Entries | Size (KB) | Tokens | Direct Raw URL |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| Part 10 | [`google-skills-2026-11-part-10.md`](./google-skills-2026-11-part-10.md) | `2026-11-17 to 2026-11-18` | 8 | 2.33 KB | 761 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-11-part-10.md) |
+| Part 10 | [`google-skills-2026-12-part-10.md`](./google-skills-2026-12-part-10.md) | `2026-11-17 to 2026-12-03` | 9 | 2.52 KB | 825 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-10.md) |
 | Part 09 | [`google-skills-2026-11-part-09.md`](./google-skills-2026-11-part-09.md) | `2026-09-08 to 2026-11-17` | 48 | 10.09 KB | 3,368 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-11-part-09.md) |
 | Part 08 | [`google-skills-2026-09-part-08.md`](./google-skills-2026-09-part-08.md) | `2026-08-07 to 2026-09-08` | 49 | 10.23 KB | 3,480 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-09-part-08.md) |
 | Part 07 | [`google-skills-2026-08-part-07.md`](./google-skills-2026-08-part-07.md) | `2026-05-23 to 2026-08-03` | 49 | 10.18 KB | 3,413 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-08-part-07.md) |

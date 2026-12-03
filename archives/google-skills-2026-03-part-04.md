@@ -53,7 +53,7 @@ artifacts: complete, index
 | 2026-01-17 | [Google Cloud Computing Foundations: Infrastructure in Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21575365) | Google Cloud | Google Skill Badge |
 | 2026-01-14 | [Google Cloud Computing Foundations: Cloud Computing Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21520588) | Google Cloud | Google Skill Badge |
 | 2026-01-04 | [Security Practices with Google Security Operations - SIEM](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21339154) | Google Cloud | Google Skill Badge |
-| 2026-01-04 | [Configure and Maintain CCaaS as an Admin](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21338783) | Google Cloud | Google Skill Badge |
+| 2026-01-04 | [Configure And Maintain CCaaS As An Admin](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21338783) | Google Cloud | Google Skill Badge |
 | 2026-01-03 | [Change Management for Google Workspace](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21326571) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Build a Certification Study Guide: PCNE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21312822) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Manage Functions and Reporting with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296923) | Google Cloud | Google Skill Badge |
