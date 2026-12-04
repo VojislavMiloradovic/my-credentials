@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-03 23:50 UTC
+> **Last Generated:** 2026-12-04 11:51 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -4265,7 +4265,7 @@ This document represents a unified, verifiable list of all 446 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-03T22:34:43.236837+00:00 -->
+<!-- retrieved_at: 2026-12-04T11:51:49.703128+00:00 -->
 
 ## Verified Records Archive
 
@@ -4566,7 +4566,7 @@ This document represents a unified, verifiable list of all 446 records.
 | 2026-01-02 | [Build a Certification Study Guide: PCNE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21312822) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Manage Functions and Reporting with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296923) | Google Cloud | Google Skill Badge |
 | 2026-01-01 | [Build a Certification Study Guide: PCA Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296361) | Google Cloud | Google Skill Badge |
-| 2025-12-31 | [Handle Consumer Interactions with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284750) | Google Cloud | Google Skill Badge |
+| 2025-12-31 | [Handle Consumer Interactions With CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284750) | Google Cloud | Google Skill Badge |
 | 2025-12-31 | [Machine Learning Operations (MLOps) for Generative AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284707) | Google Cloud | Google Skill Badge |
 | 2025-12-31 | [Hybrid Cloud Infrastructure Foundations with Anthos](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284642) | Google Cloud | Google Skill Badge |
 | 2025-12-30 | [Build a Certification Study Guide: PDE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21264999) | Google Cloud | Google Skill Badge |

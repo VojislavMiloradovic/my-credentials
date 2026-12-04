@@ -58,7 +58,7 @@ artifacts: complete, index
 | 2026-01-02 | [Build a Certification Study Guide: PCNE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21312822) | Google Cloud | Google Skill Badge |
 | 2026-01-02 | [Manage Functions and Reporting with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296923) | Google Cloud | Google Skill Badge |
 | 2026-01-01 | [Build a Certification Study Guide: PCA Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21296361) | Google Cloud | Google Skill Badge |
-| 2025-12-31 | [Handle Consumer Interactions with CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284750) | Google Cloud | Google Skill Badge |
+| 2025-12-31 | [Handle Consumer Interactions With CCaaS](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284750) | Google Cloud | Google Skill Badge |
 | 2025-12-31 | [Machine Learning Operations (MLOps) for Generative AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284707) | Google Cloud | Google Skill Badge |
 | 2025-12-31 | [Hybrid Cloud Infrastructure Foundations with Anthos](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21284642) | Google Cloud | Google Skill Badge |
 | 2025-12-30 | [Build a Certification Study Guide: PDE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/21264999) | Google Cloud | Google Skill Badge |
