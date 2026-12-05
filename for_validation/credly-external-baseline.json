@@ -2,356 +2,356 @@
   "platform": "credly",
   "stream_id": "external",
   "record_count": 58,
-  "created_at": "2026-12-04T12:27:40.824459+00:00",
+  "created_at": "2026-12-05T05:38:25.727285+00:00",
   "fingerprint_schema_version": 3,
   "fingerprints": {
     "50e77fd6-0938-4e55-91a7-c7f379e88248": {
       "record_id": "50e77fd6-0938-4e55-91a7-c7f379e88248",
       "content_hash": "bc2ef5f6308bda1e7f2f60370def09aa",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "165f195b-5ae7-444c-a5a3-a86f152c1a40": {
       "record_id": "165f195b-5ae7-444c-a5a3-a86f152c1a40",
       "content_hash": "804c6d58d8a2a754b8433892e2a28086",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "9ae43e4d-16c5-46b9-8954-eb7327e676d3": {
       "record_id": "9ae43e4d-16c5-46b9-8954-eb7327e676d3",
       "content_hash": "220511a7ebf78c66e89a5aefca4f1078",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "38723ea9-dab8-4b80-b0ef-008e41dbd03f": {
       "record_id": "38723ea9-dab8-4b80-b0ef-008e41dbd03f",
       "content_hash": "3332ce14e20841e3e729dadedccc85b1",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "567209e6-4b7a-4450-8239-aa68b456595d": {
       "record_id": "567209e6-4b7a-4450-8239-aa68b456595d",
       "content_hash": "9c2c548ba16070e41ea06222f3cb0b8a",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "e32ab58e-5557-4972-8f68-9d6695e29478": {
       "record_id": "e32ab58e-5557-4972-8f68-9d6695e29478",
       "content_hash": "269172229b5d5b74f5f838aa82648dd4",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "517379c5-a6f6-4393-9ac7-e66dfe3b674f": {
       "record_id": "517379c5-a6f6-4393-9ac7-e66dfe3b674f",
       "content_hash": "5df68a5287def1d409a94ff68e146159",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "e75159da-aae4-40d0-a0b0-95af6abb5a8a": {
       "record_id": "e75159da-aae4-40d0-a0b0-95af6abb5a8a",
       "content_hash": "0992f53b688369f5ec3c531ec4c97e31",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "a71ac98d-e332-4f05-a7e3-7d3b7b41dbf7": {
       "record_id": "a71ac98d-e332-4f05-a7e3-7d3b7b41dbf7",
       "content_hash": "14f315934b79f3d16a08c2d2b146b304",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "956d290a-86a6-458a-a7fc-17d2cf712def": {
       "record_id": "956d290a-86a6-458a-a7fc-17d2cf712def",
       "content_hash": "1b7c65a8849f818531393e8fa50d08ed",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "3cbb1f6d-0946-4673-acb0-c98b4a29fd73": {
       "record_id": "3cbb1f6d-0946-4673-acb0-c98b4a29fd73",
       "content_hash": "e77eb48296b9794a6251baca511edb64",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "686350b1-a407-4936-bd0d-b3ae76a15871": {
       "record_id": "686350b1-a407-4936-bd0d-b3ae76a15871",
       "content_hash": "9ab7687d0baceb163e734a2959345225",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "38e2718c-dd7b-46fd-88ac-5d53f9e660ab": {
       "record_id": "38e2718c-dd7b-46fd-88ac-5d53f9e660ab",
       "content_hash": "16256eb41d5fdc6a635a2cf9c35e677a",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "63532731-74c6-4e0e-af5b-f4503215c64a": {
       "record_id": "63532731-74c6-4e0e-af5b-f4503215c64a",
       "content_hash": "37f46a54165d58f82ddd895c023e29c4",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "bb6ef4a3-1f40-4416-a111-49957255eec9": {
       "record_id": "bb6ef4a3-1f40-4416-a111-49957255eec9",
       "content_hash": "3bba694aa5ec54b2808bd3d7085bced5",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "be46c149-7bd9-41db-a85f-7f350fddbe4a": {
       "record_id": "be46c149-7bd9-41db-a85f-7f350fddbe4a",
       "content_hash": "8142c783a271abe89bf0b60065e671fb",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "0f132a7f-03dc-48b9-8653-72a24bb35513": {
       "record_id": "0f132a7f-03dc-48b9-8653-72a24bb35513",
       "content_hash": "4e3a956f7b640015175905616269b59c",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "8c6bb51c-8518-4c14-81c7-019344728aee": {
       "record_id": "8c6bb51c-8518-4c14-81c7-019344728aee",
       "content_hash": "e648a5833ddd46d634d7adb24ce68100",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "c3549b04-71d4-4373-895f-1da123a85452": {
       "record_id": "c3549b04-71d4-4373-895f-1da123a85452",
       "content_hash": "64f2b0202f55e8f4c177bef41580fbe1",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "b50db0e3-5637-40f0-8cd4-7175bfeb8a9b": {
       "record_id": "b50db0e3-5637-40f0-8cd4-7175bfeb8a9b",
       "content_hash": "b6c88b839eed44aab1b34675f388de44",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "8e375070-6940-40b0-af5a-4cd15093971e": {
       "record_id": "8e375070-6940-40b0-af5a-4cd15093971e",
       "content_hash": "41622dff318410cb4a67d0dbecd886ba",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "73cb6c96-a47b-4637-8acd-2a6f5976cc2d": {
       "record_id": "73cb6c96-a47b-4637-8acd-2a6f5976cc2d",
       "content_hash": "3c49773b5a5d4783c513b2cf5f3da1cd",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "35a66810-e9c1-4622-8da4-28b41f7fd53d": {
       "record_id": "35a66810-e9c1-4622-8da4-28b41f7fd53d",
       "content_hash": "0e5ddfbbe494d97cc1035bedceae8cad",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "3be118fb-588f-4bae-9098-a50f60500893": {
       "record_id": "3be118fb-588f-4bae-9098-a50f60500893",
       "content_hash": "7ec4a9676886858a8f3abfbb833e700e",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "8d73a615-a772-4d28-8bd3-a81451391608": {
       "record_id": "8d73a615-a772-4d28-8bd3-a81451391608",
       "content_hash": "a92fef8a8cfd914a2d2e289c8164a319",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "77711b63-bcaf-4c8f-a514-596427cb9833": {
       "record_id": "77711b63-bcaf-4c8f-a514-596427cb9833",
       "content_hash": "529a8ee33b91342613649a21cf4501cc",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "93c41fdf-55e3-45f7-848a-610560407c41": {
       "record_id": "93c41fdf-55e3-45f7-848a-610560407c41",
       "content_hash": "557c1731d748bbeff37654fb7f686589",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "92cb33f7-83e8-4501-802e-e5fbacf885fb": {
       "record_id": "92cb33f7-83e8-4501-802e-e5fbacf885fb",
       "content_hash": "cce91174e0eb5fabd6a8314eb24923bf",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "e6387f2d-9af1-46c6-8e7a-fcd14b761e5e": {
       "record_id": "e6387f2d-9af1-46c6-8e7a-fcd14b761e5e",
       "content_hash": "489143fa3803b1462e290027f7128b52",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "4c106a60-fd68-439e-b83e-95404f71f826": {
       "record_id": "4c106a60-fd68-439e-b83e-95404f71f826",
       "content_hash": "a224982e1f12cb08124c3316f750b476",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "90784ca0-2b65-4b50-8367-7ed8e2ea226f": {
       "record_id": "90784ca0-2b65-4b50-8367-7ed8e2ea226f",
       "content_hash": "b897ceb5f3fc10410fb2c231df73f6cd",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "af6f2fe4-d312-4beb-8f37-984f3e891c5f": {
       "record_id": "af6f2fe4-d312-4beb-8f37-984f3e891c5f",
       "content_hash": "60a4e6aeaa3d86a559b83ab29d36803c",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "79848350-506f-4523-9db2-1ac1784d3134": {
       "record_id": "79848350-506f-4523-9db2-1ac1784d3134",
       "content_hash": "38a94dab5b14fabf765be296520b5446",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "11987f45-50c9-49b2-b9fb-dd874c803748": {
       "record_id": "11987f45-50c9-49b2-b9fb-dd874c803748",
       "content_hash": "f9a07f41f437693408c7cd4550a2511e",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "01f8e7a7-1f3d-4450-bad8-ada70921f60a": {
       "record_id": "01f8e7a7-1f3d-4450-bad8-ada70921f60a",
       "content_hash": "d3827a9ec6689018c207c0caf5e85ef6",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "dc865649-88b4-41fe-bfd1-300a94547c2a": {
       "record_id": "dc865649-88b4-41fe-bfd1-300a94547c2a",
       "content_hash": "f37fa44a49cd50419a7d54f245c8d483",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "4be898f4-3ff3-4463-a408-9fc502930d00": {
       "record_id": "4be898f4-3ff3-4463-a408-9fc502930d00",
       "content_hash": "1910174fe7723c758e39741f43776289",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "0cfb05df-7c70-45c8-b92d-ad2d00dd09f6": {
       "record_id": "0cfb05df-7c70-45c8-b92d-ad2d00dd09f6",
       "content_hash": "3608a97994e465b2d4d2d54ccb631fc0",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "e1950bc8-936b-46da-b334-adad0802aa11": {
       "record_id": "e1950bc8-936b-46da-b334-adad0802aa11",
       "content_hash": "7101c9b07a0c285ce479448efed3f3ff",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "c47cffbd-b734-4fb2-af2f-ba098430ab6c": {
       "record_id": "c47cffbd-b734-4fb2-af2f-ba098430ab6c",
       "content_hash": "a2f531e1e2ff79c93991f9ed99e717f2",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "ba0c138d-b0e9-433c-8007-2f4f8b980c68": {
       "record_id": "ba0c138d-b0e9-433c-8007-2f4f8b980c68",
       "content_hash": "675d2f2b7961742d220914d196f4871b",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "421f017a-89cf-4028-a42c-6691ffcb691e": {
       "record_id": "421f017a-89cf-4028-a42c-6691ffcb691e",
       "content_hash": "151e60351e2107bd3fee36d983e37631",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "a743db39-9018-4998-9501-971101c04773": {
       "record_id": "a743db39-9018-4998-9501-971101c04773",
       "content_hash": "829b3ef21e4b01b18f9e1f5597b6ffa0",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "02560a5b-0632-4af4-9e7f-af18c8af97c5": {
       "record_id": "02560a5b-0632-4af4-9e7f-af18c8af97c5",
       "content_hash": "fb1243b6589bf6e5340985b109b14cbe",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "0798db5e-8759-4719-861b-65b9f5e26eda": {
       "record_id": "0798db5e-8759-4719-861b-65b9f5e26eda",
       "content_hash": "c646f322ea09d8c18883918cfdbdb500",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "67de0992-c745-4374-94dc-9fef9db41b46": {
       "record_id": "67de0992-c745-4374-94dc-9fef9db41b46",
       "content_hash": "7d7d36e1da36622acbc45284a6f133ea",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "505fe7cb-514d-42ec-a4d4-12dd4fd077a3": {
       "record_id": "505fe7cb-514d-42ec-a4d4-12dd4fd077a3",
       "content_hash": "372dbb6406420c29c932a004acf977b6",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "f8cba5d0-02d9-4dcc-b3d2-c7a2aa6ba989": {
       "record_id": "f8cba5d0-02d9-4dcc-b3d2-c7a2aa6ba989",
       "content_hash": "c98092a0cd80ebe83399831cf15e89ab",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "86f079db-8bc7-41b8-b882-bae4d1eef82e": {
       "record_id": "86f079db-8bc7-41b8-b882-bae4d1eef82e",
       "content_hash": "d83a11adcdaf38b794b2ee1db86a1ea6",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "f5b2a49a-c5f3-477c-9559-aae528f15eeb": {
       "record_id": "f5b2a49a-c5f3-477c-9559-aae528f15eeb",
       "content_hash": "f3b9534a749e5f99eac6c6a6bc625495",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "d35ad67f-e7ab-43e6-9d0e-91474c7bb9c1": {
       "record_id": "d35ad67f-e7ab-43e6-9d0e-91474c7bb9c1",
       "content_hash": "2343b4f770d6d33f5c105cfdfc6d1907",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "b6bcfa90-7621-47d1-b062-12086ff61bd3": {
       "record_id": "b6bcfa90-7621-47d1-b062-12086ff61bd3",
       "content_hash": "1ecadb0257b436fe281d6fa83ad1dea1",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "196240f1-dcb7-4939-bbbb-0438d313b173": {
       "record_id": "196240f1-dcb7-4939-bbbb-0438d313b173",
       "content_hash": "24ee6e96453e7a8f92045f863cdc84e1",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "16a8e370-ea24-421f-9398-9598b2043487": {
       "record_id": "16a8e370-ea24-421f-9398-9598b2043487",
       "content_hash": "f90d2aeb5fd42e9b134629285fb3a979",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "28825145-668c-4dfd-af0c-7723fb77576e": {
       "record_id": "28825145-668c-4dfd-af0c-7723fb77576e",
       "content_hash": "3a5c69498078628668a0fe42b7435deb",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "934b4141-bcf6-4834-a982-327f1ea3e893": {
       "record_id": "934b4141-bcf6-4834-a982-327f1ea3e893",
       "content_hash": "7915b7991d90f49d776625e4a289cf3f",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "942d3c95-0f94-48c8-b50f-8933b8f42488": {
       "record_id": "942d3c95-0f94-48c8-b50f-8933b8f42488",
       "content_hash": "e7ed50de3eebaa3576dc1f2061e063ae",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     },
     "f25607a9-7c89-4d0b-b9a5-b82953885053": {
       "record_id": "f25607a9-7c89-4d0b-b9a5-b82953885053",
       "content_hash": "da67f103ef0d41477eba28df5ad42c00",
       "platform": "credly",
-      "timestamp": "2026-12-04T12:27:40.824046+00:00"
+      "timestamp": "2026-12-05T05:38:25.726918+00:00"
     }
   }
 }
