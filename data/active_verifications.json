@@ -899,6 +899,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xucak-ponuv-tybog-pevud-tapic": {
+    "last_verified_at": "2026-12-06T11:22:29.488277+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xucam-kodyv-topes-fuvut-dufev": {
     "last_verified_at": "2026-11-27T11:29:38.249048+00:00",
     "http_status": 200,
@@ -967,6 +973,12 @@
   },
   "https://badger.learning.sap.com/verify/xukap-fomyc-seret-pyluf-mokel": {
     "last_verified_at": "2026-11-27T11:29:16.903596+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xulup-garak-rafut-refot-mipyd": {
+    "last_verified_at": "2026-12-06T11:22:28.916561+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1049,6 +1061,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xuviv-pamul-cupod-kison-hefih": {
+    "last_verified_at": "2026-12-06T11:22:29.738714+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xuvov-cufol-mypim-puhag-hivul": {
     "last_verified_at": "2026-11-27T14:29:20.753200+00:00",
     "http_status": 200,
@@ -1123,6 +1141,12 @@
   },
   "https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal": {
     "last_verified_at": "2026-11-29T11:28:32.793451+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xykus-docef-pivyt-mukub-takyf": {
+    "last_verified_at": "2026-12-06T11:22:28.666401+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -16670,6 +16694,30 @@
   },
   "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29734400?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share": {
     "last_verified_at": "2026-11-27T11:29:14.053483+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30106610": {
+    "last_verified_at": "2026-12-06T11:22:29.164037+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30130868": {
+    "last_verified_at": "2026-12-06T11:22:28.913618+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30130868?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share": {
+    "last_verified_at": "2026-12-06T11:22:29.414555+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30145235": {
+    "last_verified_at": "2026-12-06T11:22:28.665414+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"

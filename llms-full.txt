@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-06 05:19 UTC
+> **Last Generated:** 2026-12-06 11:22 UTC
 
 --- BEGIN FILE: README.md ---
 
