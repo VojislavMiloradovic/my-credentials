@@ -1,17 +1,18 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 447 records.
+This document represents a unified, verifiable list of all 448 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-05T04:56:52.602417+00:00 -->
+<!-- retrieved_at: 2026-12-06T03:56:41.455332+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-05 | [Arcade Simulator: Cloud Network Engineer](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30145235) | Google Cloud | Google Skill Badge |
 | 2026-12-04 | ['Tis the Season](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30130868) | Google Cloud | Google Skill Badge |
 | 2026-12-03 | [[DEPRECATED] Media Rendering with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30106610) | Google Cloud | Google Skill Badge |
 | 2026-11-18 | [Google Cloud Architecture: Design Principles](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29734400) | Google Cloud | Google Skill Badge |

@@ -62,8 +62,8 @@ Showing latest 10 of 5,096 achievements. View full dataset via [Platform Archive
 
 **Public Profile:** [Verify Google Skills Profile](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b)
 
-**Total Portfolio Credentials:** 447
-**Total Verified Skills Mapped:** 446
+**Total Portfolio Credentials:** 448
+**Total Verified Skills Mapped:** 447
 
 #### Google Skills Learning Statistics
 
@@ -79,10 +79,11 @@ Showing latest 10 of 5,096 achievements. View full dataset via [Platform Archive
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 447 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2026-12-part-10.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-10.md)), or [Monolithic File](./archives/google-skills-complete.md).
+Showing latest 10 of 448 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2026-12-part-10.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-10.md)), or [Monolithic File](./archives/google-skills-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-05 | [Arcade Simulator: Cloud Network Engineer](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30145235) | Google Cloud | Google Skill Badge |
 | 2026-12-04 | ['Tis the Season](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30130868) | Google Cloud | Google Skill Badge |
 | 2026-12-03 | [[DEPRECATED] Media Rendering with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30106610) | Google Cloud | Google Skill Badge |
 | 2026-11-18 | [Google Cloud Architecture: Design Principles](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29734400) | Google Cloud | Google Skill Badge |
@@ -92,7 +93,6 @@ Showing latest 10 of 447 credentials. View full dataset via [Platform Archive In
 | 2026-11-17 | [Use Gemini for Legal Regulatory Horizon Scanning](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714184) | Google Cloud | Google Skill Badge |
 | 2026-11-17 | [Agentic Engineering: Build and Ship](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29714099) | Google Cloud | Google Skill Badge |
 | 2026-11-17 | [Customer Experience Agent Studio: Design and Test Solutions](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29713164) | Google Cloud | Google Skill Badge |
-| 2026-11-17 | [Accelerate Agent Development with Antigravity and Agents CLI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29712979) | Google Cloud | Google Skill Badge |
 <!-- GOOGLE_SKILLS_END -->
 
 ## Amazon Web Services Credentials
