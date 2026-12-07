@@ -2,1040 +2,1040 @@
   "platform": "google-developer",
   "stream_id": "public_badges",
   "record_count": 172,
-  "created_at": "2026-12-05T06:05:48.550620+00:00",
+  "created_at": "2026-12-07T06:18:55.245609+00:00",
   "fingerprint_schema_version": 3,
   "fingerprints": {
     "Android Basics Compose Unit 8 Pathway 2": {
       "record_id": "Android Basics Compose Unit 8 Pathway 2",
       "content_hash": "ceb9858826e6660b9b92942817ef4fb3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Engage Users With Firebase": {
       "record_id": "Engage Users With Firebase",
       "content_hash": "b15c808e708f2b0275bd251aae383ac0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "GDG Belgrade": {
       "record_id": "GDG Belgrade",
       "content_hash": "f7cdf46fd8252624110d00865119ffb8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 2 Pathway 1": {
       "record_id": "Android Basics Compose Unit 2 Pathway 1",
       "content_hash": "20e3c263a4e3d995626ccca913ebd581",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 8": {
       "record_id": "Android Development With Kotlin 8",
       "content_hash": "c27134b8f2e9d4418e8e2da7de986b3c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 4 Pathway 2": {
       "record_id": "Android Basics Compose Unit 4 Pathway 2",
       "content_hash": "d4f2acc58e2f6db2abe928774a7bba99",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Gear": {
       "record_id": "Gear",
       "content_hash": "470dc3842184569d57f784a667836696",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Android Jetpack": {
       "record_id": "Firebase Android Jetpack",
       "content_hash": "6471e458c12e6497e68cb76b34b7d26d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Jetpack Compose For Android Developers 1": {
       "record_id": "Jetpack Compose For Android Developers 1",
       "content_hash": "95e9135b3d8f1ae8fa4c48de6ff5020d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 5 Pathway 1": {
       "record_id": "Android Basics Compose Unit 5 Pathway 1",
       "content_hash": "8a3743bf29302740596df684cff0d10f",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Accelerated Machine Learning With Google Cloud And Nvidia": {
       "record_id": "Accelerated Machine Learning With Google Cloud And Nvidia",
       "content_hash": "f9c728759545fb4dab6beee2f8c0017f",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Html": {
       "record_id": "Learn Html",
       "content_hash": "1cfa7c56088c2f92725df907bdfede40",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Object Detection": {
       "record_id": "Get Started Object Detection",
       "content_hash": "ae802c3ad3945e8aa70eadf9f99cbbcf",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Jetpack Compose For Android Developers 3": {
       "record_id": "Jetpack Compose For Android Developers 3",
       "content_hash": "e6a61caa995ce99215eadc852f5572c9",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Speed Up Data Analytics Gpus": {
       "record_id": "Speed Up Data Analytics Gpus",
       "content_hash": "7625d56849baf3c6b4955cbd33630878",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Continuous Integration": {
       "record_id": "Firebase Continuous Integration",
       "content_hash": "5a8b2cf58b64c1ce839523c5685d5cc8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 13": {
       "record_id": "Android Development With Kotlin 13",
       "content_hash": "a400da3d731f2e989c9b9f15b38a4d85",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Data Cards Playbook": {
       "record_id": "Data Cards Playbook",
       "content_hash": "be360be930a4a32f958d368b8b3442ce",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 10": {
       "record_id": "Android Development With Kotlin 10",
       "content_hash": "acd26619177de33663497f60625d4bd8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "First Playlist": {
       "record_id": "First Playlist",
       "content_hash": "0aebecda61259947a9a69f64e2776079",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Buildings And Rooftops": {
       "record_id": "Buildings And Rooftops",
       "content_hash": "50037ffe98693251f24aaa18aa124cdc",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Implement Material Design With Material Components": {
       "record_id": "Implement Material Design With Material Components",
       "content_hash": "e24b2ceb25ae20a6c1b0141b454e0406",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Flutter Advanced": {
       "record_id": "Firebase Flutter Advanced",
       "content_hash": "b59d68e148c0ace6fea2e8c623f32041",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Tensorflow": {
       "record_id": "Tensorflow",
       "content_hash": "a584c6e8a99141af5e1de39dd869194e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 8": {
       "record_id": "Android 11 Week 8",
       "content_hash": "66b690a148d1460deb5a29c12cb42e6e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 9 2": {
       "record_id": "Android 11 Week 9 2",
       "content_hash": "8aa09780b0bfc22fcf7b5f27926d5256",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 12": {
       "record_id": "Android Development With Kotlin 12",
       "content_hash": "cbd8ec6fadfd9611ca6073caced72c58",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Angular Realtime": {
       "record_id": "Firebase Angular Realtime",
       "content_hash": "946f9a796d76cbec6e952385c0979607",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Games Ai 101": {
       "record_id": "Games Ai 101",
       "content_hash": "f48f30e5f54f9be0d7818bc167406990",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Responsive Design": {
       "record_id": "Learn Responsive Design",
       "content_hash": "65aeda2d3118674441bc0a4e014aa7b7",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Pwa": {
       "record_id": "Learn Pwa",
       "content_hash": "e6065d778df271c213ec492653abb4d3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Getting Started With Gmp": {
       "record_id": "Getting Started With Gmp",
       "content_hash": "fbfc53da5e9fd63f450b0c94587b190a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Performance Monitoring": {
       "record_id": "Firebase Performance Monitoring",
       "content_hash": "026e3088724c7d0b63f37a8ecfebf43d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Image Classification Web": {
       "record_id": "Image Classification Web",
       "content_hash": "3ca869f2158b3cf7b9292f62486af3aa",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Accessibility": {
       "record_id": "Learn Accessibility",
       "content_hash": "d5c2fff49b4aa24865e7c86cae14f23b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Web Vitals": {
       "record_id": "Web Vitals",
       "content_hash": "7c5db97b6c259c2be593ecd4674af034",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Going Further Image Product Search": {
       "record_id": "Going Further Image Product Search",
       "content_hash": "7185d45b09a804c3237489ca9f8935df",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Business Messages Location": {
       "record_id": "Business Messages Location",
       "content_hash": "c11ffaa584779b716311756228e2a59e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 6 Pathway 1": {
       "record_id": "Android Basics Compose Unit 6 Pathway 1",
       "content_hash": "a03687e7f392f2403a05a35d8f1bb24a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 4": {
       "record_id": "Android 11 Week 4",
       "content_hash": "0af51e64008473ccf1833b9efe048296",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ecommerce Serverless Django": {
       "record_id": "Ecommerce Serverless Django",
       "content_hash": "7ce416e8b15f49679002e637296b000c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 1 Pathway 1": {
       "record_id": "Android Basics Compose Unit 1 Pathway 1",
       "content_hash": "ad22f3a3c80042d30deb521ebfa1fe58",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Fast Stable Apps With Firebase": {
       "record_id": "Fast Stable Apps With Firebase",
       "content_hash": "8e334f22cd74394d8aa20318119f7157",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Forms": {
       "record_id": "Learn Forms",
       "content_hash": "e06839e06cafa3b1f05f5219ffaf909e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Passkeys": {
       "record_id": "Passkeys",
       "content_hash": "3ee924794a36ab50ad517926ac7133ba",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 9 1": {
       "record_id": "Android 11 Week 9 1",
       "content_hash": "b3b1d93f5bef9fb5c1638ce2a2b38e85",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "2021 Member": {
       "record_id": "2021 Member",
       "content_hash": "95ed5895aba6ce0a67814d4dcbdcbca5",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 6 Pathway 3": {
       "record_id": "Android Basics Compose Unit 6 Pathway 3",
       "content_hash": "855132c0e498f1608910e425b0b7258e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin": {
       "record_id": "Android Development With Kotlin",
       "content_hash": "dc7c90d30b55c6ed12f3fd8d0a5a073d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Registered": {
       "record_id": "Registered",
       "content_hash": "825d4c68940546419811b6bf0ed86b2a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Flutter Realtime": {
       "record_id": "Firebase Flutter Realtime",
       "content_hash": "0deb88a3bd9d8c776f7d039366370029",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 9": {
       "record_id": "Android Development With Kotlin 9",
       "content_hash": "8416bb371bdccb7b5bb18ac24ce86e3c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Places Android": {
       "record_id": "Places Android",
       "content_hash": "b7b3c02d2d1c98ee29b6815e2bee1be9",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Object Detection Android": {
       "record_id": "Object Detection Android",
       "content_hash": "fdbef196fb5d73779db19a592ab54f08",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 10": {
       "record_id": "Android 11 Week 10",
       "content_hash": "25ae77fce901a6021063285c38de3dad",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Passkeys Web 2": {
       "record_id": "Passkeys Web 2",
       "content_hash": "e47abc68e53151663679aa4c26f08cb3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Javascript": {
       "record_id": "Learn Javascript",
       "content_hash": "c4df8cba80f01dec487d58cefcf8ac30",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 7": {
       "record_id": "Android 11 Week 7",
       "content_hash": "956cb2ae95aa77d53fd1112f31c4fc0b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Milestone1": {
       "record_id": "Milestone1",
       "content_hash": "2cc3e63f5452fe73476134bae16bffe5",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 5 Pathway 2": {
       "record_id": "Android Basics Compose Unit 5 Pathway 2",
       "content_hash": "3cb1dad1297f56c4ffb11efcd6ae9bd0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Gemini 101": {
       "record_id": "Ai Gemini 101",
       "content_hash": "35acfb45dabd7c7d8f9a609cddb5681d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Images": {
       "record_id": "Learn Images",
       "content_hash": "4a3dd4b6e1ee4edb1eebea4bb949a0cd",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Jetpack Compose For Android Developers 2": {
       "record_id": "Jetpack Compose For Android Developers 2",
       "content_hash": "856b9df2d9ac582a30c97421b43f4990",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 11": {
       "record_id": "Android Development With Kotlin 11",
       "content_hash": "c25605553372eb86019c324212447826",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Earned Badge": {
       "record_id": "Earned Badge",
       "content_hash": "f229db3d7744e3f9c113676958f25c73",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Location Awareness In Apps": {
       "record_id": "Location Awareness In Apps",
       "content_hash": "1c8d18873f9de086be109e859dd2d31e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Regression Ios": {
       "record_id": "Regression Ios",
       "content_hash": "49c5c8fc291cc18d3314bcbd67b04086",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 4 Pathway 3": {
       "record_id": "Android Basics Compose Unit 4 Pathway 3",
       "content_hash": "5e0c76880c124ab8275e2cdd6d7b8d2c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 4 Pathway 1": {
       "record_id": "Android Basics Compose Unit 4 Pathway 1",
       "content_hash": "7b402a478b5a8ab12ca186127e1c8857",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Maps": {
       "record_id": "Maps",
       "content_hash": "6528c93eafc049edc4c7bfebef29e2d8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "App Actions": {
       "record_id": "App Actions",
       "content_hash": "fc2bb981d1f5edaed13f8ee3c7b4b5b7",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Cloud Containerize Deploy Spring Boot": {
       "record_id": "Cloud Containerize Deploy Spring Boot",
       "content_hash": "98d3b4c9b2f415a2d079ecddfc6ab234",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Going Further Audio Classification": {
       "record_id": "Going Further Audio Classification",
       "content_hash": "2c965690bf1ec17e6f8055a430729af3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 1": {
       "record_id": "Android Development With Kotlin 1",
       "content_hash": "cef2f209699265404e27d4d4c9fdd66f",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 1 Pathway 3": {
       "record_id": "Android Basics Compose Unit 1 Pathway 3",
       "content_hash": "e763c6cb10c48a8536503cc0da23d74f",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Studio": {
       "record_id": "Firebase Studio",
       "content_hash": "f65bf09b84416d31011f90629911d1b4",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Performance": {
       "record_id": "Learn Performance",
       "content_hash": "5d35a9550efd5ce27248f87f3a92643b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Testing": {
       "record_id": "Learn Testing",
       "content_hash": "1bf9acf8b43e1f7ba73ca3339bf26c16",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Improve User Experience": {
       "record_id": "Improve User Experience",
       "content_hash": "84d66b98444553e01b5511ba32d3beb2",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Material Design Web": {
       "record_id": "Material Design Web",
       "content_hash": "c7cc96601f54e6e1bd1d03528b031786",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Text Classification Web": {
       "record_id": "Get Started Text Classification Web",
       "content_hash": "a5031b4dbb30a9bb3b15ed8449145c90",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Add Firebase To Flutter": {
       "record_id": "Add Firebase To Flutter",
       "content_hash": "3e4fc4dfc21431919ed59f126f56c8da",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Llm On Android": {
       "record_id": "Llm On Android",
       "content_hash": "b8fa80678df0095451a249f5acb53676",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Fugu Apis": {
       "record_id": "Fugu Apis",
       "content_hash": "f73ed066ce48bcce6a392fed1e04053e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Mobile Text Classification": {
       "record_id": "Get Started Mobile Text Classification",
       "content_hash": "da9f5a8fb83ebe4a4351aa623430fcd2",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 6 Pathway 2": {
       "record_id": "Android Basics Compose Unit 6 Pathway 2",
       "content_hash": "15ac5e6b7aa194f8dd4ca43e9030929e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Data Visualization On Maps": {
       "record_id": "Data Visualization On Maps",
       "content_hash": "b286f2264468d388ecf5f8f3a67526b0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Jetpack Compose For Android Developers 4": {
       "record_id": "Jetpack Compose For Android Developers 4",
       "content_hash": "7eed200296f705dade9ffaca38b60b32",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Ai": {
       "record_id": "Learn Ai",
       "content_hash": "5225d463df941c81f75a993e70cadb76",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 3 Pathway 3": {
       "record_id": "Android Basics Compose Unit 3 Pathway 3",
       "content_hash": "64abab64ee024574dfb5ef493e93ffc3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Evals": {
       "record_id": "Ai Evals",
       "content_hash": "b37ab11f6d6f995c17de91aacd23d10d",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Messaging With Firebase": {
       "record_id": "Messaging With Firebase",
       "content_hash": "518a7e30971da4a8892d18a028a23a3f",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 6": {
       "record_id": "Android 11 Week 6",
       "content_hash": "ea3710a494bb9d7237a04752230f7617",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Going Further Object Detection": {
       "record_id": "Going Further Object Detection",
       "content_hash": "6fa801e08a329b4abd951d279c48e5a4",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Enterprise Build Apps": {
       "record_id": "Android Enterprise Build Apps",
       "content_hash": "a7059065fb537cbd29ef4ca1ae9afbf1",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Make Your Android App Accessible": {
       "record_id": "Make Your Android App Accessible",
       "content_hash": "7b635031b427cdc29cb195c989c7d601",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Nvidia Deploy With Gen Ai": {
       "record_id": "Nvidia Deploy With Gen Ai",
       "content_hash": "875358eaf404889d69fda7a3a7ede3d3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Build Apps": {
       "record_id": "Build Apps",
       "content_hash": "d0f5911358150a1dea91dfd140ceb13e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 5": {
       "record_id": "Android 11 Week 5",
       "content_hash": "6f4a5d821d20e9f3af6704191c16f007",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Text Classification Flutter": {
       "record_id": "Text Classification Flutter",
       "content_hash": "3fd648c5d2bd22b82bfde9b99376bbe9",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 2": {
       "record_id": "Android Development With Kotlin 2",
       "content_hash": "9d754f4d3f4e169b253a705679cd994b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Mfa Security Rules": {
       "record_id": "Firebase Mfa Security Rules",
       "content_hash": "3849567c2bead52e897778b523850706",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Crossword": {
       "record_id": "Crossword",
       "content_hash": "30f5f5f0f6db1e604390c2d5aeb5a6df",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Activity Embedding": {
       "record_id": "Activity Embedding",
       "content_hash": "2138da80018115d12a664735527beaf3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Crashlytics Analytics": {
       "record_id": "Firebase Crashlytics Analytics",
       "content_hash": "75c487f29bc828096f5fb4d064c1437c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Remote Config": {
       "record_id": "Firebase Remote Config",
       "content_hash": "8a8c8938d3233877712a8903157822aa",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 3 Pathway 1": {
       "record_id": "Android Basics Compose Unit 3 Pathway 1",
       "content_hash": "ab508e0dcf42012fe7bcef47760b12a0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Security Layers": {
       "record_id": "Firebase Security Layers",
       "content_hash": "0b79ed49d5d349fad8d5f40e794d4c94",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Going Further Image Classification": {
       "record_id": "Going Further Image Classification",
       "content_hash": "b1bd4d5ab4f0e514103d2cbefd4d4817",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Going Further Text Classification Web": {
       "record_id": "Going Further Text Classification Web",
       "content_hash": "b96a4e03bfbadc64417039f3ff175c53",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Models On Gpu Intro": {
       "record_id": "Ai Models On Gpu Intro",
       "content_hash": "f5d118bd1286fe655af08ea7eee1333c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 2": {
       "record_id": "Android 11 Week 2",
       "content_hash": "81f58b0c5ea17a3f94d0463d3c9f6d82",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Pay": {
       "record_id": "Pay",
       "content_hash": "32fad69d88da13495b13e798b50e9ce7",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ecommerce Microservices Kubernetes": {
       "record_id": "Ecommerce Microservices Kubernetes",
       "content_hash": "d69f1b2be45850f1631ba68b2e074a8b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Powered Content Search": {
       "record_id": "Ai Powered Content Search",
       "content_hash": "3716409af73762aac8eadaf58a00ba95",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 6": {
       "record_id": "Android Development With Kotlin 6",
       "content_hash": "3af8f90e3d6f0fa602b7abad0ed1410c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Kotlin Multiplatform": {
       "record_id": "Kotlin Multiplatform",
       "content_hash": "189ca09777984258787cb6f2ca338d47",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Three Tier Cloud Run": {
       "record_id": "Three Tier Cloud Run",
       "content_hash": "b2904d7a8837c486f015e0ddfb2de1cb",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 11 1": {
       "record_id": "Android 11 Week 11 1",
       "content_hash": "43d9a38e0f971e77fd96f6973725e66a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 4": {
       "record_id": "Android Development With Kotlin 4",
       "content_hash": "bae4fecdfa8ce5ef6ebf9242ec195c43",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 7": {
       "record_id": "Android Development With Kotlin 7",
       "content_hash": "e1f6f34af1bc1888e185c1523436dede",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Gpay For Web": {
       "record_id": "Gpay For Web",
       "content_hash": "4142db4ed9fc77f3147c7371f90b34b3",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Image Classification": {
       "record_id": "Get Started Image Classification",
       "content_hash": "233a709d299f680849605da355fecb6a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Identity": {
       "record_id": "Identity",
       "content_hash": "f8575a5e7514e7e54050f3f277e64c67",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Css": {
       "record_id": "Learn Css",
       "content_hash": "275f641bd58e7c70e340689420050ed0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Firestore Leaderboards": {
       "record_id": "Firebase Firestore Leaderboards",
       "content_hash": "97a017eed9c4d6daf7c064fd729516a1",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Discovery": {
       "record_id": "Discovery",
       "content_hash": "8dc51577c9ea69eb9a9820959ae2a62a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Cross Platform Apps With Angular": {
       "record_id": "Cross Platform Apps With Angular",
       "content_hash": "092861ff3e418bfcc5cda904ca1ae91a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Pwa Push Notifications": {
       "record_id": "Pwa Push Notifications",
       "content_hash": "99738080b20686615b55829c08158eab",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Aog Smart Home": {
       "record_id": "Aog Smart Home",
       "content_hash": "db41bfda59ca70524cff43b7fb66d71e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Local Development With Emulator Suite": {
       "record_id": "Local Development With Emulator Suite",
       "content_hash": "cd7c31eb3058307bfe8f7527378d8bde",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 3 Pathway 2": {
       "record_id": "Android Basics Compose Unit 3 Pathway 2",
       "content_hash": "e2d6da9f3bc28c3ac7859642e65ac222",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Audio Classification": {
       "record_id": "Get Started Audio Classification",
       "content_hash": "48af7b6e65939723a3bed8a44e58bfce",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learn Privacy": {
       "record_id": "Learn Privacy",
       "content_hash": "da21907c09435e4bad28c66cfd4cb9e1",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 8 Pathway 1": {
       "record_id": "Android Basics Compose Unit 8 Pathway 1",
       "content_hash": "d07c7ec51cced1a53bf8d17fde4c88da",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "App Check": {
       "record_id": "App Check",
       "content_hash": "7ab682f8375a2260907ee6fb1f5dee73",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Learnings": {
       "record_id": "Learnings",
       "content_hash": "daa9fe9c7f18078b05ae734d0ef47c41",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Applied Ml With Keras": {
       "record_id": "Applied Ml With Keras",
       "content_hash": "c7542e4306536edde3174e0dbc82ad05",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Apps Script": {
       "record_id": "Apps Script",
       "content_hash": "2cf67410edc920f279271d48f5d0db8a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 2 Pathway 3": {
       "record_id": "Android Basics Compose Unit 2 Pathway 3",
       "content_hash": "0c3efbc03a55314c06b42d2b99c9bc04",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 7 Pathway 1": {
       "record_id": "Android Basics Compose Unit 7 Pathway 1",
       "content_hash": "0e37fba0ad95a2dd1492ae703a6e6208",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Jetpack Compose For Android Developers 5": {
       "record_id": "Jetpack Compose For Android Developers 5",
       "content_hash": "288a021436fadb1847fbb0b81f593fd0",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Maintainable Scalable Web Apps": {
       "record_id": "Maintainable Scalable Web Apps",
       "content_hash": "a5ade716cbb9856ad19c21da73fe4792",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Created Profile": {
       "record_id": "Created Profile",
       "content_hash": "178da497443e220305f69b02b507b6ae",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Web Apps With Firebase": {
       "record_id": "Web Apps With Firebase",
       "content_hash": "3460012f09d081524e2e30808e2203b8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Image Product Search": {
       "record_id": "Get Started Image Product Search",
       "content_hash": "82ad8e10fc939bf9ac86541f655c8178",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 1": {
       "record_id": "Android 11 Week 1",
       "content_hash": "d34ff19af5e1efec9cbdfc552d8f4408",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Gemini Getting Started Web": {
       "record_id": "Ai Gemini Getting Started Web",
       "content_hash": "a2ada781ff4f9ae8eb458d4b35f60bbe",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Ai Gemini Images": {
       "record_id": "Ai Gemini Images",
       "content_hash": "caaee41c45346ed43ce60ae9add9bbad",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 3": {
       "record_id": "Android Development With Kotlin 3",
       "content_hash": "fdc0df7dc94764cf3a8229486de3a311",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android 11 Week 3": {
       "record_id": "Android 11 Week 3",
       "content_hash": "5ec9b1f17d4f3a7be7db1cd079d0726c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 1 Pathway 2": {
       "record_id": "Android Basics Compose Unit 1 Pathway 2",
       "content_hash": "dd91679f8d241147cad11be5cce10639",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get To Know Cloud Firestore": {
       "record_id": "Get To Know Cloud Firestore",
       "content_hash": "b6e6bab6b1625ce15ffe0faf7c154205",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started Gmp Ios": {
       "record_id": "Get Started Gmp Ios",
       "content_hash": "e9b608e3b320d11acc0d9c62a3da2f77",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Agent Intro": {
       "record_id": "Agent Intro",
       "content_hash": "1d00445ee96b65caff1cbd1b927b914e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Firebase Extensions Gemini": {
       "record_id": "Firebase Extensions Gemini",
       "content_hash": "77ccfc3bfa26a68a4d8e51961ba1164b",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Womens Online Safety": {
       "record_id": "Womens Online Safety",
       "content_hash": "fc1d9185b760657c4114271cefe9311a",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Development With Kotlin 5": {
       "record_id": "Android Development With Kotlin 5",
       "content_hash": "21e2296d6ef8e1a0407644214396b8c1",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Get Started With Gmp Android": {
       "record_id": "Get Started With Gmp Android",
       "content_hash": "450bbd76ded9ef1d526b597cef8590fd",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Gca Agents": {
       "record_id": "Gca Agents",
       "content_hash": "6d8762f6c5ca9ce94d70765cfbc7f839",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Semantics And Depth": {
       "record_id": "Semantics And Depth",
       "content_hash": "789487d4285b0d16b3bd15fe40ff85ae",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Member": {
       "record_id": "Member",
       "content_hash": "8fe9fa6e47b7a88434d7f1e518903d99",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Nvidia Developer": {
       "record_id": "Nvidia Developer",
       "content_hash": "5704240fef0d8eb52e857f452bceef69",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Webrtc Media Capture": {
       "record_id": "Webrtc Media Capture",
       "content_hash": "88d6c874a1370239d416f8dadefc7096",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Architecture": {
       "record_id": "Android Architecture",
       "content_hash": "58340562883b1c7748c0a7103262d4b8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Actions On Google": {
       "record_id": "Actions On Google",
       "content_hash": "7ecd6a4694a2744dfe5c67bfd2fceb7c",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Passkeys Web": {
       "record_id": "Passkeys Web",
       "content_hash": "c1ef9259b58dde7a4cb0871746bc2379",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Android Basics Compose Unit 2 Pathway 2": {
       "record_id": "Android Basics Compose Unit 2 Pathway 2",
       "content_hash": "78f64558a3c56b8cc056dc097bf96f8e",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Chatbots 201": {
       "record_id": "Chatbots 201",
       "content_hash": "c1c348451347f39a9da992cb74374906",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Cloud Run Serverless Computing": {
       "record_id": "Cloud Run Serverless Computing",
       "content_hash": "2e415b8337c93576967e35f833611f42",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Springboot": {
       "record_id": "Springboot",
       "content_hash": "47b414548a5a6f7213290fe2d12854b8",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     },
     "Intro To Flutter": {
       "record_id": "Intro To Flutter",
       "content_hash": "b8a7d1a0dcd3ad7b0538a24de4bba607",
       "platform": "google-developer",
-      "timestamp": "2026-12-05T06:05:48.549705+00:00"
+      "timestamp": "2026-12-07T06:18:55.244944+00:00"
     }
   }
 }
