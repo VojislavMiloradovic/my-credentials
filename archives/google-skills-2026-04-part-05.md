@@ -16,7 +16,7 @@ artifacts: complete, index
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
 | 2026-04-26 | [Google AI for Finance Professionals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816077) | Google Cloud | Google Skill Badge |
-| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23815777) | Google Cloud | Google Skill Badge |
+| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23815777) | Google Cloud | Google Skill Badge |
 | 2026-04-25 | [L300 Google Distributed Cloud air-gapped](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23803015) | Google Cloud | Google Skill Badge |
 | 2026-04-24 | [Data Studio Pro Essentials](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23789385) | Google Cloud | Google Skill Badge |
 | 2026-04-24 | [Responsible AI for Digital Leaders with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23787456) | Google Cloud | Google Skill Badge |
@@ -44,7 +44,7 @@ artifacts: complete, index
 | 2026-04-10 | [Network Observability on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537866) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Agent Assist and its Gen AI Capabilities](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537711) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Architect Gemini Enterprise for Customer Experience](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537383) | Google Cloud | Google Skill Badge |
-| 2026-04-09 | [Create Your First Gemini Enterprise Application](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515615) | Google Cloud | Google Skill Badge |
+| 2026-04-09 | [Create Your First Gemini Application](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515615) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [Enterprise Agents and Use Cases](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515527) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [[DEPRECATED] Introduction to AI Agents](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515484) | Google Cloud | Google Skill Badge |
 | 2026-04-08 | [Manage Agent Memory and State](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23498280) | Google Cloud | Google Skill Badge |
