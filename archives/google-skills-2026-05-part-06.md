@@ -36,7 +36,7 @@ artifacts: complete, index
 | 2026-05-14 | [AI Boost Bites: Build Your AI Strategic Partner](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171360) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [[Deprecated] AI Boost Bites: Build a Custom AI Teammate](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171337) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [[Deprecated] AI Boost Bites: Your Personal AI Study Partner](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171302) | Google Cloud | Google Skill Badge |
-| 2026-05-14 | [AI Boost Bites: Shareable Gems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171278) | Google Cloud | Google Skill Badge |
+| 2026-05-14 | [AI Boost Bites: Shareable Skills](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171278) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [AI Boost Bites: Your AI Chart Detective](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171233) | Google Cloud | Google Skill Badge |
 | 2026-05-12 | [Innovating with Data and Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24123090) | Google Cloud | Google Skill Badge |
 | 2026-05-07 | [Build a Certification Study Guide: PCDOE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24020912) | Google Cloud | Google Skill Badge |

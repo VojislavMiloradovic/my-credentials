@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-08 09:24 UTC
+> **Last Generated:** 2026-12-09 08:16 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -4265,7 +4265,7 @@ This document represents a unified, verifiable list of all 448 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-08T08:51:16.605760+00:00 -->
+<!-- retrieved_at: 2026-12-09T08:16:29.070679+00:00 -->
 
 ## Verified Records Archive
 
@@ -4306,7 +4306,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2026-10-26 | [Trick-or-Metric](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29133690) | Google Cloud | Google Skill Badge |
 | 2026-10-21 | [Responsible AI for Developers: Privacy & Safety](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29001105) | Google Cloud | Google Skill Badge |
 | 2026-10-21 | [Integrate Applications with Gemini on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29000448) | Google Cloud | Google Skill Badge |
-| 2026-10-17 | [MLOps with Agent Platform: Manage Features](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28927506) | Google Cloud | Google Skill Badge |
+| 2026-10-17 | [Machine Learning Operations (MLOps): Manage Features](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28927506) | Google Cloud | Google Skill Badge |
 | 2026-10-17 | [Introduction to AI and Machine Learning on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28926914) | Google Cloud | Google Skill Badge |
 | 2026-10-13 | [Developing Applications with Cloud Run on Google Cloud: Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28830363) | Google Cloud | Google Skill Badge |
 | 2026-10-13 | [Serving Multimedia Content with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/28829629) | Google Cloud | Google Skill Badge |
@@ -4449,7 +4449,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2026-05-14 | [AI Boost Bites: Build Your AI Strategic Partner](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171360) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [[Deprecated] AI Boost Bites: Build a Custom AI Teammate](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171337) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [[Deprecated] AI Boost Bites: Your Personal AI Study Partner](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171302) | Google Cloud | Google Skill Badge |
-| 2026-05-14 | [AI Boost Bites: Shareable Gems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171278) | Google Cloud | Google Skill Badge |
+| 2026-05-14 | [AI Boost Bites: Shareable Skills](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171278) | Google Cloud | Google Skill Badge |
 | 2026-05-14 | [AI Boost Bites: Your AI Chart Detective](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24171233) | Google Cloud | Google Skill Badge |
 | 2026-05-12 | [Innovating with Data and Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24123090) | Google Cloud | Google Skill Badge |
 | 2026-05-07 | [Build a Certification Study Guide: PCDOE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/24020912) | Google Cloud | Google Skill Badge |
@@ -4493,7 +4493,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2026-04-18 | [[DEPRECATED] Gemini for end-to-end SDLC](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23677349) | Google Cloud | Google Skill Badge |
 | 2026-04-18 | [Implement Cloud Next Generation Firewall](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23670599) | Google Cloud | Google Skill Badge |
 | 2026-04-17 | [Quiz: GDC Air-Gapped Practitioner Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23659912) | Google Cloud | Google Skill Badge |
-| 2026-04-16 | [Machine Learning Operations (MLOps) with Agent Platform: Model Evaluation](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23640729) | Google Cloud | Google Skill Badge |
+| 2026-04-16 | [Machine Learning Operations (MLOps): Model Evaluation](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23640729) | Google Cloud | Google Skill Badge |
 | 2026-04-15 | [Introduction to Google Security Operations: Unified SecOps](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23616518) | Google Cloud | Google Skill Badge |
 | 2026-04-14 | [Responsible AI for Developers: Interpretability & Transparency](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23599514) | Google Cloud | Google Skill Badge |
 | 2026-04-13 | [Architecting and Installing the Apigee Hybrid API Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23577414) | Google Cloud | Google Skill Badge |
@@ -4612,7 +4612,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2025-12-12 | [[DEPRECATED] Webhook fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20863354) | Google Cloud | Google Skill Badge |
 | 2025-12-11 | [Conversation Design Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20835698) | Google Cloud | Google Skill Badge |
 | 2025-12-09 | [[DEPRECATED] Agent Summarization (Custom)](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20767214) | Google Cloud | Google Skill Badge |
-| 2025-12-07 | [Conversational AI and its Engagement Framework](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20718087) | Google Cloud | Google Skill Badge |
+| 2025-12-07 | [Conversational AI And Its Engagement Framework](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20718087) | Google Cloud | Google Skill Badge |
 | 2025-12-07 | [Conversational Insights](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20717950) | Google Cloud | Google Skill Badge |
 | 2025-12-07 | [[DEPRECATED] How to Use TPUs for Inference](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20717495) | Google Cloud | Google Skill Badge |
 | 2025-12-07 | [[DEPRECATED] Architecting an AI Inference Stack](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20707852) | Google Cloud | Google Skill Badge |

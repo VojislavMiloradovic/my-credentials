@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:43:17.617332+00:00",
+  "timestamp": "2026-12-09T08:16:35.788291+00:00",
   "summary": {
     "total": 120,
     "passed": 120,
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=b1f49cd741752af7... with compatibilityPolicy",
-      "actual": "snapshotId=1.1:b1f49cd741752af7, contentHash=b1f49cd741752af7..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.1:b1f49cd741752af7) and contentHash verified",
+      "expected": "contentHash=c554fa13b7035b17... with compatibilityPolicy",
+      "actual": "snapshotId=1.1:c554fa13b7035b17, contentHash=c554fa13b7035b17..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.1:c554fa13b7035b17) and contentHash verified",
       "severity": "error"
     },
     {
@@ -533,7 +533,7 @@
       "passed": true,
       "expected": "valid NDJSON delta entries matching #/$defs/deltaFeed",
       "actual": "ok",
-      "message": "credentials.changelog.ndjson valid (8 snapshot entries)",
+      "message": "credentials.changelog.ndjson valid (10 snapshot entries)",
       "severity": "error"
     },
     {

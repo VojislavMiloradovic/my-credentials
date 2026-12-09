@@ -32,7 +32,7 @@ artifacts: complete, index
 | 2026-04-18 | [[DEPRECATED] Gemini for end-to-end SDLC](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23677349) | Google Cloud | Google Skill Badge |
 | 2026-04-18 | [Implement Cloud Next Generation Firewall](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23670599) | Google Cloud | Google Skill Badge |
 | 2026-04-17 | [Quiz: GDC Air-Gapped Practitioner Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23659912) | Google Cloud | Google Skill Badge |
-| 2026-04-16 | [Machine Learning Operations (MLOps) with Agent Platform: Model Evaluation](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23640729) | Google Cloud | Google Skill Badge |
+| 2026-04-16 | [Machine Learning Operations (MLOps): Model Evaluation](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23640729) | Google Cloud | Google Skill Badge |
 | 2026-04-15 | [Introduction to Google Security Operations: Unified SecOps](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23616518) | Google Cloud | Google Skill Badge |
 | 2026-04-14 | [Responsible AI for Developers: Interpretability & Transparency](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23599514) | Google Cloud | Google Skill Badge |
 | 2026-04-13 | [Architecting and Installing the Apigee Hybrid API Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23577414) | Google Cloud | Google Skill Badge |
