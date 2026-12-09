@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T09:01:30.928807+00:00",
+  "timestamp": "2026-12-09T09:45:10.742925+00:00",
   "summary": {
     "total": 120,
     "passed": 120,
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=d8e266c4604b64e5... with compatibilityPolicy",
-      "actual": "snapshotId=1.1:d8e266c4604b64e5, contentHash=d8e266c4604b64e5..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.1:d8e266c4604b64e5) and contentHash verified",
+      "expected": "contentHash=ed32bf70013dffa9... with compatibilityPolicy",
+      "actual": "snapshotId=1.1:ed32bf70013dffa9, contentHash=ed32bf70013dffa9..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.1:ed32bf70013dffa9) and contentHash verified",
       "severity": "error"
     },
     {
