@@ -1,17 +1,19 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 860 records.
+This document represents a unified, verifiable list of all 862 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-10T12:30:18.791155+00:00 -->
+<!-- retrieved_at: 2026-12-10T23:52:16.185260+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-10 | [Principles of Reactive Architecture](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/public_url) | IBM | Credly Verified Badge |
+| 2026-12-10 | [Scala Programming for Data Science - Level 1](https://www.credly.com/badges/fa2c9637-563b-447e-815f-eef6283c01c6/public_url) | IBM | Credly Verified Badge |
 | 2026-12-01 | [Data Science with Scala](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url) | IBM | Credly Verified Badge |
 | 2026-11-30 | [Getting Started with Microservices with Istio and IBM Cloud Kubernetes Service](https://www.credly.com/badges/a202b904-85f2-4acd-a98d-f4484008f58d/public_url) | IBM | Credly Verified Badge |
 | 2026-11-29 | [Cloud DevOps](https://www.credly.com/badges/91ee81a9-941f-4a02-bbeb-28614521aeb8/public_url) | Intel | Credly Verified Badge |
