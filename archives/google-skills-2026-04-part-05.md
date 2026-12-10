@@ -57,7 +57,7 @@ artifacts: complete, index
 | 2026-04-06 | [Getting Started with Security Command Center Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23461724) | Google Cloud | Google Skill Badge |
 | 2026-04-05 | [Unlock Insights with Gemini Notebook](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23449115) | Google Cloud | Google Skill Badge |
 | 2026-04-05 | [Introduction to reCAPTCHA](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23448939) | Google Cloud | Google Skill Badge |
-| 2026-04-04 | [Introduction to Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23440944) | Google Cloud | Google Skill Badge |
+| 2026-04-04 | [Introduction to Gemini for Business](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23440944) | Google Cloud | Google Skill Badge |
 | 2026-04-03 | [Responsible AI for Developers: Fairness & Bias](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23425551) | Google Cloud | Google Skill Badge |
 | 2026-04-03 | [Introduction to Data Analytics in Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23425067) | Google Cloud | Google Skill Badge |
 | 2026-04-02 | [Google DeepMind: 07 Accelerate Your Model](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23413107) | Google Cloud | Google Skill Badge |

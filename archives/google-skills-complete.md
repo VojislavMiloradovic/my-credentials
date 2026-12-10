@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 448 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-09T08:16:29.070679+00:00 -->
+<!-- retrieved_at: 2026-12-10T11:49:35.405773+00:00 -->
 
 ## Verified Records Archive
 
@@ -259,7 +259,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2026-04-06 | [Getting Started with Security Command Center Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23461724) | Google Cloud | Google Skill Badge |
 | 2026-04-05 | [Unlock Insights with Gemini Notebook](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23449115) | Google Cloud | Google Skill Badge |
 | 2026-04-05 | [Introduction to reCAPTCHA](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23448939) | Google Cloud | Google Skill Badge |
-| 2026-04-04 | [Introduction to Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23440944) | Google Cloud | Google Skill Badge |
+| 2026-04-04 | [Introduction to Gemini for Business](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23440944) | Google Cloud | Google Skill Badge |
 | 2026-04-03 | [Responsible AI for Developers: Fairness & Bias](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23425551) | Google Cloud | Google Skill Badge |
 | 2026-04-03 | [Introduction to Data Analytics in Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23425067) | Google Cloud | Google Skill Badge |
 | 2026-04-02 | [Google DeepMind: 07 Accelerate Your Model](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23413107) | Google Cloud | Google Skill Badge |
@@ -372,7 +372,7 @@ This document represents a unified, verifiable list of all 448 records.
 | 2025-11-24 | [Gemini in Google Slides](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460652) | Google Cloud | Google Skill Badge |
 | 2025-11-24 | [Gemini in Google Docs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460525) | Google Cloud | Google Skill Badge |
 | 2025-11-24 | [Gemini in Gmail](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460299) | Google Cloud | Google Skill Badge |
-| 2025-11-24 | [Google Workspace with Gemini: Foundations of Your AI Workflow](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460206) | Google Cloud | Google Skill Badge |
+| 2025-11-24 | [Gemini in Google Workspace: Foundations of Your AI Workflow](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460206) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Cloud TPUs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438377) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Cloud GPUs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438347) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Introduction to AI Hypercomputer](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438306) | Google Cloud | Google Skill Badge |

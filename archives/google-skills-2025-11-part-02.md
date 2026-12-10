@@ -24,7 +24,7 @@ artifacts: complete, index
 | 2025-11-24 | [Gemini in Google Slides](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460652) | Google Cloud | Google Skill Badge |
 | 2025-11-24 | [Gemini in Google Docs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460525) | Google Cloud | Google Skill Badge |
 | 2025-11-24 | [Gemini in Gmail](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460299) | Google Cloud | Google Skill Badge |
-| 2025-11-24 | [Google Workspace with Gemini: Foundations of Your AI Workflow](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460206) | Google Cloud | Google Skill Badge |
+| 2025-11-24 | [Gemini in Google Workspace: Foundations of Your AI Workflow](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20460206) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Cloud TPUs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438377) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Cloud GPUs](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438347) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [AI Infrastructure: Introduction to AI Hypercomputer](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438306) | Google Cloud | Google Skill Badge |
