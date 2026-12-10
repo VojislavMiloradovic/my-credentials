@@ -1,8 +1,8 @@
 ---
 archive_platform: microsoft-learn
-chunk_part: 80 of 100
+chunk_part: 80 of 101
 date_range: 2026-05-25 to 2026-05-31
-total_entries: 49
+total_entries: 50
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-05-part-80.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -64,6 +64,7 @@ artifacts: complete, index
 | **Design and implement RAG with SQL** | Modules | 2026-05-25 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-implement-rag-with-sql/) |
 | **Manage accounts receivable** | Learningpaths | 2026-05-25 | [Verify](https://learn.microsoft.com/en-us/training/paths/implement-accounts-receivable-credit-collections-revenue-recognition/) |
 | **Implement cost management in Dynamics 365 Finance** | Modules | 2026-05-25 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-cost-management/) |
+| **Customer and vendor netting in Dynamics 365 Finance** | Modules | 2026-05-25 | [Verify](https://learn.microsoft.com/en-us/training/modules/netting-customer-vendor/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-05-part-79.md](./microsoft-learn-2026-05-part-79.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-06-part-81.md](./microsoft-learn-2026-06-part-81.md)

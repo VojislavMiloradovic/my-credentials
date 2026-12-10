@@ -1,6 +1,6 @@
 ---
 archive_platform: microsoft-learn
-chunk_part: 81 of 100
+chunk_part: 81 of 101
 date_range: 2026-05-31 to 2026-06-02
 total_entries: 50
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-06-part-81.md

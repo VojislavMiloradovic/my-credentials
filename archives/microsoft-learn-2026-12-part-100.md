@@ -1,8 +1,8 @@
 ---
 archive_platform: microsoft-learn
-chunk_part: 100 of 100
-date_range: 2026-11-23 to 2026-12-02
-total_entries: 44
+chunk_part: 100 of 101
+date_range: 2026-11-23 to 2026-12-10
+total_entries: 51
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-100.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -11,10 +11,18 @@ artifacts: complete, index
 
 # microsoft-learn -- Part 100
 
-> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: None | [Complete Archive](./microsoft-learn-complete.md)
+> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-101.md](./microsoft-learn-2026-12-part-101.md) | [Complete Archive](./microsoft-learn-complete.md)
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Develop codeunits in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/develop-codeunits/) |
+| **Develop objects by using Application Language** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/develop-objects-by-using-al/) |
+| **Create and manage entitlement and permission set objects in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-manage-entitlement/) |
+| **Build and extend reports in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-extend-reports/) |
+| **Get started with Microsoft Agent 365** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/microsoft-agent-365/) |
+| **Integrate Business Central with other applications** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/integrate-business-central-with-other-applications/) |
+| **Build a Copilot capability in Business Central by using AL** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-copilot-capability-using-al/) |
+| **Choose a Microsoft Sovereign Cloud deployment model** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-deployment-models/) |
 | **Azure virtual machine scale set recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-scale-set-recovery/) |
 | **Azure virtual machine regional disaster recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-regional-disaster-recovery/) |
 | **Optimize Azure reliability by using Azure SRE Agent** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-azure-reliability-with-sre-agent/) |
@@ -58,8 +66,7 @@ artifacts: complete, index
 | **Optimize business value of usage-based AI** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-business-value-usage-based-ai/) |
 | **Understand AI spend and measure value in Microsoft 365** | Learningpaths | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/paths/understand-ai-spend-measure-value/) |
 | **Investigate detected threats and plan a response in Microsoft Perception** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/perception-agentic-security-investigate-plan-response/) |
-| **Analyze AI spend and value with Agent 365 Business Analytics** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/analyze-ai-spend-value-agent-365-business-analytics/) |
 
 ---
-> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: None
+> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-101.md](./microsoft-learn-2026-12-part-101.md)
 

@@ -14,13 +14,13 @@ Welcome to my portfolio! Here is my live learning history:
 
 **Public Profile:** [Verify Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)
 
-- **Total Experience Points (XP):** 6,389,275
+- **Total Experience Points (XP):** 6,428,125
 - **Current Learning Level:** Level 20
-- **Badges Earned (Profile):** 4,157
-- **Trophies Earned (Profile):** 939
-- **Completed Learning Paths (Active Tracker):** 538
-- **Completed Modules (Active Tracker):** 2,871
-- **Completed Individual Units:** 38,023
+- **Badges Earned (Profile):** 4,181
+- **Trophies Earned (Profile):** 942
+- **Completed Learning Paths (Active Tracker):** 541
+- **Completed Modules (Active Tracker):** 2,890
+- **Completed Individual Units:** 38,261
 
 ### Verifiable Applied Skills & Credentials
 - **Enhance Agents With Autonomous Capabilities** (Credential ID: `A2805BBD40427267` | Earned: 2026-10-31T02:40:58+00:00 | Status: Active)
@@ -39,20 +39,20 @@ Welcome to my portfolio! Here is my live learning history:
 - **Create An Ai Agent** (Credential ID: `DC86763A7069ABBF` | Earned: 2026-03-14T11:52:24+00:00 | Status: Active)
 
 ### Recent Achievements & Completed Badges
-Showing latest 10 of 5,096 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2026-12-part-100.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-100.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
+Showing latest 10 of 5,123 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2026-12-part-101.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
-| **Azure virtual machine scale set recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-scale-set-recovery/) |
-| **Azure virtual machine regional disaster recovery** | Modules | 2026-12-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-regional-disaster-recovery/) |
-| **Optimize Azure reliability by using Azure SRE Agent** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-azure-reliability-with-sre-agent/) |
-| **Optimize DevOps with AI agents on Azure** | Learningpaths | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/optimize-devops-ai-agents-azure/) |
-| **AZ-401: Operate and evolve agentic DevOps systems** | Learningpaths | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/az-401-operate-evolve-agentic-devops/) |
-| **Prepare Azure virtual machine workloads for platform maintenance** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-platform-maintenance/) |
-| **Design observability and feedback for agentic DevOps** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-observability-feedback-agentic-devops/) |
-| **AZ-401: Build and validate with governed AI assistance** | Learningpaths | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/az-401-build-validate-governed-ai/) |
-| **Manage source control and code review with GitHub Copilot** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-source-control-code-review-github-copilot/) |
-| **Design release strategies and AI-assisted deployment pipelines** | Modules | 2026-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-release-strategies-ai-assisted-deployment-pipelines/) |
+| **Understand key management, encryption, and confidential computing** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-encryption-confidential-computing/) |
+| **Sovereignty risk & resilience framework** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-risk-resilience-framework/) |
+| **Open source & portability** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-open-source-portability/) |
+| **Explore Sovereign Landing Zone** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-sovereign-landing-zone/) |
+| **Explore Microsoft Sovereign Private Cloud** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-sovereign-private-cloud/) |
+| **AI sovereignty and emerging requirements** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-ai-emerging-requirements/) |
+| **Build apps with Microsoft Copilot Studio** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-apps-copilot-studio/) |
+| **Select an ML-DSA parameter set in an Active Directory Certificate Services deployment** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-certificate-chain/) |
+| **Get started with Microsoft Sovereign Cloud** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/get-started-sovereignty/) |
+| **Assess sovereignty requirements for cloud workloads** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-dimensions/) |
 <!-- MS_LEARN_END -->
 
 ## Google Skills Credentials

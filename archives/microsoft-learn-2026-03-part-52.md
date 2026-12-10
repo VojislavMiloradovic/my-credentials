@@ -1,7 +1,7 @@
 ---
 archive_platform: microsoft-learn
-chunk_part: 52 of 100
-date_range: 2026-02-27 to 2026-03-01
+chunk_part: 52 of 101
+date_range: 2026-02-26 to 2026-03-01
 total_entries: 53
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-03-part-52.md
 layer: L2_published
@@ -15,10 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
-| **Create a canvas app based on Business Central data** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-canvas-app/) |
-| **Inspections in Dynamics 365 Field Service** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/inspections/) |
-| **Plan and configure network settings for Microsoft Teams** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/plan-configure-network-settings-for-microsoft-teams/) |
 | **Prepare the environment for a Microsoft Teams deployment** | Learningpaths | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/paths/prepare-environment-for-microsoft-teams-deployment/) |
+| **Plan and configure network settings for Microsoft Teams** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/plan-configure-network-settings-for-microsoft-teams/) |
 | **Implement device profiles** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-device-profiles/) |
 | **MD-101 Configure user and device profiles** | Learningpaths | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/paths/configure-user-device-profiles/) |
 | **Work with tables in Dynamics 365 Business Central** | Modules | 2026-03-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-with-tables/) |
@@ -68,6 +66,8 @@ artifacts: complete, index
 | **Explore Desktop Analytics** | Modules | 2026-02-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-desktop-analytics/) |
 | **Get started with computer vision in Azure** | Modules | 2026-02-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-vision-azure/) |
 | **Understand hybrid data platform on SQL Server 2025** | Modules | 2026-02-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/understand-hybrid-data-platform-sql-server/) |
+| **Get started with AI-powered information extraction in Azure** | Modules | 2026-02-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-information-extraction/) |
+| **Process purchase order invoices in Dynamics 365 Finance** | Modules | 2026-02-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/purchase-order-invoices-finance/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-02-part-51.md](./microsoft-learn-2026-02-part-51.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-03-part-53.md](./microsoft-learn-2026-03-part-53.md)

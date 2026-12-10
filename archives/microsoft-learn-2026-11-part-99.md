@@ -1,6 +1,6 @@
 ---
 archive_platform: microsoft-learn
-chunk_part: 99 of 100
+chunk_part: 99 of 101
 date_range: 2026-10-15 to 2026-11-23
 total_entries: 53
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-11-part-99.md
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Analyze AI spend and value with Agent 365 Business Analytics** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/analyze-ai-spend-value-agent-365-business-analytics/) |
 | **Azure virtual machine rightsizing** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-capacity-cost-optimization/) |
 | **Identify Azure virtual machine performance bottlenecks** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-compute-disk-performance/) |
 | **Plan integrated security operations using ISOC in Microsoft Defender** | Modules | 2026-11-15 | [Verify](https://learn.microsoft.com/en-us/training/modules/plan-integrated-security-operations-microsoft-defender/) |
@@ -39,7 +40,6 @@ artifacts: complete, index
 | **Understand the shift to hybrid intelligence on Windows** | Modules | 2026-11-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/understand-hybrid-intelligence/) |
 | **Get ready for Windows 11, version 26H2: What to evaluate before deployment** | Modules | 2026-11-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/windows-11-version-26h2/) |
 | **Create and refine ideas with Ink Canvas on Surface** | Modules | 2026-11-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-ink-canvas/) |
-| **Get started with Microsoft Sovereign Cloud** | Learningpaths | 2026-11-11 | [Verify](https://learn.microsoft.com/en-us/training/paths/get-started-sovereignty/) |
 | **Introduction to digital sovereignty and Microsoft Sovereign Cloud** | Modules | 2026-11-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-overview/) |
 | **Get started with voice agents in Microsoft Foundry** | Modules | 2026-11-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-foundry-voice-agents/) |
 | **Audit AI-generated code** | Modules | 2026-11-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/audit-ai-generated-python-code/) |
