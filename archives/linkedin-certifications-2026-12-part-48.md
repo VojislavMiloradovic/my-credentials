@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 48 of 48
 date_range: 2026-12 to 2026-12
-total_entries: 7
+total_entries: 10
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -22,6 +22,9 @@ artifacts: complete, index
 | 2026-12 | **Data Science with Scala** | IBM | [Verify Record](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/linked_in_profile) |
 | 2026-12 | **Applying Business Processes in Logistics Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesak-dypyl-disem-fisuh-canif) |
 | 2026-12 | **Learning to Use SAP LeanIX for Successful Enterprise Architecture** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xovad-banak-cucuh-figem-hosus) |
+| 2026-12 | **Mastering Advanced SAP LeanIX Knowledge for Enterprise Architecture Success** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xameb-tufec-gugyc-lygam-tirin) |
+| 2026-12 | **SAP Master Data Governance on SAP S/4HANA - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocup-dipes-velut-rygus-cuduc) |
+| 2026-12 | **Master Data Governance on S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeseb-hykev-celas-pelug-lubag) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Index](./linkedin-certifications-index.md) | Next: None
