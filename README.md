@@ -175,7 +175,7 @@ Showing latest 10 of 862 credentials. View full dataset via [Platform Archive In
 
 | Metric | Count |
 | :--- | :--- |
-| **Total External Certifications Verified** | 2,209 |
+| **Total External Certifications Verified** | 2,217 |
 
 #### Recent Certifications
 
