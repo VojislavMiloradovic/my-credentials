@@ -1,17 +1,23 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 862 records.
+This document represents a unified, verifiable list of all 868 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-12T13:18:56.447341+00:00 -->
+<!-- retrieved_at: 2026-12-13T04:18:21.345950+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-12 | [ClickHouse Database Associate](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/public_url) | ClickHouse | Credly Verified Badge |
+| 2026-12-12 | [ClickHouse Database Professional](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/public_url) | ClickHouse | Credly Verified Badge |
+| 2026-12-12 | [ClickHouse Data Warehousing Associate](https://www.credly.com/badges/13763ab2-e3db-42b5-b568-c7078591b318/public_url) | ClickHouse | Credly Verified Badge |
+| 2026-12-12 | [ClickHouse Data Warehousing Professional](https://www.credly.com/badges/5bc33538-cc13-45ae-be38-0a5d3286e329/public_url) | ClickHouse | Credly Verified Badge |
+| 2026-12-12 | [ClickHouse Observability Associate](https://www.credly.com/badges/31cfee91-f769-44c9-87be-f497a19eacf4/public_url) | ClickHouse | Credly Verified Badge |
+| 2026-12-12 | [ClickHouse Observability Professional](https://www.credly.com/badges/579b7533-e25d-4d93-8f8e-fbd7a4c23b66/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-10 | [Principles of Reactive Architecture](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/public_url) | IBM | Credly Verified Badge |
 | 2026-12-10 | [Scala Programming for Data Science - Level 1](https://www.credly.com/badges/fa2c9637-563b-447e-815f-eef6283c01c6/public_url) | IBM | Credly Verified Badge |
 | 2026-12-01 | [Data Science with Scala](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url) | IBM | Credly Verified Badge |
