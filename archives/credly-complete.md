@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 868 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-13T04:18:21.345950+00:00 -->
+<!-- retrieved_at: 2026-12-13T11:11:41.528954+00:00 -->
 
 ## Verified Records Archive
 
