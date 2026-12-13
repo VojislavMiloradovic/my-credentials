@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 1821 records.
 <!-- transform: unknown -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-11T13:45:27.951198+00:00 -->
+<!-- retrieved_at: 2026-12-13T11:45:09.872591+00:00 -->
 
 ## Verified Records Archive
 
