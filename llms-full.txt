@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-14 23:22 UTC
+> **Last Generated:** 2026-12-14 23:24 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -183,11 +183,11 @@ Showing latest 10 of 869 credentials. View full dataset via [Platform Archive In
 
 | Metric | Count |
 | :--- | :--- |
-| **Total External Certifications Verified** | 2,228 |
+| **Total External Certifications Verified** | 2,249 |
 
 #### Recent Certifications
 
-Showing latest 10 items. View the full dataset via [Platform Archive Index](./archives/linkedin-certifications-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-index.md)), latest slice [Latest Slice](./archives/linkedin-certifications-2026-12-part-48.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md)), or [Monolithic Complete File](./archives/linkedin-certifications-complete.md).
+Showing latest 10 items. View the full dataset via [Platform Archive Index](./archives/linkedin-certifications-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-index.md)), latest slice [Latest Slice](./archives/linkedin-certifications-2026-12-part-49.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md)), or [Monolithic Complete File](./archives/linkedin-certifications-complete.md).
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
@@ -4754,13 +4754,13 @@ This document represents a unified, verifiable list of all 463 records.
 
 # Complete LinkedIn Certifications Archive
 
-This document represents a unified, verifiable list of all 2228 records.
+This document represents a unified, verifiable list of all 2249 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-13T14:37:33.429433+00:00 -->
+<!-- retrieved_at: 2026-12-14T23:24:39.780479+00:00 -->
 
 ## Verified Records Archive
 
@@ -4816,6 +4816,27 @@ This document represents a unified, verifiable list of all 2228 records.
 | 2026-12 | **Performing Manual Planning with SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xubun-huhyk-lukad-gatyr-sitan) |
 | 2026-12 | **Leveraging Advanced Features in SAP Analytics Cloud for Planning - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanom-gofis-bicov-cidym-togad) |
 | 2026-12 | **Configuring SAP SuccessFactors Platform: Advanced Topics and Talent Intelligence Hub** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacys-dedys-gesut-ticys-cibup) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for Customer Service 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307212?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Manage AI Costs: Analysis and Estimation** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307243?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Manage AI Costs: Optimization and Governance** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307266?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Govern Agents with Agent Gateway, Registry, and Policies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307375?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Docs: Summarize Financial Reports** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307392?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Sheets: Analyze Financial Trends** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307407?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Gmail: Draft Client Communications** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307428?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Docs: Create Client Email Templates** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307449?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Google Workspace Studio: Automate Financial Tasks** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307471?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Skills in Gemini: Build an Early Warning Dashboard** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307486?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Skills in Gemini: Create a Post-Mortem Framework** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307505?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Lead Organizational Change for AI Adoption** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307558?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Govern AI for Safety, Compliance, and Cost** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307592?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for Sales 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307630?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Build AI Fluency for Everyday Work** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307691?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Maintaining Financial Accounting Core Settings** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xikas-bucan-ginun-cavoh-nevyv) |
+| 2026-12 | **Defining General Ledger Master Records** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xefyr-dypol-vipin-pynyc-gynyv) |
+| 2026-12 | **Customizing Financial Document Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvev-mehov-cekef-bebog-pypib) |
+| 2026-12 | **Customizing Financial Posting Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-vafeb-hilev-nikin-dugys) |
+| 2026-12 | **Configuring Document Clearing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyrym-metyc-ketif-dufud-narus) |
+| 2026-12 | **Performing Financial Closing Configuration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xalof-ficik-tohiv-vapic-fedal) |
 | 2026-11 | **Understand Your Google Cloud Costs** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29320786?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-11 | **SQL and Relational Databases 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/b6c4f284b1e44b3e908099e266a202e3) |
 | 2026-11 | **Data Science Foundations - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/linked_in_profile) |
