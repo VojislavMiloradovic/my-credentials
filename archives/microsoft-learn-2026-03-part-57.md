@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Use system catalogs and system views in PostgreSQL** | Modules | 2026-03-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/use-system-catalogs-system-views-postgresql/) |
 | **Work with Azure Boards for project management in Business Central** | Modules | 2026-03-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-azure-boards/) |
 | **Design a data partitioning strategy** | Modules | 2026-03-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-data-partitioning-strategy/) |
 | **Understand data protection and resiliency in Azure NetApp Files** | Modules | 2026-03-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-netapp-files-data-protection/) |
@@ -62,7 +63,6 @@ artifacts: complete, index
 | **Promising sales order delivery in Dynamics 365 Business Central** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/promising-sales-order-delivery-dynamics-365-business-central/) |
 | **Sell items and services in Microsoft Dynamics 365 Business Central** | Learningpaths | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/paths/sell-items-services-dynamics-365-business-central/) |
 | **Embed surveys in your website with Dynamics 365 Customer Voice** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/embed-surveys/) |
-| **Validate and release product configuration models in Dynamics 365 Supply Chain Management** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/validate-release-production-configuration/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-03-part-56.md](./microsoft-learn-2026-03-part-56.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-03-part-58.md](./microsoft-learn-2026-03-part-58.md)

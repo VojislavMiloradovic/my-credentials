@@ -1,8 +1,8 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 101 of 101
-date_range: 2026-12-10 to 2026-12-10
-total_entries: 20
+date_range: 2026-12-10 to 2026-12-14
+total_entries: 24
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,10 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Introduction to Azure Catalyst** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/intro-azure-catalyst/) |
+| **Configure post-quantum ML-DSA templates in Active Directory Certificate Services** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-templates/) |
+| **Configure and validate ML-DSA Online Responder signing** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-online-responder/) |
+| **Explain the basics of quantum computing** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/explain-foundations-quantum-computing/) |
 | **Understand key management, encryption, and confidential computing** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-encryption-confidential-computing/) |
 | **Sovereignty risk & resilience framework** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-risk-resilience-framework/) |
 | **Open source & portability** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-open-source-portability/) |

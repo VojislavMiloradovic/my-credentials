@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Validate and release product configuration models in Dynamics 365 Supply Chain Management** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/validate-release-production-configuration/) |
 | **Set up Trade in Microsoft Dynamics 365 Business Central** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/trade-set-up-dynamics-365-business-central/) |
 | **Get started with Trade in Microsoft Dynamics 365 Business Central** | Learningpaths | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/paths/trade-get-started-dynamics-365-business-central/) |
 | **Create customer Power BI reports in Dynamics 365 Customer Voice** | Modules | 2026-03-07 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-customer-power-bi-reports/) |
@@ -63,7 +64,6 @@ artifacts: complete, index
 | **Work with linting and unit testing in GitHub Actions** | Modules | 2026-03-05 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-linting-unit-test-github-actions/) |
 | **Manage relationships with relationship selling in Dynamics 365 Sales** | Modules | 2026-03-05 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-relationships-social-selling-dynamics-365-sales/) |
 | **Manage customer returns in Dynamics 365 Business Central** | Modules | 2026-03-05 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-customer-returns-dynamics-365-business-central/) |
-| **Customize and configure the Dynamics 365 Field Service Mobile application** | Modules | 2026-03-05 | [Verify](https://learn.microsoft.com/en-us/training/modules/configure-field-service-mobile/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-03-part-55.md](./microsoft-learn-2026-03-part-55.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-03-part-57.md](./microsoft-learn-2026-03-part-57.md)
