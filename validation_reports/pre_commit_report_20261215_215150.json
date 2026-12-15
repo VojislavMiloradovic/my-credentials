@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T21:10:09.043538+00:00",
+  "timestamp": "2026-12-15T21:51:53.003112+00:00",
   "summary": {
     "total": 120,
     "passed": 120,
@@ -23,12 +23,12 @@
       "latest_record_date_jsonld": "2026-12-14T00:00:00+00:00"
     },
     "google-skills": {
-      "source_records": 487,
-      "archive_complete_records": 487,
-      "index_total": 487,
-      "readme_count": 487,
-      "jsonld_count": 487,
-      "llms_txt_count": 487,
+      "source_records": 495,
+      "archive_complete_records": 495,
+      "index_total": 495,
+      "readme_count": 495,
+      "jsonld_count": 495,
+      "llms_txt_count": 495,
       "llms_full_count": 1,
       "retired_in_source": 0,
       "retired_in_archive": 0,
@@ -113,8 +113,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "Source snapshot has 487 records (0 retired)",
+      "actual": 495,
+      "message": "Source snapshot has 495 records (0 retired)",
       "severity": "warning"
     },
     {
@@ -167,8 +167,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "Complete archive has 487 records (0 retired)",
+      "actual": 495,
+      "message": "Complete archive has 495 records (0 retired)",
       "severity": "error"
     },
     {
@@ -221,8 +221,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "Index reports 487 total records",
+      "actual": 495,
+      "message": "Index reports 495 total records",
       "severity": "error"
     },
     {
@@ -275,8 +275,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "README reports 487 records",
+      "actual": 495,
+      "message": "README reports 495 records",
       "severity": "error"
     },
     {
@@ -338,8 +338,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "JSON-LD has 487 credentials (0 retired)",
+      "actual": 495,
+      "message": "JSON-LD has 495 credentials (0 retired)",
       "severity": "error"
     },
     {
@@ -427,9 +427,9 @@
       "check": "feed_json_count_parity",
       "platform": null,
       "passed": true,
-      "expected": 11801,
-      "actual": "totalCount=11801, items=11801",
-      "message": "credentials.feed.json matches JSON-LD count (11801)",
+      "expected": 11809,
+      "actual": "totalCount=11809, items=11809",
+      "message": "credentials.feed.json matches JSON-LD count (11809)",
       "severity": "error"
     },
     {
@@ -440,7 +440,7 @@
         "aws-skills": 1247,
         "credly": 869,
         "google-developer": 1822,
-        "google-skills": 487,
+        "google-skills": 495,
         "linkedin-certifications": 2249,
         "microsoft-learn": 5127
       },
@@ -448,7 +448,7 @@
         "aws-skills": 1247,
         "credly": 869,
         "google-developer": 1822,
-        "google-skills": 487,
+        "google-skills": 495,
         "linkedin-certifications": 2249,
         "microsoft-learn": 5127
       },
@@ -470,7 +470,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.feed.json has 11801 globally unique ids",
+      "message": "credentials.feed.json has 11809 globally unique ids",
       "severity": "error"
     },
     {
@@ -486,9 +486,9 @@
       "check": "feed_ndjson_parity",
       "platform": null,
       "passed": true,
-      "expected": 11801,
-      "actual": 11801,
-      "message": "credentials.ndjson has 11801 records matching JSON-LD",
+      "expected": 11809,
+      "actual": 11809,
+      "message": "credentials.ndjson has 11809 records matching JSON-LD",
       "severity": "error"
     },
     {
@@ -497,7 +497,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.ndjson has 11801 globally unique ids",
+      "message": "credentials.ndjson has 11809 globally unique ids",
       "severity": "error"
     },
     {
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=29ad90ee44ce4c8b... with compatibilityPolicy",
-      "actual": "snapshotId=1.1:29ad90ee44ce4c8b, contentHash=29ad90ee44ce4c8b..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (1.1:29ad90ee44ce4c8b) and contentHash verified",
+      "expected": "contentHash=56ee88008eba7874... with compatibilityPolicy",
+      "actual": "snapshotId=1.1:56ee88008eba7874, contentHash=56ee88008eba7874..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (1.1:56ee88008eba7874) and contentHash verified",
       "severity": "error"
     },
     {
@@ -549,9 +549,9 @@
       "check": "l1_jsonld_source_hash_parity",
       "platform": "google-skills",
       "passed": true,
-      "expected": 487,
-      "actual": 487,
-      "message": "L1->JSON-LD sourceHash parity verified (487 records)",
+      "expected": 495,
+      "actual": 495,
+      "message": "L1->JSON-LD sourceHash parity verified (495 records)",
       "severity": "error"
     },
     {
@@ -604,8 +604,8 @@
       "platform": "google-skills",
       "passed": true,
       "expected": "> 0",
-      "actual": 487,
-      "message": "llms.txt reports 487 records",
+      "actual": 495,
+      "message": "llms.txt reports 495 records",
       "severity": "error"
     },
     {
@@ -791,45 +791,45 @@
       "check": "count_consistency_complete_vs_index",
       "platform": "google-skills",
       "passed": true,
-      "expected": 487,
-      "actual": 487,
-      "message": "complete vs index (L2_published, 1:1_pass_through): complete=487 vs index=487 [OK]",
+      "expected": 495,
+      "actual": 495,
+      "message": "complete vs index (L2_published, 1:1_pass_through): complete=495 vs index=495 [OK]",
       "severity": "error"
     },
     {
       "check": "count_consistency_readme_vs_llms_txt",
       "platform": "google-skills",
       "passed": true,
-      "expected": 487,
-      "actual": 487,
-      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=487 vs llms_txt=487 [OK]",
+      "expected": 495,
+      "actual": 495,
+      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=495 vs llms_txt=495 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L0_raw_to_L1_normalized",
       "platform": "google-skills",
       "passed": true,
-      "expected": "487 (transform: 1:1_pass_through)",
-      "actual": 487,
-      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 487 -> 487 [OK]",
+      "expected": "495 (transform: 1:1_pass_through)",
+      "actual": 495,
+      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 495 -> 495 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L2_published",
       "platform": "google-skills",
       "passed": true,
-      "expected": "487 (transform: 1:1_pass_through)",
-      "actual": 487,
-      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 487 -> 487 [OK]",
+      "expected": "495 (transform: 1:1_pass_through)",
+      "actual": 495,
+      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 495 -> 495 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L3_display",
       "platform": "google-skills",
       "passed": true,
-      "expected": "487 (transform: 1:1_pass_through)",
-      "actual": 487,
-      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 487 -> 487 [OK]",
+      "expected": "495 (transform: 1:1_pass_through)",
+      "actual": 495,
+      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 495 -> 495 [OK]",
       "severity": "error"
     },
     {

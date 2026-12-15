@@ -1,17 +1,25 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 487 records.
+This document represents a unified, verifiable list of all 495 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-15T21:10:01.771752+00:00 -->
+<!-- retrieved_at: 2026-12-15T21:51:42.907932+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Accelerate Prospect Research with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Support Training Decks in Google Slides](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360835) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Strategy at Culture Speed](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360800) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Pro Courses with Gemini & Vids](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360770) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Google Sheets for Financial Analysts](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360731) | Google Cloud | Google Skill Badge |
+| 2026-12-15 | [AI Boost Bites: Support Dashboards in Google Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360685) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Build Your AI Research Sidekick](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360648) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Build Custom Skills for Project Management](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360594) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Organize Projects with Gemini Notebook](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360562) | Google Cloud | Google Skill Badge |
