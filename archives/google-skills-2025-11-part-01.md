@@ -39,7 +39,7 @@ artifacts: complete, index
 | 2025-11-06 | [AI Boost Bites: Gemini Slide Summaries](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995725) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [AI Boost Bites: No-Code Sheets & Scripts](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995694) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [AI Boost Bites: Amplify Exec Voices with AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995672) | Google Cloud | Google Skill Badge |
-| 2025-11-06 | [AI Boost Bites: Exec Summaries with Gemini Gems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995638) | Google Cloud | Google Skill Badge |
+| 2025-11-06 | [[DEPRECATED]AI Boost Bites: Exec Summaries with Gemini Gems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995638) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [AI Boost Bites: Automate tasks with Gemini and Apps Script](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995610) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [[DEPRECATED] AI Boost Bites: "Eat the Frog" with NotebookLM](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995570) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [AI Boost Bites: Gemini Image-to-Sheets Hack](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995550) | Google Cloud | Google Skill Badge |
@@ -50,7 +50,7 @@ artifacts: complete, index
 | 2025-11-06 | [AI Boost Bites: Prompting like a Pro with Google Workspace](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995407) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [AI Boost Bites: Content Generation with Gemini Made Easy](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995380) | Google Cloud | Google Skill Badge |
 | 2025-11-06 | [[DEPRECATED] AI Boost Bites: Customer insights with NotebookLM](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995353) | Google Cloud | Google Skill Badge |
-| 2025-11-06 | [AI Boost Bites: Gemini Gems – Your ultimate marketing sidekick](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995323) | Google Cloud | Google Skill Badge |
+| 2025-11-06 | [[DEPRECATED] AI Boost Bites: Gemini Gems – Your ultimate marketing sidekick](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19995323) | Google Cloud | Google Skill Badge |
 | 2025-11-05 | [Responsible AI: Applying AI Principles with Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19964396) | Google Cloud | Google Skill Badge |
 | 2025-11-04 | [Prompt Design in Agent Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19936299) | Google Cloud | Google Skill Badge |
 | 2025-10-31 | [[DEPRECATED]Introduction to Responsible AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/19833877) | Google Cloud | Google Skill Badge |
