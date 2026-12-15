@@ -1,12 +1,12 @@
 # Complete google-developer Archive
 
-This document represents a unified, verifiable list of all 1821 records.
+This document represents a unified, verifiable list of all 1822 records.
 
 <!-- layer: L2_published -->
 <!-- transform: unknown -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-13T11:45:09.872591+00:00 -->
+<!-- retrieved_at: 2026-12-15T18:23:52.138226+00:00 -->
 
 ## Verified Records Archive
 
@@ -1094,6 +1094,7 @@ This document represents a unified, verifiable list of all 1821 records.
 | 2026-06-05 | **Member** | Official Google Developer platform achievement (Community: member). |
 | 2026-06-05 | **Nvidia Developer** | Official Google Developer platform achievement (Learning Pathway: nvidia developer). |
 | 2026-06-05 | **Webrtc Media Capture** | Official Google Developer platform achievement (Learning Pathway: webrtc media capture). |
+| 2026-06-05 | **Arcade** | Official Google Developer platform achievement (Community: arcade). |
 | 2026-06-05 | **Android Architecture** | Official Google Developer platform achievement (Learning Pathway: android architecture). |
 | 2026-06-05 | **Actions On Google** | Official Google Developer platform achievement (Learning Pathway: actions on google). |
 | 2026-06-05 | **Passkeys Web** | Official Google Developer platform achievement (Learning Pathway: passkeys web). |

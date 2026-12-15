@@ -207,7 +207,7 @@ Showing latest 10 items. View the full dataset via [Platform Archive Index](./ar
 
 | Metric | Count |
 | :--- | :--- |
-| **Total Milestones & Milestone Badges** | 172 |
+| **Total Milestones & Milestone Badges** | 173 |
 | **Total Codelabs & Learning Activities** | 1,789 |
 
 #### Latest Achievements

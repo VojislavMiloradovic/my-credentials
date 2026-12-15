@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Get Started Mobile Text Classification** | Official Google Developer platform achievement (Learning Pathway: get started mobile text classification). |
 | 2026-06-05 | **Android Basics Compose Unit 6 Pathway 2** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 6 pathway 2). |
 | 2026-06-05 | **Data Visualization On Maps** | Official Google Developer platform achievement (Learning Pathway: data visualization on maps). |
 | 2026-06-05 | **Jetpack Compose For Android Developers 4** | Official Google Developer platform achievement (Learning Pathway: jetpack compose for android developers 4). |
@@ -82,6 +81,7 @@ artifacts: complete, index
 | 2026-06-05 | **Ai Gemini Images** | Official Google Developer platform achievement (Learning Pathway: ai gemini images). |
 | 2026-06-05 | **Android Development With Kotlin 3** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 3). |
 | 2026-06-05 | **Android 11 Week 3** | Official Google Developer platform achievement (Learning Pathway: android 11 week 3). |
+| 2026-06-05 | **Android Basics Compose Unit 1 Pathway 2** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 1 pathway 2). |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-16.md](./google-developer-2026-06-part-16.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-18.md](./google-developer-2026-06-part-18.md)

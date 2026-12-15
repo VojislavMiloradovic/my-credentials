@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Android Basics Compose Unit 1 Pathway 2** | Official Google Developer platform achievement (Learning Pathway: android basics compose unit 1 pathway 2). |
 | 2026-06-05 | **Get To Know Cloud Firestore** | Official Google Developer platform achievement (Learning Pathway: get_to_know_cloud_firestore). |
 | 2026-06-05 | **Get Started Gmp Ios** | Official Google Developer platform achievement (Learning Pathway: get_started_gmp_ios). |
 | 2026-06-05 | **Agent Intro** | Official Google Developer platform achievement (Community: agent intro). |
@@ -28,6 +27,7 @@ artifacts: complete, index
 | 2026-06-05 | **Member** | Official Google Developer platform achievement (Community: member). |
 | 2026-06-05 | **Nvidia Developer** | Official Google Developer platform achievement (Learning Pathway: nvidia developer). |
 | 2026-06-05 | **Webrtc Media Capture** | Official Google Developer platform achievement (Learning Pathway: webrtc media capture). |
+| 2026-06-05 | **Arcade** | Official Google Developer platform achievement (Community: arcade). |
 | 2026-06-05 | **Android Architecture** | Official Google Developer platform achievement (Learning Pathway: android architecture). |
 | 2026-06-05 | **Actions On Google** | Official Google Developer platform achievement (Learning Pathway: actions on google). |
 | 2026-06-05 | **Passkeys Web** | Official Google Developer platform achievement (Learning Pathway: passkeys web). |

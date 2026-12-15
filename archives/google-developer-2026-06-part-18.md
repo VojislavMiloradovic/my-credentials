@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| 2026-06-05 | **Android Development With Kotlin 13** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 13). |
 | 2026-06-05 | **Data Cards Playbook** | Official Google Developer platform achievement (Learning Pathway: data cards playbook). |
 | 2026-06-05 | **Android Development With Kotlin 10** | Official Google Developer platform achievement (Learning Pathway: android development with kotlin 10). |
 | 2026-06-05 | **First Playlist** | Official Google Developer platform achievement (Learning Pathway: first playlist). |
@@ -83,6 +82,7 @@ artifacts: complete, index
 | 2026-06-05 | **Add Firebase To Flutter** | Official Google Developer platform achievement (Learning Pathway: add_firebase_to_flutter). |
 | 2026-06-05 | **Llm On Android** | Official Google Developer platform achievement (Learning Pathway: llm on android). |
 | 2026-06-05 | **Fugu Apis** | Official Google Developer platform achievement (Learning Pathway: fugu apis). |
+| 2026-06-05 | **Get Started Mobile Text Classification** | Official Google Developer platform achievement (Learning Pathway: get started mobile text classification). |
 
 ---
 > **Navigation:** Prev: [google-developer-2026-06-part-17.md](./google-developer-2026-06-part-17.md) | [Index](./google-developer-index.md) | Next: [google-developer-2026-06-part-19.md](./google-developer-2026-06-part-19.md)
