@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 495 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-16T10:27:52.185594+00:00 -->
+<!-- retrieved_at: 2026-12-17T03:44:13.858789+00:00 -->
 
 ## Verified Records Archive
 
@@ -292,7 +292,7 @@ This document represents a unified, verifiable list of all 495 records.
 | 2026-04-11 | [Introduction to GKE Networking](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23548146) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Network Observability on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537866) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Agent Assist and its Gen AI Capabilities](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537711) | Google Cloud | Google Skill Badge |
-| 2026-04-10 | [Architect Gemini Enterprise for Customer Experience](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537383) | Google Cloud | Google Skill Badge |
+| 2026-04-10 | [Architect Gemini for Customer Experience](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537383) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [Create Your First Gemini Application](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515615) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [Enterprise Agents and Use Cases](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515527) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [[DEPRECATED] Introduction to AI Agents](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515484) | Google Cloud | Google Skill Badge |
@@ -425,7 +425,7 @@ This document represents a unified, verifiable list of all 495 records.
 | 2025-11-23 | [AI Infrastructure: Introduction to AI Hypercomputer](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438306) | Google Cloud | Google Skill Badge |
 | 2025-11-23 | [Use Functions, Formulas, and Charts in Google Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20438171) | Google Cloud | Google Skill Badge |
 | 2025-11-19 | [Implement Cloud Collaboration and Productivity Workflows](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20360785) | Google Cloud | Google Skill Badge |
-| 2025-11-15 | [Google Sheets - Advanced Topics](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20242928) | Google Cloud | Google Skill Badge |
+| 2025-11-15 | [[DEPRECATED] Google Sheets - Advanced Topics](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20242928) | Google Cloud | Google Skill Badge |
 | 2025-11-14 | [[DEPRECATED] Google Chat](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20218054) | Google Cloud | Google Skill Badge |
 | 2025-11-14 | [[DEPRECATED] Google Meet](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20217617) | Google Cloud | Google Skill Badge |
 | 2025-11-13 | [[DEPRECATED] Google Slides](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/20189930) | Google Cloud | Google Skill Badge |

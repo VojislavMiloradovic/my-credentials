@@ -43,7 +43,7 @@ artifacts: complete, index
 | 2026-04-11 | [Introduction to GKE Networking](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23548146) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Network Observability on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537866) | Google Cloud | Google Skill Badge |
 | 2026-04-10 | [Agent Assist and its Gen AI Capabilities](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537711) | Google Cloud | Google Skill Badge |
-| 2026-04-10 | [Architect Gemini Enterprise for Customer Experience](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537383) | Google Cloud | Google Skill Badge |
+| 2026-04-10 | [Architect Gemini for Customer Experience](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23537383) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [Create Your First Gemini Application](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515615) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [Enterprise Agents and Use Cases](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515527) | Google Cloud | Google Skill Badge |
 | 2026-04-09 | [[DEPRECATED] Introduction to AI Agents](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23515484) | Google Cloud | Google Skill Badge |
