@@ -41,7 +41,7 @@ artifacts: complete, index
 | 2026-04-26 | [Build an AI Agent](https://www.credly.com/badges/f1b0b57d-1711-4924-bac0-7a34769a0644/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-26 | [Configuring SAP SuccessFactors Employee Central Global Benefits - Record of Achievement](https://www.credly.com/badges/dcfae2db-fea4-4117-8b77-7eeef66e1996/public_url) | SAP | Credly Verified Badge |
 | 2026-04-26 | [Introduction to Data Science](https://www.credly.com/badges/5c007983-0d07-43d6-84ec-c7f15893e2e1/public_url) | Cisco | Credly Verified Badge |
-| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini Enterprise](https://www.credly.com/badges/6f5efebc-5b23-41a0-a017-8ad2456b100a/public_url) | Google Cloud | Credly Verified Badge |
+| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini](https://www.credly.com/badges/6f5efebc-5b23-41a0-a017-8ad2456b100a/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-04-25 | [AWS Knowledge: Amazon Q Developer Fundamentals - Training Badge](https://www.credly.com/badges/d21e38a4-f681-4c9a-a12a-0ee82969f822/public_url) | Amazon Web Services Training and Certification | Credly Verified Badge |
 | 2026-04-25 | [Create Digital Content, Communicate and Collaborate Online](https://www.credly.com/badges/d8dc8fb7-42c7-4a4a-9a0a-93756fc30a28/public_url) | Cisco | Credly Verified Badge |
 | 2026-04-25 | [Exploring SAP Converged Cloud - Record of Achievement](https://www.credly.com/badges/a80cd91c-5d37-4b68-b1cc-db6ae29af465/public_url) | SAP | Credly Verified Badge |

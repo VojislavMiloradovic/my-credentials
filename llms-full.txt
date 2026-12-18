@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-18 02:57 UTC
+> **Last Generated:** 2026-12-18 03:36 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -151,7 +151,7 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
 **Total Portfolio Credentials:** 869
-**Total Verified Skills Mapped:** 3066
+**Total Verified Skills Mapped:** 3064
 
 #### Latest Earned Credentials
 
@@ -1538,7 +1538,7 @@ This document represents a unified, verifiable list of all 869 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-17T04:15:32.756039+00:00 -->
+<!-- retrieved_at: 2026-12-18T03:36:17.903489+00:00 -->
 
 ## Verified Records Archive
 
@@ -2339,7 +2339,7 @@ This document represents a unified, verifiable list of all 869 records.
 | 2026-04-26 | [Build an AI Agent](https://www.credly.com/badges/f1b0b57d-1711-4924-bac0-7a34769a0644/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-26 | [Configuring SAP SuccessFactors Employee Central Global Benefits - Record of Achievement](https://www.credly.com/badges/dcfae2db-fea4-4117-8b77-7eeef66e1996/public_url) | SAP | Credly Verified Badge |
 | 2026-04-26 | [Introduction to Data Science](https://www.credly.com/badges/5c007983-0d07-43d6-84ec-c7f15893e2e1/public_url) | Cisco | Credly Verified Badge |
-| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini Enterprise](https://www.credly.com/badges/6f5efebc-5b23-41a0-a017-8ad2456b100a/public_url) | Google Cloud | Credly Verified Badge |
+| 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini](https://www.credly.com/badges/6f5efebc-5b23-41a0-a017-8ad2456b100a/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-04-25 | [AWS Knowledge: Amazon Q Developer Fundamentals - Training Badge](https://www.credly.com/badges/d21e38a4-f681-4c9a-a12a-0ee82969f822/public_url) | Amazon Web Services Training and Certification | Credly Verified Badge |
 | 2026-04-25 | [Create Digital Content, Communicate and Collaborate Online](https://www.credly.com/badges/d8dc8fb7-42c7-4a4a-9a0a-93756fc30a28/public_url) | Cisco | Credly Verified Badge |
 | 2026-04-25 | [Exploring SAP Converged Cloud - Record of Achievement](https://www.credly.com/badges/a80cd91c-5d37-4b68-b1cc-db6ae29af465/public_url) | SAP | Credly Verified Badge |
@@ -2381,7 +2381,7 @@ This document represents a unified, verifiable list of all 869 records.
 | 2026-04-11 | [AI for Networking](https://www.credly.com/badges/44ef5ed4-03e3-4047-b5c4-341d35a52ee7/public_url) | Cisco | Credly Verified Badge |
 | 2026-04-11 | [Digital Mindset](https://www.credly.com/badges/c6b89299-f4da-4b4d-93de-a136065eee33/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-10 | [Administering SAP Sustainability Control Tower - Record of Achievement](https://www.credly.com/badges/7fe3c2ec-d068-4278-a1d6-e3ce744ac608/public_url) | SAP | Credly Verified Badge |
-| 2026-04-10 | [Create Your First Gemini Enterprise Application](https://www.credly.com/badges/f68cab03-5280-4436-bf1d-989b1bbc30c8/public_url) | Google Cloud | Credly Verified Badge |
+| 2026-04-10 | [Create Your First Gemini Application](https://www.credly.com/badges/f68cab03-5280-4436-bf1d-989b1bbc30c8/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-04-10 | [Getting Started with Generative AI](https://www.credly.com/badges/9897db5e-5da6-4cc6-8c14-d522e680c531/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-10 | [Getting Started with SAP Sustainability Data Exchange - Record of Achievement](https://www.credly.com/badges/1749200c-61e9-4682-94e5-fed5ffbf6fba/public_url) | SAP | Credly Verified Badge |
 | 2026-04-09 | [Getting Started with Cybersecurity](https://www.credly.com/badges/348c7425-9d82-4ce6-b383-bcac6d7e3659/public_url) | IBM SkillsBuild | Credly Verified Badge |

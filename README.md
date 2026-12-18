@@ -143,7 +143,7 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
 **Total Portfolio Credentials:** 869
-**Total Verified Skills Mapped:** 3066
+**Total Verified Skills Mapped:** 3064
 
 #### Latest Earned Credentials
 

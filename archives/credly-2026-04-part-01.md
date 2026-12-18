@@ -33,7 +33,7 @@ artifacts: complete, index
 | 2026-04-11 | [AI for Networking](https://www.credly.com/badges/44ef5ed4-03e3-4047-b5c4-341d35a52ee7/public_url) | Cisco | Credly Verified Badge |
 | 2026-04-11 | [Digital Mindset](https://www.credly.com/badges/c6b89299-f4da-4b4d-93de-a136065eee33/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-10 | [Administering SAP Sustainability Control Tower - Record of Achievement](https://www.credly.com/badges/7fe3c2ec-d068-4278-a1d6-e3ce744ac608/public_url) | SAP | Credly Verified Badge |
-| 2026-04-10 | [Create Your First Gemini Enterprise Application](https://www.credly.com/badges/f68cab03-5280-4436-bf1d-989b1bbc30c8/public_url) | Google Cloud | Credly Verified Badge |
+| 2026-04-10 | [Create Your First Gemini Application](https://www.credly.com/badges/f68cab03-5280-4436-bf1d-989b1bbc30c8/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-04-10 | [Getting Started with Generative AI](https://www.credly.com/badges/9897db5e-5da6-4cc6-8c14-d522e680c531/public_url) | IBM SkillsBuild | Credly Verified Badge |
 | 2026-04-10 | [Getting Started with SAP Sustainability Data Exchange - Record of Achievement](https://www.credly.com/badges/1749200c-61e9-4682-94e5-fed5ffbf6fba/public_url) | SAP | Credly Verified Badge |
 | 2026-04-09 | [Getting Started with Cybersecurity](https://www.credly.com/badges/348c7425-9d82-4ce6-b383-bcac6d7e3659/public_url) | IBM SkillsBuild | Credly Verified Badge |
