@@ -1,17 +1,18 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 495 records.
+This document represents a unified, verifiable list of all 496 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-17T03:44:13.858789+00:00 -->
+<!-- retrieved_at: 2026-12-18T01:10:26.341839+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Accelerate Prospect Research with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859) | Google Cloud | Google Skill Badge |
