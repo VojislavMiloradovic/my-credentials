@@ -1,12 +1,12 @@
 # Complete LinkedIn Certifications Archive
 
-This document represents a unified, verifiable list of all 2293 records.
+This document represents a unified, verifiable list of all 2299 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-17T00:14:55.168249+00:00 -->
+<!-- retrieved_at: 2026-12-18T01:41:24.252528+00:00 -->
 
 ## Verified Records Archive
 
@@ -127,6 +127,12 @@ This document represents a unified, verifiable list of all 2293 records.
 | 2026-12 | **Detailing Dispute and Collections Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xorid-hudys-kebot-fodun-talud) |
 | 2026-12 | **Detailing Credit Management Processes in Accounts Receivable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhaf-fuvik-nabyn-pufuk-vatum) |
 | 2026-12 | **Detailing the Dunning Run** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelar-nunir-tukic-lotuc-fekot) |
+| 2026-12 | **Manage and Audit Agent Access in Gemini Enterprise** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Detailing Down Payments Execution** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xaset-byseg-dohag-cohyb-rucuv) |
+| 2026-12 | **Detailing the Configuration for the Payment Run** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-rohok-puvuf-nabeb-cybes) |
+| 2026-12 | **Detailing Process Automation in Accounts Payable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobel-baryd-sigof-morad-bucup) |
+| 2026-12 | **Explaining Basic Concepts of Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykit-nurac-garuc-dohys-doheg) |
+| 2026-12 | **Explaining Corporate Close with Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacec-nonal-cymyh-sevik-bymon) |
 | 2026-11 | **Understand Your Google Cloud Costs** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29320786?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-11 | **SQL and Relational Databases 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/b6c4f284b1e44b3e908099e266a202e3) |
 | 2026-11 | **Data Science Foundations - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/linked_in_profile) |
