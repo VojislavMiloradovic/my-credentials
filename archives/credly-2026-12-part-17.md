@@ -1,8 +1,8 @@
 ---
 archive_platform: Credly Verified Credentials
 chunk_part: 17 of 17
-date_range: 2026-11-27 to 2026-12-13
-total_entries: 17
+date_range: 2026-11-27 to 2026-12-18
+total_entries: 18
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-18 | [Use Machine Learning APIs on Google Cloud Skill Badge](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-12-13 | [chDB Professional](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Associate](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Professional](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/public_url) | ClickHouse | Credly Verified Badge |

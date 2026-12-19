@@ -142,15 +142,16 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 869
-**Total Verified Skills Mapped:** 3064
+**Total Portfolio Credentials:** 870
+**Total Verified Skills Mapped:** 3066
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 869 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 870 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-18 | [Use Machine Learning APIs on Google Cloud Skill Badge](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-12-13 | [chDB Professional](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Associate](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Professional](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/public_url) | ClickHouse | Credly Verified Badge |
@@ -160,7 +161,6 @@ Showing latest 10 of 869 credentials. View full dataset via [Platform Archive In
 | 2026-12-12 | [ClickHouse Observability Professional](https://www.credly.com/badges/579b7533-e25d-4d93-8f8e-fbd7a4c23b66/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-10 | [Principles of Reactive Architecture](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/public_url) | IBM | Credly Verified Badge |
 | 2026-12-10 | [Scala Programming for Data Science - Level 1](https://www.credly.com/badges/fa2c9637-563b-447e-815f-eef6283c01c6/public_url) | IBM | Credly Verified Badge |
-| 2026-12-01 | [Data Science with Scala](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/public_url) | IBM | Credly Verified Badge |
 <!-- CREDLY_BADGES_END -->
 
 
