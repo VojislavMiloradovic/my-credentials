@@ -1,8 +1,8 @@
 ---
 archive_platform: Google Skills Credentials
 chunk_part: 11 of 11
-date_range: 2026-12-15 to 2026-12-17
-total_entries: 12
+date_range: 2026-12-15 to 2026-12-18
+total_entries: 20
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-11.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,14 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-18 | [Evaluate Agents with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [AI Boost Bootcamp: How to Use Gemini for HR 201](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Hill Climb Generative and Agentic Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Query Regulations and Policies](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Prepare for Client Meetings](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Analyze and Compare Financial Reports](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Skills in Gemini: Draft Investor Relations Themes](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Use Machine Learning APIs on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441767) | Google Cloud | Google Skill Badge |
 | 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |

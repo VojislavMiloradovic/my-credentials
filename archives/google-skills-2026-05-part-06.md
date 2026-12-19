@@ -59,7 +59,7 @@ artifacts: complete, index
 | 2026-04-29 | [Build and Deploy Agents in Production](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23881535) | Google Cloud | Google Skill Badge |
 | 2026-04-28 | [Build a Certification Study Guide: PCDBE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23860372) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Generate and Edit Media in Agent Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23836028) | Google Cloud | Google Skill Badge |
-| 2026-04-27 | [Security Command Center: Vulnerabilities and Misconfigurations](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835853) | Google Cloud | Google Skill Badge |
+| 2026-04-27 | [Security Command Center: Vulnerabilities](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835853) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Migrating to Google Cloud: Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835656) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Google Cloud Database Migrations: Strategy](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835574) | Google Cloud | Google Skill Badge |
 | 2026-04-26 | [Liftoff with Google Antigravity: Build a Video Game with AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816150) | Google Cloud | Google Skill Badge |

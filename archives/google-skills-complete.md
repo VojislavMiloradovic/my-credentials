@@ -1,17 +1,25 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 496 records.
+This document represents a unified, verifiable list of all 504 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-18T02:57:35.044464+00:00 -->
+<!-- retrieved_at: 2026-12-19T01:26:52.552045+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-18 | [Evaluate Agents with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [AI Boost Bootcamp: How to Use Gemini for HR 201](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Hill Climb Generative and Agentic Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Query Regulations and Policies](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Prepare for Client Meetings](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Analyze and Compare Financial Reports](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Skills in Gemini: Draft Investor Relations Themes](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Use Machine Learning APIs on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441767) | Google Cloud | Google Skill Badge |
 | 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
@@ -261,7 +269,7 @@ This document represents a unified, verifiable list of all 496 records.
 | 2026-04-29 | [Build and Deploy Agents in Production](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23881535) | Google Cloud | Google Skill Badge |
 | 2026-04-28 | [Build a Certification Study Guide: PCDBE Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23860372) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Generate and Edit Media in Agent Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23836028) | Google Cloud | Google Skill Badge |
-| 2026-04-27 | [Security Command Center: Vulnerabilities and Misconfigurations](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835853) | Google Cloud | Google Skill Badge |
+| 2026-04-27 | [Security Command Center: Vulnerabilities](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835853) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Migrating to Google Cloud: Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835656) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Google Cloud Database Migrations: Strategy](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835574) | Google Cloud | Google Skill Badge |
 | 2026-04-26 | [Liftoff with Google Antigravity: Build a Video Game with AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816150) | Google Cloud | Google Skill Badge |

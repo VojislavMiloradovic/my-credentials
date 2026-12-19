@@ -62,8 +62,8 @@ Showing latest 10 of 5,127 achievements. View full dataset via [Platform Archive
 
 **Public Profile:** [Verify Google Skills Profile](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b)
 
-**Total Portfolio Credentials:** 496
-**Total Verified Skills Mapped:** 495
+**Total Portfolio Credentials:** 504
+**Total Verified Skills Mapped:** 503
 
 #### Google Skills Learning Statistics
 
@@ -79,20 +79,20 @@ Showing latest 10 of 5,127 achievements. View full dataset via [Platform Archive
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 496 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2026-12-part-11.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-11.md)), or [Monolithic File](./archives/google-skills-complete.md).
+Showing latest 10 of 504 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2026-12-part-11.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-11.md)), or [Monolithic File](./archives/google-skills-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-18 | [Evaluate Agents with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [AI Boost Bootcamp: How to Use Gemini for HR 201](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Hill Climb Generative and Agentic Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Query Regulations and Policies](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Prepare for Client Meetings](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Gemini Notebook: Analyze and Compare Financial Reports](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Skills in Gemini: Draft Investor Relations Themes](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998) | Google Cloud | Google Skill Badge |
+| 2026-12-18 | [Use Machine Learning APIs on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441767) | Google Cloud | Google Skill Badge |
 | 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Accelerate Prospect Research with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Support Training Decks in Google Slides](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360835) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Strategy at Culture Speed](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360800) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Pro Courses with Gemini & Vids](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360770) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Google Sheets for Financial Analysts](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360731) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Support Dashboards in Google Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360685) | Google Cloud | Google Skill Badge |
-| 2026-12-15 | [AI Boost Bites: Build Your AI Research Sidekick](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360648) | Google Cloud | Google Skill Badge |
 <!-- GOOGLE_SKILLS_END -->
 
 ## Amazon Web Services Credentials
