@@ -56,8 +56,8 @@ Platform-specific normalization stored in `for_validation/`:
 ### L2_published - Archives & Linked Data
 - **Archive files**: `{platform}-complete.md` (all records), `{platform}-index.md` (summary)
 - **Cross-platform (`generate_jsonld.py`)**: Generated directly from normalized L1 records (`for_validation/*.json`) rather than reconstructed from Markdown archive tables:
-  - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates + `datePrecision`, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` (`data/active_verifications.json`).
-  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "1.1"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), optional cross-provider `claimId`, `snapshotId`, `previousSnapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
+  - `credentials.jsonld`: Full Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph preserving `sourceRecordId`, deterministic `sourceHash`, full ISO-8601 dates + `datePrecision`, structured issuers/skills, per-record `retrievedAt` / `retrievalMethod`, retirement metadata, `evidenceLevel`, `verificationStatus`, `assertionCheckStatus`, `verificationUrlKind`, and TTL-cached `lastVerifiedAt` / `assertionCheckedAt` / `assertionHttpStatus` (`data/active_verifications.json`).
+  - `credentials.feed.json`: Minified compact JSON feed (`schemaVersion: "2.0"`) with globally unique `id` (`<platform>:<sourceRecordId>` with deterministic collision disambiguation), optional cross-provider `claimId`, `snapshotId`, `previousSnapshotId`, SHA-256 `contentHash`, `previousContentHash`, `compatibilityPolicy`, `countsByPlatform`, and lean credential records for token-efficient AI and programmatic ingestion.
   - `credentials.ndjson`: Streaming newline-delimited JSON feed (one compact record per line) for streaming parsers, `jq`, and RAG chunking.
   - `credentials.feed.schema.json`: Versioned Draft-07 JSON Schema with shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` (including `#/$defs/deltaUpdateRecord`, `#/$defs/removedRecord`, and `#/$defs/platformDeltaSummary`) definitions plus explicit SemVer compatibility policy for external consumers.
   - `credentials.delta.json`: Incremental semantic diff (`$schema`, `added`, `updated`, `removed`, `retiredIds`, `reinstatedIds`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) comparing the current snapshot against the prior `credentials.feed.json` keyed by `id` and semantic fields. Volatile `retrievedAt`-only refreshes are excluded from `updated[]` and tracked under `metadataRefreshedCount`, while substantive updates include `changedFields`.
@@ -181,12 +181,15 @@ Records in `credentials.jsonld` carry standardized provenance classification met
 |-------|------|-----------------|-------------|
 | `evidenceLevel` | string | `"issuer_credential"`, `"issuer_profile"`, `"platform_activity"`, `"self_reported"` | Strength and origin of evidence backing the credential |
 | `verificationUrlKind` | string | `"credential_assertion"`, `"profile_page"`, `"catalog_page"`, `"none"` | Semantic role of the attached verification URL |
-| `verificationStatus` | string | `"verified"`, `"unverified"`, `"retired"`, `"expired"`, `"unknown"` | Pragmatic status (retirement/expiration take strict precedence) |
-| `lastVerifiedAt` | string \| null | ISO-8601 UTC timestamp or `null` | Last time an independent assertion endpoint returned `2xx` |
+| `verificationStatus` | string | `"assertion_verified"`, `"source_verified"`, `"unverified"`, `"retired"`, `"expired"`, `"unknown"` | Pragmatic status separating fresh HTTP-confirmed assertions (`"assertion_verified"`) from API/scrape retrieval without a fresh passing probe (`"source_verified"`); retirement/expiration take strict precedence |
+| `assertionCheckStatus` | string | `"alive"`, `"stale"`, `"dead"`, `"unchecked"`, `"not_applicable"` | Orthogonal HTTP assertion probe status for `credential_assertion` URLs |
+| `lastVerifiedAt` | string \| null | ISO-8601 UTC timestamp or `null` | Last time an independent assertion endpoint returned `2xx` within the active TTL |
+| `assertionCheckedAt` | string \| null | ISO-8601 UTC timestamp or `null` | Timestamp of the most recent HTTP assertion probe (even when `stale` or `dead`) |
+| `assertionHttpStatus` | integer \| null | HTTP status code or `null` | HTTP status returned by the most recent assertion probe, if recorded |
 
 - **Cache File (`data/active_verifications.json`)**: Maps assertion URLs (`evidenceLevel == "issuer_credential"` and `verificationUrlKind == "credential_assertion"`) to `{ "last_verified_at", "http_status", "alive", "method" }` using a 30-day default TTL.
-- **JSON-LD Integration (`generate_jsonld.py`)**: Reads `data/active_verifications.json` on regeneration; when a non-retired, non-expired `credential_assertion` URL has `alive: true` within the 30-day TTL, `generate_jsonld.py` populates `lastVerifiedAt` and elevates `verificationStatus` to `"verified"`.
-- **Scheduled Probing (`.github/workflows/verify_assertions.yml`)**: Runs weekly (Sundays `03:00 UTC`) with rate-limited async `HEAD` probes (falling back to `GET` on `{400, 403, 405, 501}`), then regenerates `credentials.jsonld` and runs strict cross-artifact validation.
+- **JSON-LD Integration (`generate_jsonld.py`)**: Reads `data/active_verifications.json` on regeneration; when a non-retired, non-expired `credential_assertion` URL has `alive: true` within the 30-day TTL, `generate_jsonld.py` sets `assertionCheckStatus: "alive"`, populates `lastVerifiedAt` / `assertionCheckedAt` / `assertionHttpStatus`, and promotes `verificationStatus` to `"assertion_verified"`. Unchecked, stale, or dead API/scrape assertions remain `"source_verified"` with `lastVerifiedAt: null`.
+- **Scheduled Probing (`.github/workflows/verify_assertions.yml`)**: Runs weekly (Sundays `03:00 UTC`) with rate-limited async `HEAD` probes (falling back to `GET` on `{400, 403, 404, 405, 501}`), then regenerates `credentials.jsonld` and runs strict cross-artifact validation.
 
 ## Manifest Schema
 
@@ -274,7 +277,7 @@ def main():
 
 ### Cross-Platform
 - `credentials.jsonld` - L1-sourced Schema.org `ProfilePage` / `EducationalOccupationalCredential` graph
-- `credentials.feed.json` - Minified compact JSON machine feed (`schemaVersion: "1.1"`, `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + optional `claimId` + lean records)
+- `credentials.feed.json` - Minified compact JSON machine feed (`schemaVersion: "2.0"`, `snapshotId`, `previousSnapshotId`, `contentHash`, `compatibilityPolicy`, `countsByPlatform`, globally unique `id` + optional `claimId` + lean records)
 - `credentials.ndjson` - Streaming newline-delimited JSON machine feed (one compact record per line)
 - `credentials.feed.schema.json` - Published Draft-07 JSON Schema (`#/$defs/credentialRecord`, `#/$defs/deltaFeed`) and SemVer compatibility contract
 - `credentials.delta.json` - Incremental changelog/delta feed (`$schema`, `changed`, `added`, `updated` with `changedFields`, `removed`, `retiredIds`, `reinstatedIds`, `unchangedCount`, `metadataRefreshedCount`, `summaryByPlatform`) against prior snapshot
@@ -286,7 +289,7 @@ def main():
 
 ## Machine Feed Contract & Compatibility Policy
 
-- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"1.1"`). Additive optional top-level or credential properties preserve `1.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"2.0"`).
+- **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"2.0"`). Additive optional top-level or credential properties preserve `2.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"3.0"`).
 - **Identity & Linking Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier; optional `claimId` links cross-provider observations of the same achievement without auto-merging records.
 - **Incremental Polling**: Consumers can inspect `changed`, `snapshotId`, `previousSnapshotId`, `contentHash`, `metadataRefreshedCount`, `retiredIds`, `reinstatedIds`, and `summaryByPlatform` in `credentials.delta.json` (plus `previousContentHash`) or catch up across missed runs via `credentials.changelog.ndjson` before fetching the full `credentials.feed.json`, applying only substantive `added`, `updated` (with `changedFields`), and `removed` entries keyed by `id` while ignoring volatile `retrievedAt`-only refreshes.
 
@@ -296,3 +299,4 @@ def main():
 - **v1.1** (2026): Published `credentials.feed.schema.json`, `credentials.delta.json`, deterministic `snapshotId`/`contentHash`, globally unique feed `id`s, and explicit `datePrecision` metadata
 - **v1.2** (2026): Added automated pre-promotion JSON Schema validation in `publish_staged.py` (`validate_staged_schemas`) using shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` definitions, plus semantic delta optimization (`metadataRefreshedCount`, volatile `retrievedAt` suppression, `changedFields`, and `summaryByPlatform`)
 - **v1.3** (2026): Bumped compact feed contract to `schemaVersion: "1.1"` with `previousSnapshotId` on `credentials.feed.json`, optional cross-provider `claimId` linking, explicit `retiredIds`/`reinstatedIds` lifecycle lists in `credentials.delta.json`, and bounded rolling `credentials.changelog.ndjson` (20-snapshot ring buffer)
+- **v2.0** (2026): Breaking provenance contract bump (`schemaVersion: "2.0"`) splitting `verificationStatus: "verified"` into `"assertion_verified"` (fresh HTTP `2xx` probe) vs `"source_verified"` (API/scrape retrieval without fresh passing probe), adding required `assertionCheckStatus` (`alive | stale | dead | unchecked | not_applicable`) plus `assertionCheckedAt` and `assertionHttpStatus`, and adding `404` to `verify_assertions.py` `HEAD -> GET` fallback
