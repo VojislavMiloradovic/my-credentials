@@ -1719,14 +1719,23 @@ def build_feed_delta_payload(
     }
 
 
+def _schema_major_version(version: Any) -> str | None:
+    """Extract the major version token from a semver-like schemaVersion string."""
+    if not isinstance(version, str):
+        return None
+    major = version.strip().split(".", 1)[0]
+    return major or None
+
+
 def build_changelog_entries(
     changelog_path: str,
     delta_payload: dict[str, Any],
     *,
     max_entries: int = CHANGELOG_MAX_ENTRIES,
 ) -> list[dict[str, Any]]:
-    """Load existing changelog NDJSON entries and append delta_payload if changed (bounded)."""
+    """Load same-major changelog NDJSON entries and append delta_payload if changed (bounded)."""
     entries: list[dict[str, Any]] = []
+    target_major = _schema_major_version(delta_payload.get("schemaVersion"))
     if changelog_path and os.path.isfile(changelog_path):
         try:
             with open(changelog_path, "r", encoding="utf-8") as f:
@@ -1736,8 +1745,15 @@ def build_changelog_entries(
                         continue
                     try:
                         parsed = json.loads(line)
-                        if isinstance(parsed, dict):
-                            entries.append(parsed)
+                        if not isinstance(parsed, dict):
+                            continue
+                        if (
+                            target_major is not None
+                            and _schema_major_version(parsed.get("schemaVersion"))
+                            != target_major
+                        ):
+                            continue
+                        entries.append(parsed)
                     except json.JSONDecodeError:
                         continue
         except OSError:
