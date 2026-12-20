@@ -36,14 +36,14 @@ class TestEvidenceClassification:
             (
                 "credly",
                 "https://www.credly.com/badges/abc-123/public_url",
-                VerificationStatus.VERIFIED,
+                VerificationStatus.SOURCE_VERIFIED,
                 EvidenceLevel.ISSUER_CREDENTIAL,
                 VerificationUrlKind.CREDENTIAL_ASSERTION,
             ),
             (
                 "google-skills",
                 "https://www.skills.google/public_profiles/user-1/badges/29734400",
-                VerificationStatus.VERIFIED,
+                VerificationStatus.SOURCE_VERIFIED,
                 EvidenceLevel.ISSUER_CREDENTIAL,
                 VerificationUrlKind.CREDENTIAL_ASSERTION,
             ),
@@ -249,9 +249,21 @@ class TestPydanticAutoClassification:
             issuer_name="IBM",
             verify_url="https://www.credly.com/badges/123/public_url",
         )
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
         assert model.evidence_level == EvidenceLevel.ISSUER_CREDENTIAL
         assert model.verification_url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
+
+    def test_legacy_verified_string_coerced_to_source_verified(self):
+        model = CredlyBadgeItemModel(
+            id="credly-legacy",
+            title="Legacy Badge",
+            name="Legacy Badge",
+            issuer="IBM",
+            issuer_name="IBM",
+            verify_url="https://www.credly.com/badges/legacy/public_url",
+            verification_status="verified",
+        )
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
     def test_google_skills_badge_auto_classified_verified(self):
         model = GoogleBadgeItemModel(
@@ -260,7 +272,7 @@ class TestPydanticAutoClassification:
             name="GCP Badge",
             verify_url="https://www.skills.google/public_profiles/abc/badges/123",
         )
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
         assert model.evidence_level == EvidenceLevel.ISSUER_CREDENTIAL
         assert model.verification_url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
 
@@ -351,7 +363,8 @@ class TestJsonLdParserFixes:
             creds[0]["verifyUrl"]
             == "https://www.skills.google/public_profiles/u1/badges/26909457"
         )
-        assert creds[0]["verificationStatus"] == "verified"
+        assert creds[0]["verificationStatus"] == "source_verified"
+        assert creds[0]["assertionCheckStatus"] == "unchecked"
         assert creds[0]["evidenceLevel"] == "issuer_credential"
         assert creds[0]["verificationUrlKind"] == "credential_assertion"
 
@@ -467,7 +480,8 @@ class TestJsonLdParserFixes:
                 "sourcePlatform": "credly",
                 "retrievalMethod": "api",
                 "retrievedAt": "2026-11-26T00:00:00+00:00",
-                "verificationStatus": "verified",
+                "verificationStatus": "source_verified",
+                "assertionCheckStatus": "unchecked",
                 "evidenceLevel": "issuer_credential",
                 "verificationUrlKind": "credential_assertion",
                 "sourceUrl": "https://www.credly.com/badges/1/public_url",
@@ -480,4 +494,26 @@ class TestJsonLdParserFixes:
         validator._validate_jsonld_provenance("credly", credentials, counts)
         assert len(validator.results) == 0
         assert counts.provenance_evidence_level == "issuer_credential"
+        assert counts.provenance_assertion_check_status == "unchecked"
         assert counts.provenance_verification_url_kind == "credential_assertion"
+
+    def test_cross_artifact_validator_flags_assertion_inconsistency(self):
+        validator = CrossArtifactValidator(strict=True, warn_mode=False)
+        counts = PlatformCounts(platform="credly")
+        credentials = [
+            {
+                "platform": "credly",
+                "sourcePlatform": "credly",
+                "retrievalMethod": "api",
+                "retrievedAt": "2026-11-26T00:00:00+00:00",
+                "verificationStatus": "assertion_verified",
+                "assertionCheckStatus": "dead",
+                "evidenceLevel": "issuer_credential",
+                "verificationUrlKind": "credential_assertion",
+                "lastVerifiedAt": None,
+                "recognizedBy": {"@type": "Organization", "name": "Credly"},
+            }
+        ]
+        validator._validate_jsonld_provenance("credly", credentials, counts)
+        names = {r.check_name for r in validator.results}
+        assert "jsonld_provenance_assertion_consistency" in names
