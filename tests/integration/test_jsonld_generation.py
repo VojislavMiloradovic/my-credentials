@@ -832,3 +832,29 @@ class TestJsonLdMain:
             "2.0:2222222222222222",
             "2.0:3333333333333333",
         ]
+
+        # Prior-major entries are dropped; same-major minor bumps are preserved
+        mixed_changelog = temp_dir / "mixed.changelog.ndjson"
+        legacy_entry = {
+            "schemaVersion": "1.1",
+            "snapshotId": "1.1:old0000000000000",
+            "previousSnapshotId": None,
+            "changed": True,
+        }
+        minor_entry = dict(
+            d,
+            schemaVersion="2.1",
+            snapshotId="2.1:4444444444444444",
+            previousSnapshotId=d["snapshotId"],
+        )
+        mixed_changelog.write_text(
+            "\n".join(json.dumps(e) for e in [legacy_entry, d]) + "\n",
+            encoding="utf-8",
+        )
+        rolled = build_changelog_entries(
+            str(mixed_changelog), minor_entry, max_entries=5
+        )
+        assert [e["snapshotId"] for e in rolled] == [
+            d["snapshotId"],
+            "2.1:4444444444444444",
+        ]
