@@ -429,7 +429,7 @@ Validates pragmatic evidence classification across `models/provenance.py`, Pydan
 
 - **Evidence & URL Taxonomy**: Verifies `EvidenceLevel` (`issuer_credential`, `issuer_profile`, `platform_activity`, `self_reported`) and `VerificationUrlKind` (`credential_assertion`, `profile_page`, `catalog_page`, `none`) across all 6 platforms and external issuer patterns (Credly, SAP Badger, Skilljar, Accredible, Microsoft Learn Share API, Google Cloud Skills, Cognitive Class, NVIDIA, OPSWAT, Oracle, Tigera) using `urlparse` hostname and path matching rather than raw substring checks.
 - **Spoofed & Malformed URL Guards**: Ensures path-embedded domains, lookalike host prefixes, userinfo `@` host tricks, and non-HTTP(S) schemes are not elevated to `issuer_credential` or `issuer_profile`.
-- **Precedence Rules**: Ensures `retired=True` always yields `"retired"`, `expired`/`revoked` yields `"expired"`, scraped/API assertions start `"verified"`, unprobed exported assertions (e.g., LinkedIn external certs) start `"unverified"`, and unbacked records are `"unknown"`.
+- **Precedence Rules**: Ensures `retired=True` always yields `"retired"`, `expired`/`revoked` yields `"expired"`, scraped/API assertions start `"source_verified"` (promoted to `"assertion_verified"` only when backed by a fresh `alive: true` probe), legacy L1 `"verified"` strings coerce cleanly to `"source_verified"`, unprobed exported assertions (e.g., LinkedIn external certs) start `"unverified"`, and unbacked records are `"unknown"`.
 - **Archive Parser Edge Cases**: Covers deprecated `[Title][[Title](url)]` nested brackets, escaped `\|` table pipes, and plain-text Google Developer URLs.
 
 ### Lightweight HTTP Assertion Prober (`tests/unit/test_verify_assertions.py`)
@@ -440,8 +440,8 @@ Validates `verify_assertions.py`, the `data/active_verifications.json` TTL cache
 |---|---|
 | `TestExtractAssertionUrls` | Filters `credentials.jsonld` strictly to `evidenceLevel == "issuer_credential"` and `verificationUrlKind == "credential_assertion"`, deduplicates, ignores non-HTTP(S) or malformed entries |
 | `TestCacheFreshnessAndPersistence` | 30-day TTL boundary checks (`is_cache_entry_fresh`, `is_verified_and_fresh`), UTC/`Z` timestamp parsing, corrupt/missing cache handling, and atomic cache persistence |
-| `TestHttpProbing` | `urllib3.PoolManager` mocks for `HEAD` 200, `HEAD` -> `GET` fallback on `{400, 403, 405, 501}`, 404/network failure recording (`alive: false`), `--retry-failed`, `--limit`, and `DomainRateLimiter` throttling |
-| `TestCliAndJsonLdIntegration` | End-to-end `run_verification` + CLI `main`, and verification that `generate_jsonld.py` elevates non-retired/non-expired `credential_assertion` records to `"verified"` with `lastVerifiedAt` only when `alive == True` within the 30-day TTL |
+| `TestHttpProbing` | `urllib3.PoolManager` mocks for `HEAD` 200, `HEAD` -> `GET` fallback on `{400, 403, 404, 405, 501}`, persistent 404/network failure recording (`alive: false`), `--retry-failed`, `--limit`, and `DomainRateLimiter` throttling |
+| `TestCliAndJsonLdIntegration` | End-to-end `run_verification` + CLI `main`, and verification that `generate_jsonld.py` promotes non-retired/non-expired `credential_assertion` records to `"assertion_verified"` with `assertionCheckStatus: "alive"` and `lastVerifiedAt` only when `alive == True` within the 30-day TTL (while recording `assertionCheckedAt` / `assertionHttpStatus` for `stale` and `dead` probes) |
 
 ```bash
 # Run provenance and active verification unit tests (< 2s)
@@ -462,7 +462,7 @@ uv run python verify_assertions.py --limit 10 --dry-run
 
 ## Testing Staged Fail-Closed Publication & L1-First Feeds
 
-- `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, preservation of `sourceRecordId`, optional cross-provider `claimId`, deterministic `sourceHash`, full ISO-8601 timestamps, retirement metadata, compact `credentials.feed.json` (`schemaVersion: "1.1"`, `previousSnapshotId`), `credentials.ndjson`, shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed` schema validation, semantic `credentials.delta.json` (`changedFields`, `summaryByPlatform`, `retiredIds`, `reinstatedIds`, `retrievedAt` noise suppression), bounded rolling `credentials.changelog.ndjson`, and discovery references in `llms.txt` / `llms-full.txt`.
+- `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, preservation of `sourceRecordId`, optional cross-provider `claimId`, deterministic `sourceHash`, full ISO-8601 timestamps, retirement metadata, compact `credentials.feed.json` (`schemaVersion: "2.0"`, `previousSnapshotId`, `assertionCheckStatus`), `credentials.ndjson`, shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed` schema validation, semantic `credentials.delta.json` (`changedFields`, `summaryByPlatform`, `retiredIds`, `reinstatedIds`, `retrievedAt` noise suppression), bounded rolling `credentials.changelog.ndjson`, and discovery references in `llms.txt` / `llms-full.txt`.
 - `tests/unit/test_staged_publication.py` verifies `PipelineBase._enrich_record_list_provenance`, `publish_staged.py` stage isolation, `validate_staged_schemas` pre-promotion checks, fail-closed abort before live mutation, atomic promotion with rollback, and `cross_artifact_validator.py` L1-to-JSON-LD `sourceHash` & machine-feed parity checks.
 
 ```bash
