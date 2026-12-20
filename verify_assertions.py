@@ -25,6 +25,7 @@ JSONLD_PATH = "credentials.jsonld"
 CACHE_PATH = "data/active_verifications.json"
 DEFAULT_TTL_DAYS = 30
 DEFAULT_TIMEOUT_SECONDS = 10.0
+DEFAULT_MAX_REDIRECTS = 10
 DEFAULT_GLOBAL_CONCURRENCY = 10
 DEFAULT_PER_DOMAIN_CONCURRENCY = 2
 DEFAULT_MIN_DOMAIN_INTERVAL_SECONDS = 0.25
@@ -251,7 +252,12 @@ def probe_single_url(
     }
     timeout_cfg = urllib3.Timeout(connect=min(timeout, 5.0), read=timeout)
     retries = Retry(
-        total=2,
+        total=None,
+        connect=2,
+        read=2,
+        status=2,
+        redirect=DEFAULT_MAX_REDIRECTS,
+        other=0,
         backoff_factor=0.5,
         status_forcelist=[429, 500, 502, 503, 504],
         allowed_methods=frozenset(["HEAD", "GET"]),
