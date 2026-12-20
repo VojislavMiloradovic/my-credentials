@@ -1,17 +1,22 @@
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 504 records.
+This document represents a unified, verifiable list of all 509 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-19T02:54:25.243171+00:00 -->
+<!-- retrieved_at: 2026-12-20T02:35:16.045749+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-19 | [Dataflow: Streaming ML, Containers, and Observability](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947) | Google Cloud | Google Skill Badge |
+| 2026-12-19 | [Dataflow: Templates, Deployment, and Job Updates](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838) | Google Cloud | Google Skill Badge |
+| 2026-12-19 | [Secure your Agents with Gemini Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699) | Google Cloud | Google Skill Badge |
+| 2026-12-19 | [Gemini for business: Automate Investment Deal Reviews](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456439) | Google Cloud | Google Skill Badge |
+| 2026-12-19 | [Production Machine Learning Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456311) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Evaluate Agents with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [AI Boost Bootcamp: How to Use Gemini for HR 201](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Hill Climb Generative and Agentic Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098) | Google Cloud | Google Skill Badge |
