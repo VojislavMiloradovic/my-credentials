@@ -9,17 +9,28 @@ from enum import Enum
 from typing import Any
 from urllib.parse import urlparse
 
-from pydantic import BaseModel, Field, model_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 class VerificationStatus(str, Enum):
     """Verification status of a credential record."""
 
-    VERIFIED = "verified"
+    ASSERTION_VERIFIED = "assertion_verified"
+    SOURCE_VERIFIED = "source_verified"
     UNVERIFIED = "unverified"
     RETIRED = "retired"
     EXPIRED = "expired"
     UNKNOWN = "unknown"
+
+
+class AssertionCheckStatus(str, Enum):
+    """Orthogonal HTTP assertion probe status for credential_assertion URLs."""
+
+    ALIVE = "alive"
+    STALE = "stale"
+    DEAD = "dead"
+    UNCHECKED = "unchecked"
+    NOT_APPLICABLE = "not_applicable"
 
 
 class EvidenceLevel(str, Enum):
@@ -235,7 +246,7 @@ def classify_credential_evidence(
         and url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
         and method_str in ("api", "scrape")
     ):
-        status = VerificationStatus.VERIFIED
+        status = VerificationStatus.SOURCE_VERIFIED
     elif (
         url_kind != VerificationUrlKind.NONE
         or evidence_level != EvidenceLevel.SELF_REPORTED
@@ -276,6 +287,18 @@ class ProvenanceBase(BaseModel):
         default=VerificationStatus.UNKNOWN,
         description="Current verification status of the credential",
     )
+    assertion_check_status: AssertionCheckStatus = Field(
+        default=AssertionCheckStatus.NOT_APPLICABLE,
+        description="Orthogonal HTTP assertion probe status for credential_assertion URLs",
+    )
+    assertion_checked_at: datetime | None = Field(
+        None,
+        description="When this credential's assertion URL was last HTTP-probed (even if stale or dead)",
+    )
+    assertion_http_status: int | None = Field(
+        None,
+        description="HTTP status code returned by the most recent assertion probe, if recorded",
+    )
     evidence_level: EvidenceLevel = Field(
         default=EvidenceLevel.SELF_REPORTED,
         description="Strength/origin of evidence backing the credential",
@@ -305,12 +328,22 @@ class ProvenanceBase(BaseModel):
         description="Date when the credential was retired (ISO format YYYY-MM-DD)",
     )
 
+    @field_validator("verification_status", mode="before")
+    @classmethod
+    def _coerce_legacy_verified_status(cls, value: Any) -> Any:
+        """Coerce legacy L1 'verified' string to 'source_verified' for backward compatibility."""
+        if isinstance(value, str) and value.strip().lower() == "verified":
+            return VerificationStatus.SOURCE_VERIFIED.value
+        return value
+
     def model_post_init(self, __context: Any, /) -> None:
         """Ensure timestamps are timezone-aware."""
         if self.retrieved_at.tzinfo is None:
             self.retrieved_at = self.retrieved_at.replace(tzinfo=UTC)
         if self.last_verified_at and self.last_verified_at.tzinfo is None:
             self.last_verified_at = self.last_verified_at.replace(tzinfo=UTC)
+        if self.assertion_checked_at and self.assertion_checked_at.tzinfo is None:
+            self.assertion_checked_at = self.assertion_checked_at.replace(tzinfo=UTC)
 
     @model_validator(mode="after")
     def _auto_classify_provenance(self) -> "ProvenanceBase":
