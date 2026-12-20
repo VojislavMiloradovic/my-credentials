@@ -1,12 +1,12 @@
 # Complete LinkedIn Certifications Archive
 
-This document represents a unified, verifiable list of all 2299 records.
+This document represents a unified, verifiable list of all 2325 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-18T01:41:24.252528+00:00 -->
+<!-- retrieved_at: 2026-12-20T02:51:30.400578+00:00 -->
 
 ## Verified Records Archive
 
@@ -133,6 +133,32 @@ This document represents a unified, verifiable list of all 2299 records.
 | 2026-12 | **Detailing Process Automation in Accounts Payable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobel-baryd-sigof-morad-bucup) |
 | 2026-12 | **Explaining Basic Concepts of Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykit-nurac-garuc-dohys-doheg) |
 | 2026-12 | **Explaining Corporate Close with Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacec-nonal-cymyh-sevik-bymon) |
+| 2026-12 | **Use Machine Learning APIs on Google Cloud Skill Badge** | Google | [Verify Record](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/linked_in_profile) |
+| 2026-12 | **Skills in Gemini: Draft Investor Relations Themes** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Analyze and Compare Financial Reports** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Prepare for Client Meetings** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Query Regulations and Policies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Hill Climb Generative and Agentic Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for HR 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Evaluate Agents with Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Explaining Payables Management Master Data** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xifas-mabeb-sopev-pikok-cemym) |
+| 2026-12 | **Explaining Payables Invoice Processing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvob-bymug-tylus-ryvil-racam) |
+| 2026-12 | **Explaining the Outgoing Payment Process** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xycav-besul-gufek-hisut-rosok) |
+| 2026-12 | **Explaining Payables Management Period-End Closing Activities** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvid-lepes-veviv-retet-tedik) |
+| 2026-12 | **Outlining Processes in Record to Report** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xumeg-nubav-bohaf-kyfip-nycyh) |
+| 2026-12 | **Outlining Processes in Payables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xahov-cubuf-karod-pihyb-vagin) |
+| 2026-12 | **Outlining Processes in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xomul-nupag-rycym-ricab-notis) |
+| 2026-12 | **Outlining Processes in Asset Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xagic-nekyh-dygop-bokal-sofes) |
+| 2026-12 | **Production Machine Learning Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456311?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini for business: Automate Investment Deal Reviews** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456439?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Secure your Agents with Gemini Platform** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Dataflow: Templates, Deployment, and Job Updates** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Dataflow: Streaming ML, Containers, and Observability** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Procurement Process Overview - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudyl-hateb-bovyg-saned-ritol) |
+| 2026-12 | **Creating a Full Project within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucyg-cocuv-cevoc-rinyv-kusyn) |
+| 2026-12 | **Creating Sourcing Events within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xukil-gerek-ryfal-tufob-malyv) |
+| 2026-12 | **Working with Pricing Tactics and Response Options within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobis-gylac-bifim-takyk-vuryk) |
+| 2026-12 | **Project Monitoring and Event Administration within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelit-guseg-nebin-penic-mohel) |
 | 2026-11 | **Understand Your Google Cloud Costs** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29320786?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-11 | **SQL and Relational Databases 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/b6c4f284b1e44b3e908099e266a202e3) |
 | 2026-11 | **Data Science Foundations - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/linked_in_profile) |
