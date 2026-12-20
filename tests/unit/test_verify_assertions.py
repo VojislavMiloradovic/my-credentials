@@ -193,17 +193,40 @@ class TestHttpProbing:
         head_resp.release_conn.assert_called_once()
         get_resp.release_conn.assert_called_once()
 
-    def test_head_404_does_not_fallback_and_marks_dead(self):
+    def test_head_404_falls_back_to_get_404_and_marks_dead(self):
         mock_pool = MagicMock()
         head_resp = MagicMock(status=404)
-        mock_pool.request.return_value = head_resp
+        get_resp = MagicMock(status=404)
+        mock_pool.request.side_effect = [head_resp, get_resp]
 
         res = probe_single_url(mock_pool, "https://verify.skilljar.com/c/missing")
 
         assert res["alive"] is False
         assert res["http_status"] == 404
-        assert res["method"] == "HEAD"
-        mock_pool.request.assert_called_once()
+        assert res["method"] == "GET"
+        assert mock_pool.request.call_count == 2
+        assert mock_pool.request.call_args_list[0].args[0] == "HEAD"
+        assert mock_pool.request.call_args_list[1].args[0] == "GET"
+        assert mock_pool.request.call_args_list[1].kwargs["preload_content"] is False
+        head_resp.release_conn.assert_called_once()
+        get_resp.release_conn.assert_called_once()
+
+    def test_head_404_falls_back_to_get_200(self):
+        mock_pool = MagicMock()
+        head_resp = MagicMock(status=404)
+        get_resp = MagicMock(status=200)
+        mock_pool.request.side_effect = [head_resp, get_resp]
+
+        res = probe_single_url(
+            mock_pool, "https://learn.microsoft.com/api/credentials/share/en-us/x/y"
+        )
+
+        assert res["alive"] is True
+        assert res["http_status"] == 200
+        assert res["method"] == "GET"
+        assert mock_pool.request.call_count == 2
+        head_resp.release_conn.assert_called_once()
+        get_resp.release_conn.assert_called_once()
 
     def test_network_error_records_failure(self):
         mock_pool = MagicMock()
@@ -412,17 +435,32 @@ class TestCliAndJsonLdIntegration:
 
         by_name = {c["name"]: c for c in creds}
 
-        assert by_name["Verified Ext"]["verificationStatus"] == "verified"
+        assert by_name["Verified Ext"]["verificationStatus"] == "assertion_verified"
+        assert by_name["Verified Ext"]["assertionCheckStatus"] == "alive"
         assert by_name["Verified Ext"]["lastVerifiedAt"] == fresh_ts
+        assert by_name["Verified Ext"]["assertionCheckedAt"] == fresh_ts
+        assert by_name["Verified Ext"]["assertionHttpStatus"] == 200
 
         assert by_name["Stale Ext"]["verificationStatus"] == "unverified"
+        assert by_name["Stale Ext"]["assertionCheckStatus"] == "stale"
         assert by_name["Stale Ext"]["lastVerifiedAt"] is None
+        assert by_name["Stale Ext"]["assertionCheckedAt"] == stale_ts
+        assert by_name["Stale Ext"]["assertionHttpStatus"] == 200
 
         assert by_name["Dead Ext"]["verificationStatus"] == "unverified"
+        assert by_name["Dead Ext"]["assertionCheckStatus"] == "dead"
         assert by_name["Dead Ext"]["lastVerifiedAt"] is None
+        assert by_name["Dead Ext"]["assertionCheckedAt"] == fresh_ts
+        assert by_name["Dead Ext"]["assertionHttpStatus"] == 404
 
         assert by_name["Retired Ext"]["verificationStatus"] == "retired"
+        assert by_name["Retired Ext"]["assertionCheckStatus"] == "alive"
         assert by_name["Retired Ext"]["lastVerifiedAt"] == fresh_ts
+        assert by_name["Retired Ext"]["assertionCheckedAt"] == fresh_ts
+        assert by_name["Retired Ext"]["assertionHttpStatus"] == 200
 
         assert by_name["AWS Profile Item"]["verificationStatus"] == "unverified"
+        assert by_name["AWS Profile Item"]["assertionCheckStatus"] == "not_applicable"
         assert by_name["AWS Profile Item"]["lastVerifiedAt"] is None
+        assert by_name["AWS Profile Item"]["assertionCheckedAt"] is None
+        assert by_name["AWS Profile Item"]["assertionHttpStatus"] is None
