@@ -1,8 +1,8 @@
 ---
 archive_platform: Credly Verified Credentials
 chunk_part: 17 of 17
-date_range: 2026-11-27 to 2026-12-18
-total_entries: 18
+date_range: 2026-11-27 to 2026-12-20
+total_entries: 29
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,17 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-20 | [Knowledge Badge - Get Started with AI Agents on Databricks](https://www.credential.net/40b2e09f-af87-41d6-bfe3-4d675b87ed73) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge -  Get Started with Databricks for Data Engineering](https://www.credential.net/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Data Warehousing](https://www.credential.net/e6e18123-d312-451f-b627-93920ec14921) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge -  Get Started with Databricks Platform Administration](https://www.credential.net/263215bb-c10d-4ad6-850c-3ee0a00e7498) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Data Governance on Databricks](https://www.credential.net/9a0e7d26-37a2-4638-9a59-ab2060b293eb) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge -  Get Started with SQL Analytics and BI on Databricks](https://www.credential.net/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks Apps](https://www.credential.net/dfdd3984-6f37-4375-b99f-948dd7d451cd) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks: End to End](https://www.credential.net/8e9c1e48-91d6-4b54-9b00-b8aecd06d759) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge -   Get Started with Databricks for Generative AI](https://www.credential.net/b7950c00-b888-4e85-8216-736cc75c8d38) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Machine Learning](https://www.credential.net/b09dd6bb-0133-42d2-9428-128ecb3daba8) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Lakebase](https://www.credential.net/f55df850-8026-4638-a5f0-b4d2c18b7461) | Databricks Academy | Credly External Badge |
 | 2026-12-18 | [Use Machine Learning APIs on Google Cloud Skill Badge](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-12-13 | [chDB Professional](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Associate](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/public_url) | ClickHouse | Credly Verified Badge |
