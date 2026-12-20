@@ -457,7 +457,10 @@ class TestJsonLdMain:
         assert credly_item["dateCreated"] == "2026-10-31T02:40:58+00:00"
         assert credly_item["retrievedAt"] == "2026-11-01T09:59:00+00:00"
         assert credly_item["lastVerifiedAt"] == "2024-06-14T12:00:00+00:00"
-        assert credly_item["verificationStatus"] == "verified"
+        assert credly_item["verificationStatus"] == "assertion_verified"
+        assert credly_item["assertionCheckStatus"] == "alive"
+        assert credly_item["assertionCheckedAt"] == "2024-06-14T12:00:00+00:00"
+        assert credly_item["assertionHttpStatus"] == 200
         assert credly_item["skills"] == ["AWS", "DevOps"]
         assert credly_item["issuer"] == "Amazon Web Services"
 
@@ -518,7 +521,7 @@ class TestJsonLdMain:
 
         schema_doc = json.loads(schema_path.read_text(encoding="utf-8"))
         jsonschema.validate(instance=feed_data, schema=schema_doc)
-        assert feed_data["snapshotId"].startswith("1.1:")
+        assert feed_data["snapshotId"].startswith("2.0:")
         assert len(feed_data["contentHash"]) == 64
         assert "compatibilityPolicy" in feed_data
 
@@ -705,7 +708,7 @@ class TestJsonLdMain:
             previous_content_hash=prev_feed["contentHash"],
             previous_snapshot_id=prev_feed["snapshotId"],
         )
-        assert curr_feed["schemaVersion"] == "1.1"
+        assert curr_feed["schemaVersion"] == "2.0"
         assert curr_feed["previousSnapshotId"] == prev_feed["snapshotId"]
         assert curr_feed["previousContentHash"] == prev_feed["contentHash"]
         assert curr_feed["contentHash"] == compute_feed_content_hash(
@@ -814,7 +817,7 @@ class TestJsonLdMain:
         assert len(entries_dup) == 1
 
         d2 = dict(
-            d, snapshotId="1.1:2222222222222222", previousSnapshotId=d["snapshotId"]
+            d, snapshotId="2.0:2222222222222222", previousSnapshotId=d["snapshotId"]
         )
         entries_2 = build_changelog_entries(str(changelog_path), d2, max_entries=2)
         assert len(entries_2) == 2
@@ -822,10 +825,10 @@ class TestJsonLdMain:
             "\n".join(json.dumps(e) for e in entries_2) + "\n", encoding="utf-8"
         )
         d3 = dict(
-            d, snapshotId="1.1:3333333333333333", previousSnapshotId=d2["snapshotId"]
+            d, snapshotId="2.0:3333333333333333", previousSnapshotId=d2["snapshotId"]
         )
         entries_3 = build_changelog_entries(str(changelog_path), d3, max_entries=2)
         assert [e["snapshotId"] for e in entries_3] == [
-            "1.1:2222222222222222",
-            "1.1:3333333333333333",
+            "2.0:2222222222222222",
+            "2.0:3333333333333333",
         ]
