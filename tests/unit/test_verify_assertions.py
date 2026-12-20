@@ -228,6 +228,24 @@ class TestHttpProbing:
         head_resp.release_conn.assert_called_once()
         get_resp.release_conn.assert_called_once()
 
+    def test_probe_retry_allows_more_than_two_redirects(self):
+        mock_pool = MagicMock()
+        mock_pool.request.return_value = MagicMock(status=200)
+
+        res = probe_single_url(
+            mock_pool,
+            "https://www.credly.com/badges/ba2e25ee-960d-4b21-b1e1-cd579f26aab6/linked_in_profile",
+        )
+
+        assert res["alive"] is True
+        retries = mock_pool.request.call_args.kwargs["retries"]
+        assert retries.total is None
+        assert retries.redirect == 10
+        assert retries.connect == 2
+        assert retries.read == 2
+        assert retries.status == 2
+        assert retries.other == 0
+
     def test_network_error_records_failure(self):
         mock_pool = MagicMock()
         mock_pool.request.side_effect = MaxRetryError(None, "https://example.com")
