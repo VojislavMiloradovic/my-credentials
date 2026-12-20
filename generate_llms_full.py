@@ -158,7 +158,8 @@ def generate_llms_full():
         "All structured outputs below are generated directly from normalized L1 records (`for_validation/*.json`) "
         "and preserve globally unique `id`, optional cross-provider `claimId`, provider-native `sourceRecordId`, deterministic `sourceHash`, "
         "ISO-8601 dates + `datePrecision`, retirement metadata, `evidenceLevel`, `verificationStatus`, "
-        "`verificationUrlKind`, deterministic `snapshotId`/`previousSnapshotId`/`contentHash`, and TTL-cached `lastVerifiedAt` timestamps. "
+        "`assertionCheckStatus`, `verificationUrlKind`, deterministic `snapshotId`/`previousSnapshotId`/`contentHash`, "
+        "and TTL-cached `lastVerifiedAt` / `assertionCheckedAt` / `assertionHttpStatus` fields. "
         "They are referenced here rather than embedded verbatim to avoid duplicating the markdown archive tables above."
     )
     content_parts.append("")
