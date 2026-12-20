@@ -17,6 +17,7 @@ from layer_manifest import get_platforms_with_l2_artifact
 from loss_guard import compute_content_hash, extract_record_id
 from models.fingerprint_schemas import get_id_field
 from models.provenance import (
+    AssertionCheckStatus,
     EvidenceLevel,
     VerificationStatus,
     VerificationUrlKind,
@@ -29,7 +30,7 @@ from verify_assertions import (
     DEFAULT_TTL_DAYS as DEFAULT_ACTIVE_VERIFICATION_TTL_DAYS,
 )
 from verify_assertions import (
-    is_verified_and_fresh,
+    is_cache_entry_fresh,
     load_active_verifications,
 )
 
@@ -46,7 +47,7 @@ CHANGELOG_MAX_ENTRIES = 20
 ACTIVE_VERIFICATIONS_PATH = DEFAULT_ACTIVE_VERIFICATIONS_PATH
 ACTIVE_VERIFICATION_TTL_DAYS = DEFAULT_ACTIVE_VERIFICATION_TTL_DAYS
 
-FEED_SCHEMA_VERSION = "1.1"
+FEED_SCHEMA_VERSION = "2.0"
 RAW_REPO_BASE_URL = (
     "https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main"
 )
@@ -185,11 +186,22 @@ JSONLD_SCHEMA = {
                             "verificationStatus": {
                                 "type": "string",
                                 "enum": [
-                                    "verified",
+                                    "assertion_verified",
+                                    "source_verified",
                                     "unverified",
                                     "retired",
                                     "expired",
                                     "unknown",
+                                ],
+                            },
+                            "assertionCheckStatus": {
+                                "type": "string",
+                                "enum": [
+                                    "alive",
+                                    "stale",
+                                    "dead",
+                                    "unchecked",
+                                    "not_applicable",
                                 ],
                             },
                             "evidenceLevel": {
@@ -214,6 +226,8 @@ JSONLD_SCHEMA = {
                             "sourceUrl": {"type": ["string", "null"]},
                             "verifyUrl": {"type": ["string", "null"]},
                             "lastVerifiedAt": {"type": ["string", "null"]},
+                            "assertionCheckedAt": {"type": ["string", "null"]},
+                            "assertionHttpStatus": {"type": ["integer", "null"]},
                             "sourceHash": {"type": ["string", "null"]},
                         },
                         "required": ["@type", "name", "recognizedBy"],
@@ -264,13 +278,26 @@ COMPACT_ITEM_SCHEMA = {
         },
         "verificationStatus": {
             "type": "string",
-            "enum": ["verified", "unverified", "retired", "expired", "unknown"],
+            "enum": [
+                "assertion_verified",
+                "source_verified",
+                "unverified",
+                "retired",
+                "expired",
+                "unknown",
+            ],
+        },
+        "assertionCheckStatus": {
+            "type": "string",
+            "enum": ["alive", "stale", "dead", "unchecked", "not_applicable"],
         },
         "verificationUrlKind": {
             "type": "string",
             "enum": ["credential_assertion", "profile_page", "catalog_page", "none"],
         },
         "lastVerifiedAt": {"type": "string"},
+        "assertionCheckedAt": {"type": "string"},
+        "assertionHttpStatus": {"type": "integer"},
         "retired": {"type": "boolean"},
         "retirementSource": {"type": "string"},
         "retirementReason": {"type": "string"},
@@ -285,6 +312,7 @@ COMPACT_ITEM_SCHEMA = {
         "retrievalMethod",
         "evidenceLevel",
         "verificationStatus",
+        "assertionCheckStatus",
         "verificationUrlKind",
         "retired",
     ],
@@ -296,7 +324,7 @@ FEED_JSON_SCHEMA = {
     "title": "Compact Credentials Machine Feed Schema",
     "description": (
         "Versioned public contract for credentials.feed.json, credentials.ndjson, "
-        "and credentials.delta.json. Additive optional fields preserve 1.x "
+        "and credentials.delta.json. Additive optional fields preserve 2.x "
         "compatibility; breaking changes bump schemaVersion major version."
     ),
     "$defs": {
@@ -772,6 +800,73 @@ def _infer_date_precision(date_val: str | None) -> str:
     return "unknown"
 
 
+def _resolve_assertion_status(
+    *,
+    verification_status: VerificationStatus,
+    evidence_level: EvidenceLevel,
+    url_kind: VerificationUrlKind,
+    verify_url_val: str | None,
+    retired: bool,
+    active_verifications: dict[str, dict[str, Any]],
+    record_last_verified_at: Any = None,
+) -> tuple[
+    VerificationStatus,
+    AssertionCheckStatus,
+    str | None,
+    str | None,
+    int | None,
+]:
+    """Resolve HTTP assertion probe status orthogonally from verificationStatus."""
+    last_verified_at: str | None = None
+    assertion_checked_at: str | None = None
+    assertion_http_status: int | None = None
+    assertion_check_status = AssertionCheckStatus.NOT_APPLICABLE
+
+    if (
+        evidence_level == EvidenceLevel.ISSUER_CREDENTIAL
+        and url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
+        and verify_url_val
+    ):
+        cache_entry = active_verifications.get(verify_url_val)
+        if not cache_entry:
+            assertion_check_status = AssertionCheckStatus.UNCHECKED
+        else:
+            raw_checked_at = cache_entry.get("last_verified_at")
+            assertion_checked_at = (
+                _format_iso_timestamp(raw_checked_at, "") or None
+                if raw_checked_at
+                else None
+            )
+            raw_status = cache_entry.get("http_status")
+            assertion_http_status = (
+                raw_status
+                if isinstance(raw_status, int) and not isinstance(raw_status, bool)
+                else None
+            )
+            if cache_entry.get("alive") is True:
+                if is_cache_entry_fresh(
+                    cache_entry, ttl_days=ACTIVE_VERIFICATION_TTL_DAYS
+                ):
+                    assertion_check_status = AssertionCheckStatus.ALIVE
+                    last_verified_at = assertion_checked_at
+                    if not retired and verification_status != VerificationStatus.EXPIRED:
+                        verification_status = VerificationStatus.ASSERTION_VERIFIED
+                else:
+                    assertion_check_status = AssertionCheckStatus.STALE
+            else:
+                assertion_check_status = AssertionCheckStatus.DEAD
+    elif record_last_verified_at:
+        last_verified_at = _format_iso_timestamp(record_last_verified_at, "") or None
+
+    return (
+        verification_status,
+        assertion_check_status,
+        last_verified_at,
+        assertion_checked_at,
+        assertion_http_status,
+    )
+
+
 def _record_to_jsonld(
     platform_key: str,
     record: dict[str, Any],
@@ -900,23 +995,21 @@ def _record_to_jsonld(
         else None
     )
 
-    last_verified_at: str | None = None
-    if (
-        evidence_level == EvidenceLevel.ISSUER_CREDENTIAL
-        and url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
-        and verify_url_val
-    ):
-        cache_entry = active_verifications.get(verify_url_val)
-        if cache_entry and is_verified_and_fresh(
-            cache_entry, ttl_days=ACTIVE_VERIFICATION_TTL_DAYS
-        ):
-            last_verified_at = cache_entry.get("last_verified_at")
-            if not retired and verification_status != VerificationStatus.EXPIRED:
-                verification_status = VerificationStatus.VERIFIED
-    elif record.get("last_verified_at"):
-        last_verified_at = _format_iso_timestamp(record.get("last_verified_at"), "")
-        if not last_verified_at:
-            last_verified_at = None
+    (
+        verification_status,
+        assertion_check_status,
+        last_verified_at,
+        assertion_checked_at,
+        assertion_http_status,
+    ) = _resolve_assertion_status(
+        verification_status=verification_status,
+        evidence_level=evidence_level,
+        url_kind=url_kind,
+        verify_url_val=verify_url_val,
+        retired=retired,
+        active_verifications=active_verifications,
+        record_last_verified_at=record.get("last_verified_at"),
+    )
 
     c_obj: dict[str, Any] = {
         "@type": "EducationalOccupationalCredential",
@@ -956,12 +1049,15 @@ def _record_to_jsonld(
     c_obj["retrievalMethod"] = retrieval_method
     c_obj["retrievedAt"] = retrieved_at
     c_obj["verificationStatus"] = verification_status.value
+    c_obj["assertionCheckStatus"] = assertion_check_status.value
     c_obj["evidenceLevel"] = evidence_level.value
     c_obj["verificationUrlKind"] = url_kind.value
     c_obj["sourceRecordId"] = stable_record_id or None
     c_obj["sourceUrl"] = raw_source_url
     c_obj["verifyUrl"] = verify_url_val
     c_obj["lastVerifiedAt"] = last_verified_at
+    c_obj["assertionCheckedAt"] = assertion_checked_at
+    c_obj["assertionHttpStatus"] = assertion_http_status
     c_obj["sourceHash"] = source_hash
 
     return c_obj
@@ -1273,30 +1369,31 @@ def parse_archive_monoliths(platform_keys: list[str] | None = None):
                     and (verify_url or url)
                     else None
                 )
-                last_verified_at = None
-                if (
-                    evidence_level == EvidenceLevel.ISSUER_CREDENTIAL
-                    and url_kind == VerificationUrlKind.CREDENTIAL_ASSERTION
-                    and verify_url_val
-                ):
-                    cache_entry = active_verifications.get(verify_url_val)
-                    if cache_entry and is_verified_and_fresh(
-                        cache_entry, ttl_days=ACTIVE_VERIFICATION_TTL_DAYS
-                    ):
-                        last_verified_at = cache_entry.get("last_verified_at")
-                        if (
-                            not retired
-                            and verification_status != VerificationStatus.EXPIRED
-                        ):
-                            verification_status = VerificationStatus.VERIFIED
+                (
+                    verification_status,
+                    assertion_check_status,
+                    last_verified_at,
+                    assertion_checked_at,
+                    assertion_http_status,
+                ) = _resolve_assertion_status(
+                    verification_status=verification_status,
+                    evidence_level=evidence_level,
+                    url_kind=url_kind,
+                    verify_url_val=verify_url_val,
+                    retired=retired,
+                    active_verifications=active_verifications,
+                )
 
                 c_obj["verificationStatus"] = verification_status.value
+                c_obj["assertionCheckStatus"] = assertion_check_status.value
                 c_obj["evidenceLevel"] = evidence_level.value
                 c_obj["verificationUrlKind"] = url_kind.value
                 c_obj["sourceRecordId"] = cred_id if cred_id else None
                 c_obj["sourceUrl"] = raw_source_url
                 c_obj["verifyUrl"] = verify_url_val
                 c_obj["lastVerifiedAt"] = last_verified_at
+                c_obj["assertionCheckedAt"] = assertion_checked_at
+                c_obj["assertionHttpStatus"] = assertion_http_status
                 c_obj["sourceHash"] = None
 
                 credentials.append(c_obj)
@@ -1354,6 +1451,7 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
         "retrievalMethod": cred.get("retrievalMethod", "unknown"),
         "evidenceLevel": cred.get("evidenceLevel", "self_reported"),
         "verificationStatus": cred.get("verificationStatus", "unknown"),
+        "assertionCheckStatus": cred.get("assertionCheckStatus", "not_applicable"),
         "verificationUrlKind": cred.get("verificationUrlKind", "none"),
         "retired": retired,
     }
@@ -1367,6 +1465,7 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
         ("sourceUrl", "sourceUrl"),
         ("verifyUrl", "verifyUrl"),
         ("lastVerifiedAt", "lastVerifiedAt"),
+        ("assertionCheckedAt", "assertionCheckedAt"),
         ("image", "image"),
         ("description", "description"),
         ("skills", "skills"),
@@ -1375,6 +1474,9 @@ def to_compact_record(cred: dict[str, Any]) -> dict[str, Any]:
         val = cred.get(src_key)
         if val:
             compact[dst_key] = val
+    http_status = cred.get("assertionHttpStatus")
+    if isinstance(http_status, int) and not isinstance(http_status, bool):
+        compact["assertionHttpStatus"] = http_status
 
     if retired:
         if cred.get("retirement_source"):
