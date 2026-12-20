@@ -29,7 +29,7 @@ DEFAULT_GLOBAL_CONCURRENCY = 10
 DEFAULT_PER_DOMAIN_CONCURRENCY = 2
 DEFAULT_MIN_DOMAIN_INTERVAL_SECONDS = 0.25
 DEFAULT_USER_AGENT = "Mozilla/5.0 (compatible; CredentialAssertionVerifier/1.0)"
-_HEAD_FALLBACK_STATUSES = frozenset({400, 403, 405, 501})
+_HEAD_FALLBACK_STATUSES = frozenset({400, 403, 404, 405, 501})
 
 
 def extract_assertion_urls(jsonld_payload: dict[str, Any]) -> list[str]:
