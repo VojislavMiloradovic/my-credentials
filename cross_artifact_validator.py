@@ -243,6 +243,7 @@ class PlatformCounts:
     provenance_source_url: str | None = None
     provenance_verify_url: str | None = None
     provenance_last_verified_at: str | None = None
+    provenance_assertion_check_status: str | None = None
     provenance_source_hash: str | None = None
 
 
@@ -1518,6 +1519,7 @@ class CrossArtifactValidator:
             "retrievalMethod",
             "retrievedAt",
             "verificationStatus",
+            "assertionCheckStatus",
             "evidenceLevel",
             "verificationUrlKind",
         ]
@@ -1582,7 +1584,14 @@ class CrossArtifactValidator:
 
         # Validate verificationStatus is one of expected values
         invalid_verification_status = 0
-        valid_statuses = ["verified", "unverified", "retired", "expired", "unknown"]
+        valid_statuses = [
+            "assertion_verified",
+            "source_verified",
+            "unverified",
+            "retired",
+            "expired",
+            "unknown",
+        ]
         for cred in credentials:
             if cred.get("verificationStatus") not in valid_statuses:
                 invalid_verification_status += 1
@@ -1596,6 +1605,60 @@ class CrossArtifactValidator:
                     expected=f"verificationStatus in {valid_statuses}",
                     actual=f"{invalid_verification_status} invalid",
                     message=f"JSON-LD invalid verificationStatus: {invalid_verification_status} credentials",
+                    severity="warning",
+                )
+            )
+
+        # Validate assertionCheckStatus is one of expected values
+        valid_assertion_statuses = [
+            "alive",
+            "stale",
+            "dead",
+            "unchecked",
+            "not_applicable",
+        ]
+        invalid_assertion_status = sum(
+            1
+            for cred in credentials
+            if cred.get("assertionCheckStatus") not in valid_assertion_statuses
+        )
+        if invalid_assertion_status > 0:
+            self.add_result(
+                ValidationResult(
+                    check_name="jsonld_provenance_assertion_check_status",
+                    platform=platform_key,
+                    passed=False,
+                    expected=f"assertionCheckStatus in {valid_assertion_statuses}",
+                    actual=f"{invalid_assertion_status} invalid",
+                    message=f"JSON-LD invalid assertionCheckStatus: {invalid_assertion_status} credentials",
+                    severity="warning",
+                )
+            )
+
+        # Validate semantic consistency between verificationStatus, assertionCheckStatus, and lastVerifiedAt
+        inconsistent_assertions = 0
+        for cred in credentials:
+            v_status = cred.get("verificationStatus")
+            a_status = cred.get("assertionCheckStatus")
+            last_verified = cred.get("lastVerifiedAt")
+            if v_status == "assertion_verified" and (
+                a_status != "alive" or not last_verified
+            ):
+                inconsistent_assertions += 1
+            elif v_status == "source_verified" and a_status == "alive":
+                inconsistent_assertions += 1
+        if inconsistent_assertions > 0:
+            self.add_result(
+                ValidationResult(
+                    check_name="jsonld_provenance_assertion_consistency",
+                    platform=platform_key,
+                    passed=False,
+                    expected="assertion_verified requires alive+lastVerifiedAt; source_verified excludes alive",
+                    actual=f"{inconsistent_assertions} inconsistent",
+                    message=(
+                        "JSON-LD verificationStatus/assertionCheckStatus mismatch: "
+                        f"{inconsistent_assertions} credentials"
+                    ),
                     severity="warning",
                 )
             )
@@ -1675,6 +1738,7 @@ class CrossArtifactValidator:
             counts.provenance_source_url = cred.get("sourceUrl")
             counts.provenance_verify_url = cred.get("verifyUrl")
             counts.provenance_last_verified_at = cred.get("lastVerifiedAt")
+            counts.provenance_assertion_check_status = cred.get("assertionCheckStatus")
             counts.provenance_source_hash = cred.get("sourceHash")
 
     def _validate_retirement_metadata(
