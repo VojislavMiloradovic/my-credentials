@@ -123,7 +123,7 @@ class TestMicrosoftLearnContracts:
         raw_ach = {
             **raw_ach,
             "verify_url": raw_ach.get("url"),
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = MSAchievementModel(**raw_ach)
 
@@ -138,7 +138,7 @@ class TestMicrosoftLearnContracts:
         # Provenance fields have platform-specific defaults
         assert model.source_platform == "microsoft-learn"
         assert model.retrieval_method == "export"  # MS Learn uses EXPORT
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
     def test_ms_learn_l0_to_l1_date_normalization(self):
         """clean_iso_date normalizes various ISO formats to YYYY-MM-DD."""
@@ -213,7 +213,7 @@ class TestMicrosoftLearnContracts:
         raw_cred = {
             **raw_cred,
             "verify_url": "https://learn.microsoft.com/credentials/abc",
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = MSVerifiableCredentialModel(**raw_cred)
 
@@ -226,7 +226,7 @@ class TestMicrosoftLearnContracts:
         # Provenance fields
         assert model.source_platform == "microsoft-learn"
         assert model.retrieval_method == "export"
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
     def test_ms_learn_l0_to_l1_verification_status_computation(self):
         """Verification status computed from record state (retired, URL, credentialStatus)."""
@@ -240,14 +240,14 @@ class TestMicrosoftLearnContracts:
         )
         assert model.verification_status == VerificationStatus.RETIRED
 
-        # Has URL -> VERIFIED
+        # Has URL -> SOURCE_VERIFIED
         model = MSAchievementModel(
             id="test",
             url="https://example.com",
             verify_url="https://example.com",
-            verification_status=VerificationStatus.VERIFIED,
+            verification_status=VerificationStatus.SOURCE_VERIFIED,
         )
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
         # No URL, not retired -> UNKNOWN
         model = MSAchievementModel(
@@ -265,9 +265,9 @@ class TestMicrosoftLearnContracts:
             retired=False,
             sourceUid="x",
             verify_url="https://example.com",
-            verification_status=VerificationStatus.VERIFIED,
+            verification_status=VerificationStatus.SOURCE_VERIFIED,
         )
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
         model = MSVerifiableCredentialModel(
             credentialStatus="Expired",
@@ -630,7 +630,7 @@ class TestGoogleSkillsContracts:
             "name": raw_badge["title"],
             "issued_at": raw_badge.get("earned_at"),  # Map earned_at -> issued_at
             "verify_url": raw_badge.get("verify_url"),
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = GoogleBadgeItemModel(**raw_badge)
 
@@ -647,7 +647,7 @@ class TestGoogleSkillsContracts:
         # Provenance
         assert model.source_platform == "google-skills"
         assert model.retrieval_method == "api"  # Google Skills uses API
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
     def test_google_skills_l0_to_l1_epoch_ms_date(self, sample_google_skills_json):
         """Badge with epoch ms date (second fixture badge) normalizes correctly."""
@@ -663,7 +663,7 @@ class TestGoogleSkillsContracts:
             "issued_at_date": raw_badge.get("earned_at"),  # Also set alias explicitly
             "date": raw_badge.get("earned_at"),  # Also set date alias explicitly
             "verify_url": raw_badge.get("verify_url"),
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = GoogleBadgeItemModel(**raw_badge)
 
@@ -680,7 +680,7 @@ class TestGoogleSkillsContracts:
             "name": raw_badge["title"],
             "issued_at": raw_badge.get("earned_at"),
             "verify_url": raw_badge.get("verify_url"),
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = GoogleBadgeItemModel(**raw_badge)
         assert model.image_url == ""  # Empty string preserved
@@ -694,7 +694,7 @@ class TestGoogleSkillsContracts:
             "skills": ["Python", "python ", "  Python", "AWS", "", "AWS"],
             "issued_at": "2024-01-15",
             "verify_url": "https://example.com",
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = GoogleBadgeItemModel(**raw)
         # Validator strips whitespace and deduplicates case-SENSITIVELY (dict.fromkeys)
@@ -741,7 +741,7 @@ class TestGoogleSkillsContracts:
         cred = gs_creds[0]
         assert cred["sourcePlatform"] == "google-skills"
         assert cred["retrievalMethod"] == "api"
-        assert cred["verificationStatus"] == "verified"
+        assert cred["verificationStatus"] == "source_verified"
 
 
 # ==============================================================================
@@ -768,7 +768,7 @@ class TestCredlyContracts:
             image_url="https://img.credly.com/1",
             skills=["Python", "Development"],
             retired=False,
-            verification_status=VerificationStatus.VERIFIED,
+            verification_status=VerificationStatus.SOURCE_VERIFIED,
         )
 
         assert model.id == "badge-001"
@@ -781,7 +781,7 @@ class TestCredlyContracts:
         # Provenance
         assert model.source_platform == "credly"
         assert model.retrieval_method == "api"
-        assert model.verification_status == VerificationStatus.VERIFIED
+        assert model.verification_status == VerificationStatus.SOURCE_VERIFIED
 
     def test_credly_l0_to_l1_pagination_handling(self, sample_credly_json):
         """Pipeline handles pagination metadata correctly."""
@@ -919,7 +919,7 @@ class TestCrossPlatformProvenanceConsistency:
             (
                 "google-skills",
                 "api",
-                "verified",
+                "source_verified",
                 "issuer_credential",
                 "credential_assertion",
             ),
@@ -933,7 +933,7 @@ class TestCrossPlatformProvenanceConsistency:
             (
                 "credly",
                 "api",
-                "verified",
+                "source_verified",
                 "issuer_credential",
                 "credential_assertion",
             ),
@@ -1095,7 +1095,7 @@ class TestEdgeCases:
             "verification_type": "Google Cloud Certification",  # Must also set alias
             "issued_at": "2024-01-15",
             "verify_url": "https://example.com",
-            "verification_status": VerificationStatus.VERIFIED,
+            "verification_status": VerificationStatus.SOURCE_VERIFIED,
         }
         model = GoogleBadgeItemModel(**raw)
         assert model.type == "Google Cloud Certification"
