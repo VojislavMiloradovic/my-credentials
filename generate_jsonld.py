@@ -849,7 +849,10 @@ def _resolve_assertion_status(
                 ):
                     assertion_check_status = AssertionCheckStatus.ALIVE
                     last_verified_at = assertion_checked_at
-                    if not retired and verification_status != VerificationStatus.EXPIRED:
+                    if (
+                        not retired
+                        and verification_status != VerificationStatus.EXPIRED
+                    ):
                         verification_status = VerificationStatus.ASSERTION_VERIFIED
                 else:
                     assertion_check_status = AssertionCheckStatus.STALE
