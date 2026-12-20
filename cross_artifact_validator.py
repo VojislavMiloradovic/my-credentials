@@ -1641,11 +1641,10 @@ class CrossArtifactValidator:
             v_status = cred.get("verificationStatus")
             a_status = cred.get("assertionCheckStatus")
             last_verified = cred.get("lastVerifiedAt")
-            if v_status == "assertion_verified" and (
-                a_status != "alive" or not last_verified
-            ):
-                inconsistent_assertions += 1
-            elif v_status == "source_verified" and a_status == "alive":
+            if (
+                v_status == "assertion_verified"
+                and (a_status != "alive" or not last_verified)
+            ) or (v_status == "source_verified" and a_status == "alive"):
                 inconsistent_assertions += 1
         if inconsistent_assertions > 0:
             self.add_result(
