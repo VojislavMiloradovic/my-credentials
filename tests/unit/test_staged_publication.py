@@ -626,7 +626,8 @@ class TestValidatorFeedAndL1Parity:
             "retrievedAt": "2026-10-01T12:00:00+00:00",
             "retrievalMethod": "api",
             "evidenceLevel": "issuer_credential",
-            "verificationStatus": "verified",
+            "verificationStatus": "source_verified",
+            "assertionCheckStatus": "unchecked",
             "verificationUrlKind": "credential_assertion",
         }
         jsonld_path = temp_dir / "credentials.jsonld"
@@ -733,7 +734,8 @@ class TestValidatorFeedAndL1Parity:
             "retrievedAt": "2026-10-01T12:00:00+00:00",
             "retrievalMethod": "api",
             "evidenceLevel": "issuer_credential",
-            "verificationStatus": "verified",
+            "verificationStatus": "source_verified",
+            "assertionCheckStatus": "unchecked",
             "verificationUrlKind": "credential_assertion",
         }
         jsonld_path = temp_dir / "credentials.jsonld"
