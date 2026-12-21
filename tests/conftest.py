@@ -580,9 +580,7 @@ def mock_loss_guard(monkeypatch):
     # Also patch in modules that import it directly
     _patch_if_loaded("update_linkedin.execute_content_loss_guard", mock_execute)
     _patch_if_loaded("update_linkedin.execute_data_loss_guard", mock_execute_data)
-    _patch_if_loaded(
-        "update_google_developer.execute_content_loss_guard", mock_execute
-    )
+    _patch_if_loaded("update_google_developer.execute_content_loss_guard", mock_execute)
     _patch_if_loaded(
         "update_google_developer.execute_data_loss_guard", mock_execute_data
     )
