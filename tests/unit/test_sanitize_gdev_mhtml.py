@@ -178,9 +178,9 @@ class TestWorkflowSanitizationBoundary:
         data = yaml.safe_load(content)
         # Note: PyYAML parses bare `on:` as boolean True
         on_section = data.get("on") or data.get(True)
-        paths_ignore = on_section["push"]["paths-ignore"]
-        assert "data/microsoft-learn.json" in paths_ignore
-        assert "data/*.mhtml" in paths_ignore
+        paths_ignore = on_section["push"].get("paths-ignore", [])
+        assert "data/microsoft-learn.json" not in paths_ignore
+        assert "data/*.mhtml" not in paths_ignore
 
     def test_reusable_update_scans_after_sanitization(self):
         wf_path = (
