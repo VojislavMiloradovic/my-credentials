@@ -1,5 +1,8 @@
 title = "Gitleaks Configuration"
 
+[extend]
+useDefault = true
+
 [allowlist]
 description = "Global allowlist for non-sensitive aggregated text and GUID patterns"
 paths = [
@@ -8,4 +11,71 @@ paths = [
 ]
 regexes = [
     '''"(?:activityId|id|studyGuideUids)":\s*"[a-fA-F0-9-]{36}"'''
+]
+
+[[rules]]
+id = "azure-storage-account-key"
+description = "Azure Storage AccountKey value (matches sanitize_ms_export.py)"
+regex = '''(?i)AccountKey=([A-Za-z0-9+/=]{20,})'''
+secretGroup = 1
+keywords = ["accountkey="]
+[rules.allowlist]
+paths = [
+    '''(^|/)tests/conftest\.py$''',
+    '''(^|/)tests/fixtures/shared/sanitize_samples\.json$''',
+    '''(^|/)tests/unit/test_sanitize_ms_export\.py$'''
+]
+
+[[rules]]
+id = "azure-sas-signature"
+description = "Azure SAS token signature parameter (matches sanitize_ms_export.py)"
+regex = '''(?i)(?:[?&"']|\b)sig=([A-Za-z0-9%+/=]{20,})'''
+secretGroup = 1
+keywords = ["sig="]
+[rules.allowlist]
+paths = [
+    '''(^|/)tests/unit/test_sanitize_ms_export\.py$'''
+]
+
+[[rules]]
+id = "google-xsrf-token"
+description = "Google XSRF token in HTML meta/attribute or JSON (matches sanitize_gdev_mhtml.py)"
+regex = '''(?i)(?:name\s*(?:=3D|=)\s*["']?xsrf_token["']?[^>]{0,200}content\s*(?:=3D|=)\s*["']?([A-Za-z0-9_\-:.]{8,})|content\s*(?:=3D|=)\s*["']?([A-Za-z0-9_\-:.]{8,})["']?[^>]{0,200}name\s*(?:=3D|=)\s*["']?xsrf_token["']?|["']_?xsrf(?:_token)?["']\s*:\s*["']([A-Za-z0-9_\-:.]{8,})["']|\bxsrf(?:_token)?\s*(?:=3D|=)\s*["']([A-Za-z0-9_\-:.]{8,})["'])'''
+keywords = ["xsrf"]
+[rules.allowlist]
+paths = [
+    '''(^|/)tests/unit/test_sanitize_gdev_mhtml\.py$'''
+]
+
+[[rules]]
+id = "json-sensitive-credential"
+description = "Sensitive credential value in JSON export (matches sanitize_ms_export.py)"
+regex = '''(?i)"(?:lab_?password|vm_?password|connection[ _]?string|access_?token|refresh_?token|client_?secret|subscription_?key|private_?key|ssh_?key|password|secret|authorization|bearer)"\s*:\s*"([^"\[\r\n<>]{8,})"'''
+secretGroup = 1
+keywords = [
+    "password",
+    "connectionstring",
+    "connection_string",
+    "connection string",
+    "accesstoken",
+    "access_token",
+    "refreshtoken",
+    "refresh_token",
+    "clientsecret",
+    "client_secret",
+    "subscriptionkey",
+    "subscription_key",
+    "privatekey",
+    "private_key",
+    "sshkey",
+    "ssh_key",
+    "secret",
+    "authorization",
+    "bearer"
+]
+[rules.allowlist]
+paths = [
+    '''(^|/)tests/conftest\.py$''',
+    '''(^|/)tests/fixtures/shared/sanitize_samples\.json$''',
+    '''(^|/)tests/unit/test_sanitize_ms_export\.py$'''
 ]
