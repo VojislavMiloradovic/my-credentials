@@ -2,6 +2,8 @@
 Shared pytest configuration and fixtures for my-credentials test suite.
 """
 
+import importlib
+import importlib.util
 import json
 import sys
 from pathlib import Path
@@ -14,6 +16,19 @@ from freezegun import freeze_time
 
 # Add project root to path for imports
 sys.path.insert(0, str(Path(__file__).parent.parent))
+
+# Pre-import provider modules before freezegun patches datetime.datetime so
+# Pydantic v2 compiles ProvenanceBase subclass schemas with real datetime.
+for _provider_module in (
+    "update_aws_skills",
+    "update_credly_badges",
+    "update_google_developer",
+    "update_google_skills",
+    "update_linkedin",
+    "update_ms_learn",
+):
+    if importlib.util.find_spec(_provider_module) is not None:
+        importlib.import_module(_provider_module)
 
 # ==============================================================================
 # PYTEST CONFIGURATION
@@ -554,34 +569,40 @@ def mock_loss_guard(monkeypatch):
     monkeypatch.setattr("loss_guard.PipelineDataLossAnomaly", mock_anomaly)
     # Also patch in pipeline_base where run_provider_loss_guards is used
     monkeypatch.setattr("pipeline_base.run_provider_loss_guards", MagicMock())
+
+    # Only patch provider modules that are already loaded so mock_loss_guard
+    # never triggers lazy imports inside freezegun-frozen tests.
+    def _patch_if_loaded(target: str, value: Any) -> None:
+        module_name = target.split(".", 1)[0]
+        if module_name in sys.modules:
+            monkeypatch.setattr(target, value)
+
     # Also patch in modules that import it directly
-    monkeypatch.setattr("update_linkedin.execute_content_loss_guard", mock_execute)
-    monkeypatch.setattr("update_linkedin.execute_data_loss_guard", mock_execute_data)
-    monkeypatch.setattr(
+    _patch_if_loaded("update_linkedin.execute_content_loss_guard", mock_execute)
+    _patch_if_loaded("update_linkedin.execute_data_loss_guard", mock_execute_data)
+    _patch_if_loaded(
         "update_google_developer.execute_content_loss_guard", mock_execute
     )
-    monkeypatch.setattr(
+    _patch_if_loaded(
         "update_google_developer.execute_data_loss_guard", mock_execute_data
     )
     # Patch modules that import execute_content_loss_guard with aliases
-    monkeypatch.setattr("update_aws_skills._execute_content", mock_execute)
-    monkeypatch.setattr("update_aws_skills._execute_guard", mock_execute_data)
-    monkeypatch.setattr("update_credly_badges._execute_content", mock_execute)
-    monkeypatch.setattr("update_credly_badges._execute_guard", mock_execute_data)
-    monkeypatch.setattr("update_ms_learn._execute_content", mock_execute)
-    monkeypatch.setattr("update_ms_learn._execute_guard", mock_execute_data)
-    monkeypatch.setattr("update_google_skills._execute_content", mock_execute)
-    monkeypatch.setattr("update_google_skills._execute_guard", mock_execute_data)
+    _patch_if_loaded("update_aws_skills._execute_content", mock_execute)
+    _patch_if_loaded("update_aws_skills._execute_guard", mock_execute_data)
+    _patch_if_loaded("update_credly_badges._execute_content", mock_execute)
+    _patch_if_loaded("update_credly_badges._execute_guard", mock_execute_data)
+    _patch_if_loaded("update_ms_learn._execute_content", mock_execute)
+    _patch_if_loaded("update_ms_learn._execute_guard", mock_execute_data)
+    _patch_if_loaded("update_google_skills._execute_content", mock_execute)
+    _patch_if_loaded("update_google_skills._execute_guard", mock_execute_data)
     # Patch Google Developer's aliased import of run_provider_loss_guards
-    monkeypatch.setattr(
-        "update_google_developer._run_provider_loss_guards", MagicMock()
-    )
+    _patch_if_loaded("update_google_developer._run_provider_loss_guards", MagicMock())
     # Only patch PipelineDataLossAnomaly in modules that still define it
-    monkeypatch.setattr("update_linkedin.PipelineDataLossAnomaly", mock_anomaly)
-    monkeypatch.setattr("update_google_developer.PipelineDataLossAnomaly", mock_anomaly)
+    _patch_if_loaded("update_linkedin.PipelineDataLossAnomaly", mock_anomaly)
+    _patch_if_loaded("update_google_developer.PipelineDataLossAnomaly", mock_anomaly)
     # Note: update_credly_badges, update_ms_learn, update_aws_skills, update_google_skills no longer define PipelineDataLossAnomaly
     # Mock AWS sync_retired_to_registry to prevent file I/O in integration tests
-    monkeypatch.setattr(
+    _patch_if_loaded(
         "update_aws_skills.AWSSkillsPipeline.sync_retired_to_registry",
         MagicMock(return_value=0),
     )
