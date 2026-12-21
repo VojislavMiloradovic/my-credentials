@@ -1,0 +1,95 @@
+# Acknowledged historical Gitleaks findings from pre-sanitization raw-upload commits
+# (2026-07-14 through 2026-12-14). All 82 unique fingerprints (113 raw log entries)
+# are already removed/sanitized from main. New commits containing any secret—even
+# matching the same patterns—will still fail Gitleaks.
+#
+# NOTE: Eight google-xsrf-token fingerprints contain literal UTF-8 non-breaking spaces
+# (U+00A0) matching the historical filename; preserve this file's bytes verbatim.
+
+# azure-storage-account-key: Historical MS Learn lab transcript AccountKey (already pruned from main; 2026-07-14..2026-12-14) (31 unique)
+e3f6d7e6bbaf4b7bf1e31fe848f9273093619c9b:data/microsoft-learn.json:azure-storage-account-key:85607
+a0bc8ee3a95b2bb3d807eeaa3bf51ed4cbbcba36:data/microsoft-learn.json:azure-storage-account-key:85547
+4ef731567e2c791a705fcedab40401033546cf40:data/microsoft-learn.json:azure-storage-account-key:8622
+ec6e606fa7b85a7270a3a2114a5fe461371034b8:data/microsoft-learn.json:azure-storage-account-key:350859
+ca9dc3e618f2f6283d89dd1e56e6747ee42d256b:data/microsoft-learn.json:azure-storage-account-key:350859
+84e43ed0ae59f478fb309b15caab6a7159c11624:data/microsoft-learn.json:azure-storage-account-key:85091
+64662b1ba1d0718c9ba1ce3f7268294854ee9a41:data/microsoft-learn.json:azure-storage-account-key:84950
+6f86d931d05f4f5f0476d16770c49092015b0995:data/microsoft-learn.json:azure-storage-account-key:84449
+4a044367f6085974366d093aab305921bdb3735c:data/microsoft-learn.json:azure-storage-account-key:8568
+1bfec9c264807b49a0bf9c6d9adfc70667aa145a:data/microsoft-learn.json:azure-storage-account-key:84075
+3d516f5054b120dae9805ac92487e22d1757ec25:data/microsoft-learn.json:azure-storage-account-key:345382
+cfd7b11200896ef78b8d89bed1c0608db7674419:data/microsoft-learn.json:azure-storage-account-key:84003
+5bcaaf674b7a0a88e9b1ac73399beaf508f94c66:data/microsoft-learn.json:azure-storage-account-key:343925
+2c83fe3e1cdb9d45249bbe39babd5924178bcd32:data/microsoft-learn.json:azure-storage-account-key:82613
+e5b1a809da5fbf50871deb66afa69ba4221fa1ec:data/microsoft-learn.json:azure-storage-account-key:340051
+e2dd6432d246c2f5c865a0bdb807907dca83a019:data/microsoft-learn.json:azure-storage-account-key:75696
+ada2e7d95848ef5b8cb689709de56cfea3a6ba97:data/microsoft-learn.json:azure-storage-account-key:7351
+0cd8bf0780f6f5232210d6fac63096f5ef8b4b10:data/microsoft-learn.json:azure-storage-account-key:78975
+a3908705680f3d591313186e0ed887175ce80790:data/microsoft-learn.json:azure-storage-account-key:328180
+7478ef76db38660b4b4297c2650137d149fdf384:data/microsoft-learn.json:azure-storage-account-key:6608
+d3c7f8df26c9e0a31cf7ba4fc7a6da9f066c88be:data/microsoft-learn.json:azure-storage-account-key:327391
+c27c30e53c19f7f12ad78d9f9e233e4366dbb96d:data/microsoft-learn.json:azure-storage-account-key:327391
+ee057c7a00ef963540f54c097f91143ead24e129:data/microsoft-learn.json:azure-storage-account-key:78645
+ce606ed4a98a34bfe4e4207d596723d9bc1aa807:data/microsoft-learn.json:azure-storage-account-key:6586
+99c047ad030cd0fba2b77d01d7e1c02c59063526:data/microsoft-learn.json:azure-storage-account-key:78519
+87f2f0cd344d783dc19d81ed4aa7dd5144f26822:data/microsoft-learn.json:azure-storage-account-key:325341
+f043bf2bd11f1cd7923fdcb9ffd826e3a64b6df4:data/microsoft-learn.json:azure-storage-account-key:78257
+c641c8d39e4c929f3a8c77a1255b58c51b90712c:data/microsoft-learn.json:azure-storage-account-key:323608
+4968f9e76fc0939922ea3790552937e0b7c62e72:data/microsoft-learn.json:azure-storage-account-key:77510
+2b8bcf64fb196891391a98bfe1100ad51377bcad:data/microsoft-learn.json:azure-storage-account-key:71903
+605218909b7f4fbb3dc1cc50e7fe781244e4ab5c:data/microsoft-learn.json:azure-storage-account-key:77177
+
+# azure-sas-signature: Historical MS Learn lab transcript SAS signature (already pruned from main; 2026-07-14..2026-12-14) (34 unique)
+e3f6d7e6bbaf4b7bf1e31fe848f9273093619c9b:data/microsoft-learn.json:azure-sas-signature:85583
+a0bc8ee3a95b2bb3d807eeaa3bf51ed4cbbcba36:data/microsoft-learn.json:azure-sas-signature:85523
+4ef731567e2c791a705fcedab40401033546cf40:data/microsoft-learn.json:azure-sas-signature:8598
+ec6e606fa7b85a7270a3a2114a5fe461371034b8:data/microsoft-learn.json:azure-sas-signature:350835
+ca9dc3e618f2f6283d89dd1e56e6747ee42d256b:data/microsoft-learn.json:azure-sas-signature:350835
+84e43ed0ae59f478fb309b15caab6a7159c11624:data/microsoft-learn.json:azure-sas-signature:85067
+64662b1ba1d0718c9ba1ce3f7268294854ee9a41:data/microsoft-learn.json:azure-sas-signature:84926
+6f86d931d05f4f5f0476d16770c49092015b0995:data/microsoft-learn.json:azure-sas-signature:84425
+4a044367f6085974366d093aab305921bdb3735c:data/microsoft-learn.json:azure-sas-signature:8544
+1bfec9c264807b49a0bf9c6d9adfc70667aa145a:data/microsoft-learn.json:azure-sas-signature:84051
+3d516f5054b120dae9805ac92487e22d1757ec25:data/microsoft-learn.json:azure-sas-signature:345358
+cfd7b11200896ef78b8d89bed1c0608db7674419:data/microsoft-learn.json:azure-sas-signature:83979
+5bcaaf674b7a0a88e9b1ac73399beaf508f94c66:data/microsoft-learn.json:azure-sas-signature:343901
+2c83fe3e1cdb9d45249bbe39babd5924178bcd32:data/microsoft-learn.json:azure-sas-signature:82589
+e5b1a809da5fbf50871deb66afa69ba4221fa1ec:data/microsoft-learn.json:azure-sas-signature:340027
+e2dd6432d246c2f5c865a0bdb807907dca83a019:data/microsoft-learn.json:azure-sas-signature:75672
+ada2e7d95848ef5b8cb689709de56cfea3a6ba97:data/microsoft-learn.json:azure-sas-signature:7327
+0cd8bf0780f6f5232210d6fac63096f5ef8b4b10:data/microsoft-learn.json:azure-sas-signature:78951
+a3908705680f3d591313186e0ed887175ce80790:data/microsoft-learn.json:azure-sas-signature:328156
+7478ef76db38660b4b4297c2650137d149fdf384:data/microsoft-learn.json:azure-sas-signature:6584
+d3c7f8df26c9e0a31cf7ba4fc7a6da9f066c88be:data/microsoft-learn.json:azure-sas-signature:327367
+c27c30e53c19f7f12ad78d9f9e233e4366dbb96d:data/microsoft-learn.json:azure-sas-signature:327367
+ee057c7a00ef963540f54c097f91143ead24e129:data/microsoft-learn.json:azure-sas-signature:78621
+ce606ed4a98a34bfe4e4207d596723d9bc1aa807:data/microsoft-learn.json:azure-sas-signature:6562
+99c047ad030cd0fba2b77d01d7e1c02c59063526:data/microsoft-learn.json:azure-sas-signature:78495
+87f2f0cd344d783dc19d81ed4aa7dd5144f26822:data/microsoft-learn.json:azure-sas-signature:325317
+f043bf2bd11f1cd7923fdcb9ffd826e3a64b6df4:data/microsoft-learn.json:azure-sas-signature:78233
+c641c8d39e4c929f3a8c77a1255b58c51b90712c:data/microsoft-learn.json:azure-sas-signature:323584
+4968f9e76fc0939922ea3790552937e0b7c62e72:data/microsoft-learn.json:azure-sas-signature:77486
+2b8bcf64fb196891391a98bfe1100ad51377bcad:data/microsoft-learn.json:azure-sas-signature:71879
+605218909b7f4fbb3dc1cc50e7fe781244e4ab5c:data/microsoft-learn.json:azure-sas-signature:77153
+9a839c83243006beeefb871001b509a48dec3fbf:ms_learn_data/Progress.json:azure-sas-signature:944
+7e9a0461591218b7d8415e3c8335d6d27344bd29:data/microsoft-learn.json:azure-sas-signature:944
+285d9410a1052edf5ec9617915643362f98ba756:data/microsoft-learn.json:azure-sas-signature:944
+
+# google-xsrf-token: Historical raw Google Developer MHTML XSRF meta tags (already sanitized on main; 2026-08-23..2026-10-13) (17 unique)
+5905f590171839a209fe6c5c552358268f54a7e4:data/Developer.mhtml.backup_20261013:google-xsrf-token:116
+08dcaf851439978257e25675335cf2d828caf336:data/Developer.mhtml:google-xsrf-token:116
+040de3b78d99cb78a188274603b853b6f7ec3835:data/Developer.mhtml:google-xsrf-token:79
+620486d731efa59a43177e395cae6ebe46f2446a:data/Developer.mhtml:google-xsrf-token:116
+4a554acd923c96a980609a675f43dc1a2c480581:data/Developer.mhtml:google-xsrf-token:118
+24e0f00382adc2df979cd02f267c6b1306b0d588:data/Developer.mhtml:google-xsrf-token:116
+28e4f22ea95fd207399b9af256539db1867ce260:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+bdd7e4f7ccf236a5516368fbcc661b8847c6a7d5:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+631b0d5ee84e4eac33e398889ecab4990ea16e5d:data/Developer.mhtml:google-xsrf-token:116
+bb98e3923efd16e5928221de42709d27088c65f1:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+72f48b657913f0757db31de18027d999681b1302:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+02d893f5320959f17781117bd70f866463fe2e9f:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+c5f23044e221a4250ae941cad46e5b97864da4fd:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+50e00be4c863ee5554121bf2e85923e1eab9335a:data/Learning Google Developer Program Google for Developers.mhtml:google-xsrf-token:116
+e96d1e61a7288c33c0a2c5608080b5b57707fd8b:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
+257ded11bc694f9a1d9ffa45e801e80545bc9f00:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:115
+42e1f7a8c5a58e34732ba196fa68f1178e1a1d93:data/Learning  _  Google Developer Program  _  Google for Developers.mhtml:google-xsrf-token:116
