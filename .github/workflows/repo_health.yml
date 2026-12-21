@@ -6,6 +6,15 @@ on:
   pull_request:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      scan_scope:
+        description: "Gitleaks scan scope for manual runs"
+        required: false
+        default: "working-tree"
+        type: choice
+        options:
+          - working-tree
+          - full-history
 # Queue health checks sequentially with sync workflows
 concurrency:
   group: git-push-main
@@ -22,7 +31,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
-          fetch-depth: 0
+          fetch-depth: ${{ github.event_name == 'workflow_dispatch' && inputs.scan_scope != 'full-history' && 1 || 0 }}
 
       # 1. Set up Python environment first
       - name: Set up Python
@@ -40,9 +49,23 @@ jobs:
 
       # 2. Scan committed repository as-is (without pre-sanitizing runner files)
       - name: Gitleaks Secret Scan
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.scan_scope == 'full-history' }}
         uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2.3.9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gitleaks Secret Scan (Working Tree)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.scan_scope != 'full-history' }}
+        run: |
+          set -euo pipefail
+          GITLEAKS_VERSION="8.24.3"
+          GITLEAKS_SHA256="9991e0b2903da4c8f6122b5c3186448b927a5da4deef1fe45271c3793f4ee29c"
+          GITLEAKS_TARBALL="${{ runner.temp }}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" -o "${GITLEAKS_TARBALL}"
+          echo "${GITLEAKS_SHA256}  ${GITLEAKS_TARBALL}" | sha256sum -c -
+          tar -xzf "${GITLEAKS_TARBALL}" -C "${{ runner.temp }}" gitleaks
+          rm -f "${GITLEAKS_TARBALL}"
+          "${{ runner.temp }}/gitleaks" dir . --config .gitleaks.toml --redact --no-banner --verbose
 
       # 3. Strictly verify Python code quality
       - name: Run Ruff Linter
