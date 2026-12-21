@@ -3,9 +3,6 @@ name: Security & Repository Health Checks
 on:
   push:
     branches: [ main ]
-    paths-ignore:
-      - 'data/microsoft-learn.json'
-      - 'data/*.mhtml'
   pull_request:
     branches: [ main ]
   workflow_dispatch:
