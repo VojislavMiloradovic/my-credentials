@@ -1,8 +1,8 @@
 ---
 archive_platform: LinkedIn Certifications
-chunk_part: 50 of 50
+chunk_part: 50 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 44
+total_entries: 49
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-50.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -11,25 +11,10 @@ artifacts: complete, index
 
 # LinkedIn Certifications -- Part 50
 
-> **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: None | [Complete Archive](./linkedin-certifications-complete.md)
+> **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-51.md](./linkedin-certifications-2026-12-part-51.md) | [Complete Archive](./linkedin-certifications-complete.md)
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Fundamentals of Javascript through rock-paper-scissors** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/07fd40ec2bb94673aff2ffbd66d424ec) |
-| 2026-12 | **Getting Started with Machine Learning with PyTorch** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/c185197c344c4fe6ad3d52bdbe69462a) |
-| 2026-12 | **Precise Predictions: Classification for Flower and Tumors** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/8f2f019c8aec4068968754a833d97e3e) |
-| 2026-12 | **Combining Machine Learning and Rules for Cybersecurity** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/03a8c79340de4627b870474840db8460) |
-| 2026-12 | **Data Science with Scala** | IBM | [Verify Record](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/linked_in_profile) |
-| 2026-12 | **Applying Business Processes in Logistics Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesak-dypyl-disem-fisuh-canif) |
-| 2026-12 | **Learning to Use SAP LeanIX for Successful Enterprise Architecture** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xovad-banak-cucuh-figem-hosus) |
-| 2026-12 | **Mastering Advanced SAP LeanIX Knowledge for Enterprise Architecture Success** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xameb-tufec-gugyc-lygam-tirin) |
-| 2026-12 | **SAP Master Data Governance on SAP S/4HANA - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocup-dipes-velut-rygus-cuduc) |
-| 2026-12 | **Master Data Governance on S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeseb-hykev-celas-pelug-lubag) |
-| 2026-12 | **'Tis the Season** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30130868?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Exploring the Functions and Capabilities of SAP Risk and Assurance Management - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykus-docef-pivyt-mukub-takyf) |
-| 2026-12 | **Exploring Autonomous Finance** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xulup-garak-rafut-refot-mipyd) |
-| 2026-12 | **Setting up SAP Green Token** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucak-ponuv-tybog-pevud-tapic) |
-| 2026-12 | **Configuring SAP Green Token for ISCC Plus** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuviv-pamul-cupod-kison-hefih) |
 | 2026-12 | **Arcade Simulator: Cloud Network Engineer** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30145235?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Introducing Sourcing and Procurement and Organizational Structure** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepor-gugyt-narel-poros-kimol) |
 | 2026-12 | **Describing Master Data for Sourcing and Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykus-syruv-sovyc-gubuv-fukar) |
@@ -59,7 +44,27 @@ artifacts: complete, index
 | 2026-12 | **ClickHouse Database Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/linked_in_profile) |
 | 2026-12 | **ClickHouse Database Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/linked_in_profile) |
 | 2026-12 | **ClickHouse Observability Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/31cfee91-f769-44c9-87be-f497a19eacf4/linked_in_profile) |
+| 2026-12 | **ClickHouse Observability Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/579b7533-e25d-4d93-8f8e-fbd7a4c23b66/linked_in_profile) |
+| 2026-12 | **chDB Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/linked_in_profile) |
+| 2026-12 | **Applying Business Processes in Enterprise Performance Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xemuv-sykak-pivop-hycuc-suras) |
+| 2026-12 | **Performing Manual Planning with SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xubun-huhyk-lukad-gatyr-sitan) |
+| 2026-12 | **Leveraging Advanced Features in SAP Analytics Cloud for Planning - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanom-gofis-bicov-cidym-togad) |
+| 2026-12 | **Configuring SAP SuccessFactors Platform: Advanced Topics and Talent Intelligence Hub** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacys-dedys-gesut-ticys-cibup) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for Customer Service 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307212?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Manage AI Costs: Analysis and Estimation** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307243?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Manage AI Costs: Optimization and Governance** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307266?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Govern Agents with Agent Gateway, Registry, and Policies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307375?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Docs: Summarize Financial Reports** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307392?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Sheets: Analyze Financial Trends** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307407?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Gmail: Draft Client Communications** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307428?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini in Google Docs: Create Client Email Templates** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307449?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Google Workspace Studio: Automate Financial Tasks** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307471?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Skills in Gemini: Build an Early Warning Dashboard** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307486?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Skills in Gemini: Create a Post-Mortem Framework** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307505?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Lead Organizational Change for AI Adoption** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307558?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Govern AI for Safety, Compliance, and Cost** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307592?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for Sales 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307630?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 
 ---
-> **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: None
+> **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-51.md](./linkedin-certifications-2026-12-part-51.md)
 
