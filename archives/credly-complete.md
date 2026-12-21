@@ -1,17 +1,20 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 881 records.
+This document represents a unified, verifiable list of all 884 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-21T18:23:19.480532+00:00 -->
+<!-- retrieved_at: 2026-12-21T20:29:36.217116+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
+| 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
+| 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with AI Agents on Databricks](https://www.credential.net/40b2e09f-af87-41d6-bfe3-4d675b87ed73) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge -  Get Started with Databricks for Data Engineering](https://www.credential.net/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Data Warehousing](https://www.credential.net/e6e18123-d312-451f-b627-93920ec14921) | Databricks Academy | Credly External Badge |
