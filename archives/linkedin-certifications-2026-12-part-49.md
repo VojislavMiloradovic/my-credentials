@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 49 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 39
+total_entries: 42
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,18 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Build AI Fluency for Everyday Work** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307691?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Maintaining Financial Accounting Core Settings** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xikas-bucan-ginun-cavoh-nevyv) |
-| 2026-12 | **Defining General Ledger Master Records** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xefyr-dypol-vipin-pynyc-gynyv) |
-| 2026-12 | **Customizing Financial Document Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvev-mehov-cekef-bebog-pypib) |
-| 2026-12 | **Customizing Financial Posting Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-vafeb-hilev-nikin-dugys) |
-| 2026-12 | **Configuring Document Clearing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyrym-metyc-ketif-dufud-narus) |
-| 2026-12 | **Performing Financial Closing Configuration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xalof-ficik-tohiv-vapic-fedal) |
-| 2026-12 | **AI Boost Bites: Custom Pitch Decks in Google Slides** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359589?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Automate Sales Alerts in Workspace Studio** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359532?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Client Video Updates with Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359662?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Build a Sales Coach AI Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359723?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Personalize Candidate Outreach in Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359762?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Customer Video Updates in Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359800?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Customer Service Escalation Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359831?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Your AI Chief of Staff in Google Chat** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359870?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
@@ -54,6 +42,21 @@ artifacts: complete, index
 | 2026-12 | **AI Boost Bites: Accelerate Prospect Research with Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Support Inbox Triage in Workspace Studio** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Sales Dashboards with Sheets** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Outlining Contract Management Processes** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyhac-matyv-vahyt-fanuh-rerur) |
+| 2026-12 | **Outlining Contractual Relationships** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xapim-tovym-timel-cupuf-totaf) |
+| 2026-12 | **Explaining Contract Attributes** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xonig-nibib-nitiv-vuvyd-dycon) |
+| 2026-12 | **Explaining Contract Conditions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xedyc-fesyn-guceh-bafip-podin) |
+| 2026-12 | **Outlining Contract Management Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeset-gonen-cipuk-lyruc-turog) |
+| 2026-12 | **Configuring Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xusyl-gygas-rycyd-verin-savur) |
+| 2026-12 | **Configuring SAP Group Reporting Data Collection** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xehyf-lykis-nymym-rucec-vibul) |
+| 2026-12 | **Detailing Special G/L Transactions in Accounts Receivable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobol-vifib-cudol-perem-cipac) |
+| 2026-12 | **Detailing SAP Cash Application and Processing Rules For Bank Statements** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xorag-cityn-lacel-nafel-mysop) |
+| 2026-12 | **Detailing Dispute and Collections Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xorid-hudys-kebot-fodun-talud) |
+| 2026-12 | **Detailing Credit Management Processes in Accounts Receivable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhaf-fuvik-nabyn-pufuk-vatum) |
+| 2026-12 | **Detailing the Dunning Run** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelar-nunir-tukic-lotuc-fekot) |
+| 2026-12 | **Manage and Audit Agent Access in Gemini Enterprise** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Detailing Down Payments Execution** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xaset-byseg-dohag-cohyb-rucuv) |
+| 2026-12 | **Detailing the Configuration for the Payment Run** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-rohok-puvuf-nabeb-cybes) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-48.md](./linkedin-certifications-2026-12-part-48.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-50.md](./linkedin-certifications-2026-12-part-50.md)

@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 50 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 49
+total_entries: 46
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-50.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,21 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Arcade Simulator: Cloud Network Engineer** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30145235?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Introducing Sourcing and Procurement and Organizational Structure** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepor-gugyt-narel-poros-kimol) |
-| 2026-12 | **Describing Master Data for Sourcing and Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykus-syruv-sovyc-gubuv-fukar) |
-| 2026-12 | **Describing Requisitioning** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xenup-gugid-mocon-bumun-rusud) |
-| 2026-12 | **Describing Consumable Purchasing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoceg-sasen-difol-rebet-rydur) |
-| 2026-12 | **Detailing Procurement of Direct Materials** | SAP | [Verify Record](https://badger.learning.sap.com/verify/ximop-fedyg-gefog-tyrog-fetef) |
-| 2026-12 | **Automating Procurement Processes** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xydyg-renef-hefer-sopoh-gonop) |
-| 2026-12 | **Detailing Intelligent Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xedat-kynab-kaduf-kelih-gakem) |
-| 2026-12 | **Leveraging Artificial Intelligence in Sourcing and Procurement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xusob-kosoh-vipob-supyg-gadyv) |
-| 2026-12 | **Detailing Service Purchasing and Recording** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xevet-sunyg-gasaf-karic-canun) |
-| 2026-12 | **Detailing Sourcing and Contract Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavof-ganym-fosuv-byhym-tohib) |
-| 2026-12 | **Detailing Subcontracting and Supplier Consignment** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xatic-lysyv-fagyn-roguv-simeb) |
-| 2026-12 | **Accessing Sourcing and Procurement Data** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xosas-dafaf-hukyk-ficul-cegit) |
-| 2026-12 | **Mathematical Optimization for Business Problems** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/fa018e5155884a2cb7052fb4420b2a98) |
-| 2026-12 | **Scala Programming for Data Science - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/fa2c9637-563b-447e-815f-eef6283c01c6/linked_in_profile) |
 | 2026-12 | **Principles of Reactive Architecture** | IBM | [Verify Record](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/linked_in_profile) |
 | 2026-12 | **Discovering Autonomous CX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybof-lofim-huger-pafav-vehag) |
 | 2026-12 | **Positioning Autonomous Marketing and Engagement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigyk-pukab-ragod-guroc-felyr) |
@@ -64,6 +49,18 @@ artifacts: complete, index
 | 2026-12 | **Lead Organizational Change for AI Adoption** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307558?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Govern AI for Safety, Compliance, and Cost** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307592?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bootcamp: How to Use Gemini for Sales 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307630?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Build AI Fluency for Everyday Work** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30307691?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Maintaining Financial Accounting Core Settings** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xikas-bucan-ginun-cavoh-nevyv) |
+| 2026-12 | **Defining General Ledger Master Records** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xefyr-dypol-vipin-pynyc-gynyv) |
+| 2026-12 | **Customizing Financial Document Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvev-mehov-cekef-bebog-pypib) |
+| 2026-12 | **Customizing Financial Posting Control** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-vafeb-hilev-nikin-dugys) |
+| 2026-12 | **Configuring Document Clearing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyrym-metyc-ketif-dufud-narus) |
+| 2026-12 | **Performing Financial Closing Configuration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xalof-ficik-tohiv-vapic-fedal) |
+| 2026-12 | **AI Boost Bites: Custom Pitch Decks in Google Slides** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359589?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Automate Sales Alerts in Workspace Studio** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359532?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Client Video Updates with Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359662?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Build a Sales Coach AI Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359723?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Personalize Candidate Outreach in Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359762?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-51.md](./linkedin-certifications-2026-12-part-51.md)
