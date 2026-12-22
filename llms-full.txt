@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-22 05:08 UTC
+> **Last Generated:** 2026-12-22 20:25 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -150,15 +150,16 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 886
+**Total Portfolio Credentials:** 887
 **Total Verified Skills Mapped:** 3092
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 886 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 887 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-22 | [Academy Accreditation - GCP Databricks Platform Architect](https://www.credential.net/c0fc511e-1d38-4327-a357-e21497899028) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |
@@ -168,7 +169,6 @@ Showing latest 10 of 886 credentials. View full dataset via [Platform Archive In
 | 2026-12-20 | [Knowledge Badge -  Get Started with Databricks for Data Engineering](https://www.credential.net/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Data Warehousing](https://www.credential.net/e6e18123-d312-451f-b627-93920ec14921) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge -  Get Started with Databricks Platform Administration](https://www.credential.net/263215bb-c10d-4ad6-850c-3ee0a00e7498) | Databricks Academy | Credly External Badge |
-| 2026-12-20 | [Knowledge Badge - Get Started with Data Governance on Databricks](https://www.credential.net/9a0e7d26-37a2-4638-9a59-ab2060b293eb) | Databricks Academy | Credly External Badge |
 <!-- CREDLY_BADGES_END -->
 
 
@@ -1533,18 +1533,19 @@ This document represents a unified, verifiable list of all 1247 records.
 
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 886 records.
+This document represents a unified, verifiable list of all 887 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-22T05:08:29.994152+00:00 -->
+<!-- retrieved_at: 2026-12-22T20:25:37.065213+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-22 | [Academy Accreditation - GCP Databricks Platform Architect](https://www.credential.net/c0fc511e-1d38-4327-a357-e21497899028) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |

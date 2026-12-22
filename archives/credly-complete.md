@@ -1,17 +1,18 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 886 records.
+This document represents a unified, verifiable list of all 887 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-22T05:08:29.994152+00:00 -->
+<!-- retrieved_at: 2026-12-22T20:25:37.065213+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-22 | [Academy Accreditation - GCP Databricks Platform Architect](https://www.credential.net/c0fc511e-1d38-4327-a357-e21497899028) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |

@@ -1,8 +1,8 @@
 ---
 archive_platform: Credly Verified Credentials
 chunk_part: 17 of 17
-date_range: 2026-11-27 to 2026-12-21
-total_entries: 34
+date_range: 2026-11-27 to 2026-12-22
+total_entries: 35
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-22 | [Academy Accreditation - GCP Databricks Platform Architect](https://www.credential.net/c0fc511e-1d38-4327-a357-e21497899028) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |
