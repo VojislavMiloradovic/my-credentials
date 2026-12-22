@@ -17,7 +17,7 @@ artifacts: complete, index
 | :---: | :--- | :--- |
 | 2026-12-03 | **Optimize your camera app on foldable devices with Jetpack WindowManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-camera-foldables |
 | 2026-12-03 | **Fine-grained demand forecasting in BigQuery: governed zero-shot forecasts, promotion lift, and anomaly guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-science-bigquery-fine-grained-demand-forecasting |
-| 2026-12-03 | **Develop Android Home API App using Home API Knowledge Base and Gemini** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-android-knowledge-base |
+| 2026-12-03 | **Home Apis Android Knowledge Base** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-android-knowledge-base [WARN] *Content retired* |
 | 2026-12-03 | **PetVerse: Enrich, Forecast, and Chat with Multimodal Pet Data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/petverse-analytics |
 | 2026-12-03 | **Make your first API call using gRPC** | Verified Google Developer learning activity. URL: https://developers.google.com/health/codelabs/make-your-first-api-call-using-grpc |
 | 2026-12-03 | **Codelab: Service Extensions on Cloud CDN and Global External Application Load Balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/service-extensions-cloudcdn-l7xlb |

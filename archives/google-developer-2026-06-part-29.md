@@ -24,7 +24,7 @@ artifacts: complete, index
 | 2026-06-22 | **Building an Accessible Multimodal AI Agent: Voice, Vision, and Conversation** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/natively-accessible-interface/instructions |
 | 2026-06-22 | **Way Back Home - Building an ADK Bi-Directional Streaming Agent** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/way-back-home-level-3/instructions |
 | 2026-06-22 | **Create passes on Android using the Google Wallet API** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/add-to-wallet-android |
-| 2026-06-22 | **Cronet Basics** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/cronet |
+| 2026-06-22 | **Cronet** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/cronet [WARN] *Content retired* |
 | 2026-06-22 | **Code Review and Security Analysis with Gemini CLI with Extensions** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-cli-code-analysis |
 | 2026-06-22 | **Configure, implement, and verify Android App Links** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-app-links-introduction |
 | 2026-06-22 | **Continuous deployment to Google Kubernetes Engine (GKE) with Cloud Build** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-builder-gke-continuous-deploy |

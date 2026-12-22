@@ -1621,6 +1621,30 @@
       "reason": "Auto-retired: removed from source data on 2026-12-03",
       "retired_at": "2026-12-03",
       "title": "Working with Preferences DataStore"
+    },
+    {
+      "id": "Cronet Basics",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/cronet",
+      "reason": "Auto-retired: removed from source data on 2026-12-22",
+      "retired_at": "2026-12-22",
+      "title": "Cronet Basics"
+    },
+    {
+      "id": "Develop Android Home API App using Home API Knowledge Base and Gemini",
+      "match_type": "url",
+      "url": "https://developers.home.google.com/codelabs/home-apis-android-knowledge-base",
+      "reason": "Auto-retired: removed from source data on 2026-12-22",
+      "retired_at": "2026-12-22",
+      "title": "Develop Android Home API App using Home API Knowledge Base and Gemini"
+    },
+    {
+      "id": "Working with Proto DataStore",
+      "match_type": "url",
+      "url": "https://developer.android.com/codelabs/android-proto-datastore",
+      "reason": "Auto-retired: removed from source data on 2026-12-22",
+      "retired_at": "2026-12-22",
+      "title": "Working with Proto DataStore"
     }
   ],
   "test-platform": [

@@ -208,7 +208,7 @@ Showing latest 10 items. View the full dataset via [Platform Archive Index](./ar
 | Metric | Count |
 | :--- | :--- |
 | **Total Milestones & Milestone Badges** | 173 |
-| **Total Codelabs & Learning Activities** | 1,789 |
+| **Total Codelabs & Learning Activities** | 1,826 |
 
 #### Latest Achievements
 
@@ -216,16 +216,16 @@ Showing latest 10 merged activities. View full data via [Platform Archive Index]
 
 | Date Earned | Title | Description |
 | :---: | :--- | :--- |
-| *2026-12-03* | **Progressive Web Apps: From Tab to Taskbar** | Verified Google Developer learning activity. URL: https://web.dev/codelabs/pwa-training/pwa4-tab_to_taskbar |
-| *2026-12-03* | **Enterprise AI Agents with Agent Substrate and Gemini platform on GKE** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/gke/agent-substrate-gemini-platform |
-| *2026-12-03* | **Govern Gemini Enterprise Workspace Actions with Agent Gateway and Deterministic Domain Guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-enterprise-agw-domain-guardrail |
-| *2026-12-03* | **Optimize your camera app on foldable devices with Jetpack WindowManager** | Verified Google Developer learning activity. URL: https://developer.android.com/codelabs/android-camera-foldables |
-| *2026-12-03* | **Fine-grained demand forecasting in BigQuery: governed zero-shot forecasts, promotion lift, and anomaly guardrails** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-science-bigquery-fine-grained-demand-forecasting |
-| *2026-12-03* | **Develop Android Home API App using Home API Knowledge Base and Gemini** | Verified Google Developer learning activity. URL: https://developers.home.google.com/codelabs/home-apis-android-knowledge-base |
-| *2026-12-03* | **PetVerse: Enrich, Forecast, and Chat with Multimodal Pet Data** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/petverse-analytics |
-| *2026-12-03* | **Make your first API call using gRPC** | Verified Google Developer learning activity. URL: https://developers.google.com/health/codelabs/make-your-first-api-call-using-grpc |
-| *2026-12-03* | **Codelab: Service Extensions on Cloud CDN and Global External Application Load Balancer** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/service-extensions-cloudcdn-l7xlb |
-| *2026-12-03* | **Modernize enterprise PostgreSQL with AlloyDB cross-region replication, Private Service Connect, and Columnar Engine** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/data-cloud-solutions/data-modernization-alloydb-crr-columnar-engine |
+| *2026-12-22* | **Engineering with Google Antigravity: Mastering the Interface and Slash Commands** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/engineering-with-antigravity |
+| *2026-12-22* | **Agent Gateway for Google Kubernetes Engine (GKE) Governance featuring Agents and LLMs** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-gateway-for-gke |
+| *2026-12-22* | **Run Claude apps gateway on Cloud Run for Claude Code** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/claude/claude-apps-gateway-cloud-run |
+| *2026-12-22* | **CodeLab: IPv6 Dynamic Route Exchange with NCC Hybrid Spokes** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/ncc-ipv6-hybrid-spoke-dynamic-routes |
+| *2026-12-22* | **Linear regression codelab** | Verified Google Developer learning activity. URL: https://developers.google.com/ads-data-hub/marketers/guides/linear |
+| *2026-12-22* | **Control Gemini costs with spend caps and capacity estimation** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/gemini-spend-caps-capacity-estimation |
+| *2026-12-22* | **Fraud Detection Pipeline with Data Agent Kit and the Antigravity Extension for VS Code** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/dak-data-science-vscode |
+| *2026-12-22* | **Deploy an Autoscaling Temporal Serverless Worker on Cloud Run** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/cloud-run/deploy-temporal-serverless-worker-cloud-run |
+| *2026-12-22* | **Logistic regression codelab** | Verified Google Developer learning activity. URL: https://developers.google.com/ads-data-hub/marketers/guides/logistic |
+| *2026-12-22* | **AI Agent Evals — Holiday Giftshop** | Verified Google Developer learning activity. URL: https://codelabs.developers.google.com/codelabs/agent-evals-holiday-giftshop/instructions |
 <!-- GOOGLE_DEVELOPER_END -->
 
 
