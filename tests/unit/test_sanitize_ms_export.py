@@ -56,6 +56,35 @@ class TestScrubText:
         result = scrub_text(text)
         assert result == "sig=[REDACTED]"
 
+    @pytest.mark.parametrize(
+        "raw,expected",
+        [
+            (
+                "https://acct.blob.core.windows.net/c/f?sv=2024&sig=abc123+def456/ghi789==&se=2026",
+                "https://acct.blob.core.windows.net/c/f?sv=2024&sig=[REDACTED]&se=2026",
+            ),
+            (
+                "https://acct.blob.core.windows.net/c/f?sv=2024&sig=abc123%2Bdef456%2Fghi789%3D%3D&se=2026",
+                "https://acct.blob.core.windows.net/c/f?sv=2024&sig=[REDACTED]&se=2026",
+            ),
+            (
+                '"sig=ABCDEFGHIJKLMNOPQRSTUVWXYZ+0123456789/="',
+                '"sig=[REDACTED]"',
+            ),
+            (
+                "sig=[REDACTED]",
+                "sig=[REDACTED]",
+            ),
+            (
+                "mysig=abc123def456ghi789jkl",
+                "mysig=abc123def456ghi789jkl",
+            ),
+        ],
+    )
+    def test_scrub_text_sas_token_unencoded_and_encoded(self, raw, expected):
+        """Should redact both unencoded (+, /, =) and URL-encoded SAS signatures without touching other params."""
+        assert scrub_text(raw) == expected
+
     def test_scrub_text_account_key(self):
         """Should redact Azure Connection String AccountKey."""
         text = "AccountKey=supersecretkey123456789=="
