@@ -62,8 +62,11 @@ MS_EXPORT_CORE_SECTIONS = {"Progress", "XP", "VerifiableCredentials"}
 
 # Regex patterns for inline string replacement (e.g., inside scriptResult text)
 INLINE_SCRUB_PATTERNS = [
-    # Azure SAS token signatures
-    (re.compile(r"(sig=)[a-zA-Z0-9%2F%2B%3D]{20,}", re.IGNORECASE), r"\1[REDACTED]"),
+    # Azure SAS token signatures (aligned with .gitleaks.toml azure-sas-signature rule)
+    (
+        re.compile(r"((?:[?&\"']|\b)sig=)[A-Za-z0-9%+/=]{20,}", re.IGNORECASE),
+        r"\1[REDACTED]",
+    ),
     # Azure Connection String AccountKey
     (re.compile(r"(AccountKey=)[a-zA-Z0-9+/=]{20,}", re.IGNORECASE), r"\1[REDACTED]"),
     # Key-Value lines in script logs (e.g., Initial Key : <key>, New Key1 : <key>, Key2 value : <key>, Value : <key>)
