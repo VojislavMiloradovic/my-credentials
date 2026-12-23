@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 1859 records.
 <!-- transform: unknown -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-22T22:14:57.142337+00:00 -->
+<!-- retrieved_at: 2026-12-23T04:51:44.611884+00:00 -->
 
 ## Verified Records Archive
 
