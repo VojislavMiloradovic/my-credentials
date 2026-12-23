@@ -81,6 +81,31 @@ INLINE_SCRUB_PATTERNS = [
         ),
         "[REDACTED_PRIVATE_KEY]",
     ),
+    # SQL/ODBC connection-string password segments (preserves placeholders & delimiters)
+    (
+        re.compile(
+            r"((?:[;\"']|\b)(?:Pwd|Password)\s*=\s*)"
+            r"(?!(?:\[REDACTED\]|<[^>]+>|\{[^}]+\}|\*+))"
+            r"([^;\s\"']{4,})",
+            re.IGNORECASE,
+        ),
+        r"\1[REDACTED]",
+    ),
+    # Inline HTTP Bearer tokens (run before standalone JWT rule to keep prefix)
+    (
+        re.compile(
+            r"(\bBearer\s+)(?=[A-Za-z0-9._~+/=-]*[0-9._~+/=-])[A-Za-z0-9._~+/=-]{20,}",
+            re.IGNORECASE,
+        ),
+        r"\1[REDACTED]",
+    ),
+    # Standalone compact JWTs (3 dot-separated base64url segments with eyJ header/payload)
+    (
+        re.compile(
+            r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b"
+        ),
+        "[REDACTED_JWT]",
+    ),
     # Email addresses embedded in text fields
     (
         re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"),
