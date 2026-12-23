@@ -150,6 +150,80 @@ class TestScrubText:
         result = scrub_text(text)
         assert result == text
 
+    @pytest.mark.parametrize(
+        "raw,expected",
+        [
+            (
+                "Authorization: Bearer eyJhbGciOiJub25lIn0.eyJzdWIiOiJ0ZXN0LXVzZXIifQ.c3ludGhldGljLXNpZ25hdHVyZQ",
+                "Authorization: Bearer [REDACTED]",
+            ),
+            (
+                "Authorization: Bearer opaque_token_value_1234567890",
+                "Authorization: Bearer [REDACTED]",
+            ),
+            (
+                "Authorization: Bearer [REDACTED]",
+                "Authorization: Bearer [REDACTED]",
+            ),
+            (
+                "Use Bearer authentication for REST APIs.",
+                "Use Bearer authentication for REST APIs.",
+            ),
+            (
+                "token=eyJhbGciOiJub25lIn0.eyJzdWIiOiJ0ZXN0LXVzZXIifQ.c3ludGhldGljLXNpZ25hdHVyZQ",
+                "token=[REDACTED_JWT]",
+            ),
+            (
+                "package.module.version12345.configuration",
+                "package.module.version12345.configuration",
+            ),
+        ],
+    )
+    def test_scrub_text_bearer_and_jwt(self, raw, expected):
+        """Should redact inline Bearer tokens and standalone JWTs without touching prose."""
+        assert scrub_text(raw) == expected
+
+    @pytest.mark.parametrize(
+        "raw,expected",
+        [
+            (
+                "Server=tcp:db.windows.net;Database=app;User ID=admin;Password=Example$Pass123!;Encrypt=True",
+                "Server=tcp:db.windows.net;Database=app;User ID=admin;Password=[REDACTED];Encrypt=True",
+            ),
+            (
+                "PWD=ExamplePass123;UID=admin",
+                "PWD=[REDACTED];UID=admin",
+            ),
+            (
+                "Server=db;Password=p@ssword.example;Encrypt=True",
+                "Server=db;Password=[REDACTED];Encrypt=True",
+            ),
+            (
+                "Server=db;Password=[REDACTED];Encrypt=True",
+                "Server=db;Password=[REDACTED];Encrypt=True",
+            ),
+            (
+                "Server=db;Password=<your-password>;Encrypt=True",
+                "Server=db;Password=<your-password>;Encrypt=True",
+            ),
+            (
+                "Server=db;Password={your_password};Encrypt=True",
+                "Server=db;Password={your_password};Encrypt=True",
+            ),
+            (
+                "Server=db;Password=****;Encrypt=True",
+                "Server=db;Password=****;Encrypt=True",
+            ),
+            (
+                "mypassword=ExamplePass123",
+                "mypassword=ExamplePass123",
+            ),
+        ],
+    )
+    def test_scrub_text_sql_odbc_password(self, raw, expected):
+        """Should redact inline SQL/ODBC Pwd=/Password= values while preserving placeholders and delimiters."""
+        assert scrub_text(raw) == expected
+
 
 class TestSanitizeNode:
     """Tests for sanitize_node function."""
