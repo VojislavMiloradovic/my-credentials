@@ -326,7 +326,7 @@ class TestMsExportRegressionFixes:
         assert "[EMAIL_REDACTED]" in result
 
     def test_process_file_prunes_unneeded_ms_sections(self, temp_dir):
-        """process_file should drop TechProfile, SkillAssessment, etc. from MS Learn exports."""
+        """process_file should keep only allowlisted core sections from MS Learn exports."""
         export_file = temp_dir / "microsoft-learn.json"
         raw_export = {
             "Progress": {"completedLearningItems": [], "learningPathPasses": []},
@@ -352,21 +352,21 @@ class TestMsExportRegressionFixes:
             "Q&A": {"questions": []},
             "LearnCompanion": {"conversations": []},
             "NextSteps": {"enrollments": []},
+            "FutureUnknownSection": {"token": "should-be-dropped-by-allowlist"},
         }
         export_file.write_text(json.dumps(raw_export, indent=2), encoding="utf-8")
 
         process_file(export_file)
         cleaned = json.loads(export_file.read_text(encoding="utf-8"))
 
-        assert "Progress" in cleaned
-        assert "XP" in cleaned
-        assert "VerifiableCredentials" in cleaned
+        assert set(cleaned.keys()) == {"Progress", "XP", "VerifiableCredentials"}
         for removed in (
             "TechProfile",
             "SkillAssessment",
             "Q&A",
             "LearnCompanion",
             "NextSteps",
+            "FutureUnknownSection",
         ):
             assert removed not in cleaned
         assert cleaned["XP"]["xp"]["docsId"] == "[REDACTED]"
@@ -378,3 +378,19 @@ class TestMsExportRegressionFixes:
             cleaned["VerifiableCredentials"]["userCredentials"][0]["sourceUid"]
             == "applied-skill.abc"
         )
+
+    def test_process_file_does_not_prune_non_ms_json(self, temp_dir):
+        """process_file should leave top-level keys intact when input lacks MS Learn core sections."""
+        generic_file = temp_dir / "generic.json"
+        generic_data = {
+            "password": "secret",
+            "customSection": {"keep": True},
+        }
+        generic_file.write_text(json.dumps(generic_data, indent=2), encoding="utf-8")
+
+        process_file(generic_file)
+        cleaned = json.loads(generic_file.read_text(encoding="utf-8"))
+
+        assert set(cleaned.keys()) == {"password", "customSection"}
+        assert cleaned["password"] == "[REDACTED]"
+        assert cleaned["customSection"] == {"keep": True}
