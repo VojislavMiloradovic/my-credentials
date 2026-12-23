@@ -44,20 +44,9 @@ EXACT_SENSITIVE_JSON_KEYS = {
     "oid",
 }
 
-# Top-level Microsoft Learn export sections that are unused by update_ms_learn.py
-# and contain account PII or temporary lab execution output.
-UNNEEDED_MS_EXPORT_SECTIONS = {
-    "TechProfile",
-    "SkillAssessment",
-    "LearnCompanion",
-    "Q&A",
-    "NextSteps",
-    "Assessments",
-    "Attachments",
-    "Certifications",
-    "Lists",
-}
-
+# Top-level Microsoft Learn export sections consumed by update_ms_learn.py.
+# Any other top-level section in an MS Learn export (known or newly added by
+# Microsoft) is pruned automatically to avoid leaking PII or lab logs.
 MS_EXPORT_CORE_SECTIONS = {"Progress", "XP", "VerifiableCredentials"}
 
 # Regex patterns for inline string replacement (e.g., inside scriptResult text)
@@ -115,14 +104,11 @@ def scrub_text(text: str) -> str:
 
 
 def prune_unneeded_ms_sections(data: dict) -> dict:
-    """Drop unused PII/lab top-level sections when given a Microsoft Learn export."""
+    """Keep only allowlisted core sections when given a Microsoft Learn export."""
     keys = set(data.keys())
-    has_ms_export_shape = bool(keys & MS_EXPORT_CORE_SECTIONS) and bool(
-        keys & UNNEEDED_MS_EXPORT_SECTIONS
-    )
-    if not has_ms_export_shape:
+    if not (keys & MS_EXPORT_CORE_SECTIONS):
         return data
-    return {k: v for k, v in data.items() if k not in UNNEEDED_MS_EXPORT_SECTIONS}
+    return {k: v for k, v in data.items() if k in MS_EXPORT_CORE_SECTIONS}
 
 
 def sanitize_node(val):
