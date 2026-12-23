@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-22 22:15 UTC
+> **Last Generated:** 2026-12-23 03:51 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -4331,7 +4331,7 @@ This document represents a unified, verifiable list of all 509 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-22T04:39:06.080287+00:00 -->
+<!-- retrieved_at: 2026-12-23T03:51:29.384323+00:00 -->
 
 ## Verified Records Archive
 
@@ -4603,7 +4603,7 @@ This document represents a unified, verifiable list of all 509 records.
 | 2026-04-27 | [Migrating to Google Cloud: Fundamentals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835656) | Google Cloud | Google Skill Badge |
 | 2026-04-27 | [Google Cloud Database Migrations: Strategy](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23835574) | Google Cloud | Google Skill Badge |
 | 2026-04-26 | [Liftoff with Google Antigravity: Build a Video Game with AI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816150) | Google Cloud | Google Skill Badge |
-| 2026-04-26 | [Google AI for Finance Professionals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816077) | Google Cloud | Google Skill Badge |
+| 2026-04-26 | [[DEPRECATED] Google AI for Finance Professionals](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23816077) | Google Cloud | Google Skill Badge |
 | 2026-04-26 | [Orchestrate Multi-agent Workflows with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23815777) | Google Cloud | Google Skill Badge |
 | 2026-04-25 | [L300 Google Distributed Cloud air-gapped](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23803015) | Google Cloud | Google Skill Badge |
 | 2026-04-24 | [Data Studio Pro Essentials](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/23789385) | Google Cloud | Google Skill Badge |
