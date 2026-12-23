@@ -7,7 +7,7 @@
 <!-- artifacts: complete, index -->
 
 
-<!-- retrieved_at: 2026-12-23T04:25:25.392771+00:00 -->
+<!-- retrieved_at: 2026-12-23T22:26:23.964279+00:00 -->
 
 
 
@@ -15,21 +15,21 @@ This directory provides chunked, AI-readable historical records for Credly Verif
 
 ## Archive Overview
 
-- **Total Records Archived:** 887
-- **Monolithic File Size:** ~154.59 KB (58,102 tokens)
+- **Total Records Archived:** 892
+- **Monolithic File Size:** ~155.48 KB (58,406 tokens)
 - **Total Chunk Parts:** 17 chunk(s)
 
 ### Monolithic Archive (Complete)
 
 | File Name | Size (KB) | Tokens | Recommended For | Direct Raw URL |
 | :--- | :---: | :---: | :--- | :--- |
-| [`credly-complete.md`](./credly-complete.md) | 154.59 KB | 58,102 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-complete.md) |
+| [`credly-complete.md`](./credly-complete.md) | 155.48 KB | 58,406 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-complete.md) |
 
 ### Chunked Archive Parts (~10 KB Slices)
 
 | Part | File Name | Date Range | Entries | Size (KB) | Tokens | Direct Raw URL |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| Part 17 | [`credly-2026-12-part-17.md`](./credly-2026-12-part-17.md) | `2026-11-27 to 2026-12-22` | 35 | 6.81 KB | 2,465 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md) |
+| Part 17 | [`credly-2026-12-part-17.md`](./credly-2026-12-part-17.md) | `2026-11-27 to 2026-12-23` | 40 | 7.69 KB | 2,769 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md) |
 | Part 16 | [`credly-2026-11-part-16.md`](./credly-2026-11-part-16.md) | `2026-10-28 to 2026-11-27` | 55 | 10.12 KB | 3,882 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-11-part-16.md) |
 | Part 15 | [`credly-2026-10-part-15.md`](./credly-2026-10-part-15.md) | `2026-10-10 to 2026-10-28` | 51 | 10.07 KB | 3,628 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-10-part-15.md) |
 | Part 14 | [`credly-2026-10-part-14.md`](./credly-2026-10-part-14.md) | `2026-09-30 to 2026-10-10` | 55 | 10.15 KB | 3,757 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-10-part-14.md) |
