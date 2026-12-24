@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 49 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 42
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,14 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **AI Boost Bites: Customer Video Updates in Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359800?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Customer Service Escalation Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359831?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Your AI Chief of Staff in Google Chat** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359870?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Elevate Your Marketing Brand in Google Pics** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359911?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: HR Dashboards in Google Sheets** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359955?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: HR Email Triage in Workspace Studio** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360003?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Visual HR Decks in Google Slides** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360042?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Onboarding Videos with Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360088?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Build an HR Strategy Advisor Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360137?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Cost Estimation and Optimization for Agentic Solutions** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360237?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Gemini for business: Investment Committee Prep** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360289?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
@@ -57,6 +49,15 @@ artifacts: complete, index
 | 2026-12 | **Manage and Audit Agent Access in Gemini Enterprise** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Detailing Down Payments Execution** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xaset-byseg-dohag-cohyb-rucuv) |
 | 2026-12 | **Detailing the Configuration for the Payment Run** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesyt-rohok-puvuf-nabeb-cybes) |
+| 2026-12 | **Detailing Process Automation in Accounts Payable** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobel-baryd-sigof-morad-bucup) |
+| 2026-12 | **Explaining Basic Concepts of Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykit-nurac-garuc-dohys-doheg) |
+| 2026-12 | **Explaining Corporate Close with Group Reporting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacec-nonal-cymyh-sevik-bymon) |
+| 2026-12 | **Use Machine Learning APIs on Google Cloud Skill Badge** | Google | [Verify Record](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/linked_in_profile) |
+| 2026-12 | **Skills in Gemini: Draft Investor Relations Themes** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Analyze and Compare Financial Reports** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Prepare for Client Meetings** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini Notebook: Query Regulations and Policies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Hill Climb Generative and Agentic Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-48.md](./linkedin-certifications-2026-12-part-48.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-50.md](./linkedin-certifications-2026-12-part-50.md)

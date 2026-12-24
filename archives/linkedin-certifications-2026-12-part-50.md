@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 50 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 46
+total_entries: 41
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-50.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,19 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Principles of Reactive Architecture** | IBM | [Verify Record](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/linked_in_profile) |
-| 2026-12 | **Discovering Autonomous CX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybof-lofim-huger-pafav-vehag) |
-| 2026-12 | **Positioning Autonomous Marketing and Engagement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigyk-pukab-ragod-guroc-felyr) |
-| 2026-12 | **Positioning Autonomous Unified Commerce** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xifan-hecyv-pynur-bipop-gebys) |
-| 2026-12 | **Positioning Autonomous Sales and Revenue** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xubyr-vebic-lehyn-veder-mycip) |
-| 2026-12 | **Applying Business Processes in Treasury and Working Capital Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepog-tipoh-syvof-saves-lumic) |
-| 2026-12 | **Applying Business Processes in Accounting and Financial Close** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacat-nytom-ravet-dolul-reryf) |
-| 2026-12 | **Exploring SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamyr-fyfup-lykub-vudyp-bupim) |
-| 2026-12 | **Designing Stories in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeral-pukas-nefon-dohiv-morut) |
-| 2026-12 | **ClickHouse Data Warehousing Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/13763ab2-e3db-42b5-b568-c7078591b318/linked_in_profile) |
-| 2026-12 | **ClickHouse Data Warehousing Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/5bc33538-cc13-45ae-be38-0a5d3286e329/linked_in_profile) |
-| 2026-12 | **ClickHouse Database Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/linked_in_profile) |
-| 2026-12 | **ClickHouse Database Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/linked_in_profile) |
 | 2026-12 | **ClickHouse Observability Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/31cfee91-f769-44c9-87be-f497a19eacf4/linked_in_profile) |
 | 2026-12 | **ClickHouse Observability Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/579b7533-e25d-4d93-8f8e-fbd7a4c23b66/linked_in_profile) |
 | 2026-12 | **chDB Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/linked_in_profile) |
@@ -61,6 +48,14 @@ artifacts: complete, index
 | 2026-12 | **AI Boost Bites: Client Video Updates with Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359662?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Build a Sales Coach AI Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359723?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Personalize Candidate Outreach in Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359762?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Customer Video Updates in Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359800?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Customer Service Escalation Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359831?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Your AI Chief of Staff in Google Chat** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359870?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Elevate Your Marketing Brand in Google Pics** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359911?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: HR Dashboards in Google Sheets** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30359955?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: HR Email Triage in Workspace Studio** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360003?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Visual HR Decks in Google Slides** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360042?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bites: Onboarding Videos with Google Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360088?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-51.md](./linkedin-certifications-2026-12-part-51.md)

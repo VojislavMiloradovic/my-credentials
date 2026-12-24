@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 51 of 51
 date_range: 2026-12 to 2026-12
-total_entries: 30
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-51.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -45,6 +45,19 @@ artifacts: complete, index
 | 2026-12 | **Accessing Sourcing and Procurement Data** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xosas-dafaf-hukyk-ficul-cegit) |
 | 2026-12 | **Mathematical Optimization for Business Problems** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/fa018e5155884a2cb7052fb4420b2a98) |
 | 2026-12 | **Scala Programming for Data Science - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/fa2c9637-563b-447e-815f-eef6283c01c6/linked_in_profile) |
+| 2026-12 | **Principles of Reactive Architecture** | IBM | [Verify Record](https://www.credly.com/badges/ebabedff-fd32-49ec-878f-cd67065ca357/linked_in_profile) |
+| 2026-12 | **Discovering Autonomous CX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybof-lofim-huger-pafav-vehag) |
+| 2026-12 | **Positioning Autonomous Marketing and Engagement** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigyk-pukab-ragod-guroc-felyr) |
+| 2026-12 | **Positioning Autonomous Unified Commerce** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xifan-hecyv-pynur-bipop-gebys) |
+| 2026-12 | **Positioning Autonomous Sales and Revenue** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xubyr-vebic-lehyn-veder-mycip) |
+| 2026-12 | **Applying Business Processes in Treasury and Working Capital Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepog-tipoh-syvof-saves-lumic) |
+| 2026-12 | **Applying Business Processes in Accounting and Financial Close** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xacat-nytom-ravet-dolul-reryf) |
+| 2026-12 | **Exploring SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamyr-fyfup-lykub-vudyp-bupim) |
+| 2026-12 | **Designing Stories in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeral-pukas-nefon-dohiv-morut) |
+| 2026-12 | **ClickHouse Data Warehousing Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/13763ab2-e3db-42b5-b568-c7078591b318/linked_in_profile) |
+| 2026-12 | **ClickHouse Data Warehousing Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/5bc33538-cc13-45ae-be38-0a5d3286e329/linked_in_profile) |
+| 2026-12 | **ClickHouse Database Associate** | ClickHouse | [Verify Record](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/linked_in_profile) |
+| 2026-12 | **ClickHouse Database Professional** | ClickHouse | [Verify Record](https://www.credly.com/badges/079c2b7a-2d00-4ac9-ad99-15f1a6117f5e/linked_in_profile) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-50.md](./linkedin-certifications-2026-12-part-50.md) | [Index](./linkedin-certifications-index.md) | Next: None
