@@ -1,17 +1,23 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 893 records.
+This document represents a unified, verifiable list of all 899 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-25T04:12:09.727094+00:00 -->
+<!-- retrieved_at: 2026-12-25T22:13:41.911266+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Apache Spark](https://www.credential.net/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Python for Data Science and Data Engineering](https://www.credential.net/21eb3e86-cb7f-463e-a583-ee75cebf68f0) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Stream Processing and Analysis with Apache Spark™](https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c) | Databricks Academy | Credly External Badge |
 | 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |

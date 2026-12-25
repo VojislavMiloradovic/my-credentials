@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-25 20:55 UTC
+> **Last Generated:** 2026-12-25 22:13 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -150,25 +150,25 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 893
-**Total Verified Skills Mapped:** 3103
+**Total Portfolio Credentials:** 899
+**Total Verified Skills Mapped:** 3114
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 893 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 899 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Apache Spark](https://www.credential.net/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Python for Data Science and Data Engineering](https://www.credential.net/21eb3e86-cb7f-463e-a583-ee75cebf68f0) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Stream Processing and Analysis with Apache Spark™](https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c) | Databricks Academy | Credly External Badge |
 | 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Catalog Management and Data Organization](https://www.credential.net/7493efd0-ac75-4ac8-b14f-2ec79ded34bd) | Databricks Academy | Credly External Badge |
-| 2026-12-23 | [Knowledge Badge - Data Governance at Scale](https://www.credential.net/269cd9cb-7905-4713-82a3-473d78527c60) | Databricks Academy | Credly External Badge |
-| 2026-12-23 | [Knowledge Badge - Data Modeling Strategies](https://www.credential.net/89edb169-ee40-49d4-b509-86870bc199fb) | Databricks Academy | Credly External Badge |
-| 2026-12-22 | [Academy Accreditation - GCP Databricks Platform Architect](https://www.credential.net/c0fc511e-1d38-4327-a357-e21497899028) | Databricks Academy | Credly External Badge |
-| 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
-| 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
-| 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |
 <!-- CREDLY_BADGES_END -->
 
 
@@ -1533,18 +1533,24 @@ This document represents a unified, verifiable list of all 1247 records.
 
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 893 records.
+This document represents a unified, verifiable list of all 899 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-25T04:12:09.727094+00:00 -->
+<!-- retrieved_at: 2026-12-25T22:13:41.911266+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Apache Spark](https://www.credential.net/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Introduction to Python for Data Science and Data Engineering](https://www.credential.net/21eb3e86-cb7f-463e-a583-ee75cebf68f0) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Stream Processing and Analysis with Apache Spark™](https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c) | Databricks Academy | Credly External Badge |
 | 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |
