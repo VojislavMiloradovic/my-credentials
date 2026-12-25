@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T22:26:34.602274+00:00",
+  "timestamp": "2026-12-25T03:41:05.033613+00:00",
   "summary": {
     "total": 120,
     "passed": 120,
@@ -68,12 +68,12 @@
       "latest_record_date_jsonld": "2026-12-23T00:00:00+00:00"
     },
     "linkedin-certifications": {
-      "source_records": 2363,
-      "archive_complete_records": 2363,
-      "index_total": 2363,
-      "readme_count": 2363,
-      "jsonld_count": 2363,
-      "llms_txt_count": 2363,
+      "source_records": 2375,
+      "archive_complete_records": 2375,
+      "index_total": 2375,
+      "readme_count": 2375,
+      "jsonld_count": 2375,
+      "llms_txt_count": 2375,
       "llms_full_count": 1,
       "retired_in_source": 1,
       "retired_in_archive": 1,
@@ -140,8 +140,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "Source snapshot has 2363 records (1 retired)",
+      "actual": 2375,
+      "message": "Source snapshot has 2375 records (1 retired)",
       "severity": "warning"
     },
     {
@@ -194,8 +194,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "Complete archive has 2363 records (1 retired)",
+      "actual": 2375,
+      "message": "Complete archive has 2375 records (1 retired)",
       "severity": "error"
     },
     {
@@ -248,8 +248,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "Index reports 2363 total records",
+      "actual": 2375,
+      "message": "Index reports 2375 total records",
       "severity": "error"
     },
     {
@@ -302,8 +302,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "README reports 2363 records",
+      "actual": 2375,
+      "message": "README reports 2375 records",
       "severity": "error"
     },
     {
@@ -392,8 +392,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "JSON-LD has 2363 credentials (1 retired)",
+      "actual": 2375,
+      "message": "JSON-LD has 2375 credentials (1 retired)",
       "severity": "error"
     },
     {
@@ -427,9 +427,9 @@
       "check": "feed_json_count_parity",
       "platform": null,
       "passed": true,
-      "expected": 11997,
-      "actual": "totalCount=11997, items=11997",
-      "message": "credentials.feed.json matches JSON-LD count (11997)",
+      "expected": 12009,
+      "actual": "totalCount=12009, items=12009",
+      "message": "credentials.feed.json matches JSON-LD count (12009)",
       "severity": "error"
     },
     {
@@ -441,7 +441,7 @@
         "credly": 892,
         "google-developer": 1859,
         "google-skills": 509,
-        "linkedin-certifications": 2363,
+        "linkedin-certifications": 2375,
         "microsoft-learn": 5127
       },
       "actual": {
@@ -449,7 +449,7 @@
         "credly": 892,
         "google-developer": 1859,
         "google-skills": 509,
-        "linkedin-certifications": 2363,
+        "linkedin-certifications": 2375,
         "microsoft-learn": 5127
       },
       "message": "credentials.feed.json per-platform counts match JSON-LD",
@@ -470,7 +470,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.feed.json has 11997 globally unique ids",
+      "message": "credentials.feed.json has 12009 globally unique ids",
       "severity": "error"
     },
     {
@@ -486,9 +486,9 @@
       "check": "feed_ndjson_parity",
       "platform": null,
       "passed": true,
-      "expected": 11997,
-      "actual": 11997,
-      "message": "credentials.ndjson has 11997 records matching JSON-LD",
+      "expected": 12009,
+      "actual": 12009,
+      "message": "credentials.ndjson has 12009 records matching JSON-LD",
       "severity": "error"
     },
     {
@@ -497,7 +497,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.ndjson has 11997 globally unique ids",
+      "message": "credentials.ndjson has 12009 globally unique ids",
       "severity": "error"
     },
     {
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=bcb6adfdce9e707c... with compatibilityPolicy",
-      "actual": "snapshotId=2.0:bcb6adfdce9e707c, contentHash=bcb6adfdce9e707c..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (2.0:bcb6adfdce9e707c) and contentHash verified",
+      "expected": "contentHash=c17479d41a4c1593... with compatibilityPolicy",
+      "actual": "snapshotId=2.0:c17479d41a4c1593, contentHash=c17479d41a4c1593..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (2.0:c17479d41a4c1593) and contentHash verified",
       "severity": "error"
     },
     {
@@ -533,7 +533,7 @@
       "passed": true,
       "expected": "valid NDJSON delta entries matching #/$defs/deltaFeed",
       "actual": "ok",
-      "message": "credentials.changelog.ndjson valid (10 snapshot entries)",
+      "message": "credentials.changelog.ndjson valid (11 snapshot entries)",
       "severity": "error"
     },
     {
@@ -576,9 +576,9 @@
       "check": "l1_jsonld_source_hash_parity",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": 2363,
-      "actual": 2363,
-      "message": "L1->JSON-LD sourceHash parity verified (2363 records)",
+      "expected": 2375,
+      "actual": 2375,
+      "message": "L1->JSON-LD sourceHash parity verified (2375 records)",
       "severity": "error"
     },
     {
@@ -631,8 +631,8 @@
       "platform": "linkedin-certifications",
       "passed": true,
       "expected": "> 0",
-      "actual": 2363,
-      "message": "llms.txt reports 2363 records",
+      "actual": 2375,
+      "message": "llms.txt reports 2375 records",
       "severity": "error"
     },
     {
@@ -962,45 +962,45 @@
       "check": "count_consistency_complete_vs_index",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": 2363,
-      "actual": 2363,
-      "message": "complete vs index (L2_published, 1:1_pass_through): complete=2363 vs index=2363 [OK]",
+      "expected": 2375,
+      "actual": 2375,
+      "message": "complete vs index (L2_published, 1:1_pass_through): complete=2375 vs index=2375 [OK]",
       "severity": "error"
     },
     {
       "check": "count_consistency_readme_vs_llms_txt",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": 2363,
-      "actual": 2363,
-      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=2363 vs llms_txt=2363 [OK]",
+      "expected": 2375,
+      "actual": 2375,
+      "message": "readme vs llms_txt (L3_display, 1:1_pass_through): readme=2375 vs llms_txt=2375 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L0_raw_to_L1_normalized",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": "2363 (transform: 1:1_pass_through)",
-      "actual": 2363,
-      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 2363 -> 2363 [OK]",
+      "expected": "2375 (transform: 1:1_pass_through)",
+      "actual": 2375,
+      "message": "Declared transform L0_raw -> L1_normalized (1:1_pass_through): 2375 -> 2375 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L2_published",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": "2363 (transform: 1:1_pass_through)",
-      "actual": 2363,
-      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 2363 -> 2363 [OK]",
+      "expected": "2375 (transform: 1:1_pass_through)",
+      "actual": 2375,
+      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 2375 -> 2375 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L3_display",
       "platform": "linkedin-certifications",
       "passed": true,
-      "expected": "2363 (transform: 1:1_pass_through)",
-      "actual": 2363,
-      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 2363 -> 2363 [OK]",
+      "expected": "2375 (transform: 1:1_pass_through)",
+      "actual": 2375,
+      "message": "Declared transform L1_normalized -> L3_display (1:1_pass_through): 2375 -> 2375 [OK]",
       "severity": "error"
     },
     {
