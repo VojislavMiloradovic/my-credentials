@@ -56,6 +56,18 @@ class TestSanitizeMhtmlText:
         assert "secret-json-xsrf" not in result
         assert "authuser=3D[REDACTED]" in result
 
+    def test_redacts_bare_21_digit_uid_without_touching_longer_numbers(self):
+        raw = (
+            "https://me.developers.google.com/profiles/110772055890077594470 "
+            'data-uid="101955490139738322968" '
+            "hash=1234567890123456789012"
+        )
+        result = sanitize_mhtml(raw)
+        assert "110772055890077594470" not in result
+        assert "101955490139738322968" not in result
+        assert "[REDACTED_UID]" in result
+        assert "1234567890123456789012" in result
+
 
 class TestProcessMhtmlFile:
     """Tests for multipart MHTML file sanitization and parser compatibility."""
@@ -126,6 +138,99 @@ class TestProcessMhtmlFile:
         f.write_text("email: test.user@example.com", encoding="utf-8")
         process_file(temp_dir)
         assert "test.user@example.com" not in f.read_text(encoding="utf-8")
+
+    def test_process_file_slims_angular_bloat_and_account_chrome(self, temp_dir):
+        msg = MIMEMultipart("related", type="text/html")
+        html = """<!DOCTYPE html>
+<html>
+<head><style>.x{color:red}</style><link rel="stylesheet" href="x.css"></head>
+<body>
+  <svg><path d="M0 0h10v10H0z"/></svg>
+  <ul>
+    <li _ngcontent-ng-c123456="" class="badge-event-row"><!-- -->
+      <a _ngcontent-ng-c123456="" class="badge-event-title" href="https://codelabs.developers.google.com/x" jslog="1;track:click"> Slim Codelab </a>
+      <span _ngcontent-ng-c123456="" class="badge-event-date"> May 26, 2026 </span>
+    </li>
+  </ul>
+  <div class="gb_5">Google Account Example Name private.user@example.com</div>
+</body>
+</html>"""
+        part = MIMEText("", "html", "utf-8")
+        part.replace_header("Content-Transfer-Encoding", "quoted-printable")
+        part.set_payload(quopri.encodestring(html.encode("utf-8")).decode("ascii"))
+        part["Content-Location"] = (
+            "https://me.developers.google.com/badges/recognitions/learnings"
+        )
+        msg.attach(part)
+
+        mhtml_path = temp_dir / "Developer.mhtml"
+        mhtml_path.write_bytes(msg.as_bytes())
+        process_file(mhtml_path)
+
+        out = mhtml_path.read_text(encoding="utf-8")
+        assert "_ngcontent-" not in out
+        assert "jslog" not in out
+        assert "<svg" not in out
+        assert "<style" not in out
+        assert "gb_5" not in out
+        assert "Example Name" not in out
+        assert "<!--" not in out
+
+        parsed = parse_google_learnings_mhtml(str(mhtml_path))
+        assert len(parsed) == 1
+        assert parsed[0]["title"] == "Slim Codelab"
+        assert parsed[0]["date"] == "2026-05-26"
+
+    def test_process_file_warns_and_dom_strips_unmatched_multipart(
+        self, temp_dir, capsys
+    ):
+        msg = MIMEMultipart("related", type="text/html")
+        moved_part = MIMEText("", "html", "utf-8")
+        moved_html = (
+            "<html><head><script>window.secret='x'</script>"
+            '<meta name="xsrf_token" content="secret-token"></head>'
+            "<body><p>New layout 110772055890077594470</p>"
+            '<a href="https://accounts.google.com/ListAccounts">Acct</a></body></html>'
+        )
+        moved_part.replace_header("Content-Transfer-Encoding", "quoted-printable")
+        moved_part.set_payload(
+            quopri.encodestring(moved_html.encode("utf-8")).decode("ascii")
+        )
+        moved_part["Content-Location"] = "https://me.developers.google.com/new-route"
+        msg.attach(moved_part)
+
+        widget_part = MIMEText("<div>widget@example.com</div>", "html", "utf-8")
+        widget_part["Content-Location"] = "https://ogs.google.com/u/0/widget/account"
+        msg.attach(widget_part)
+
+        mhtml_path = temp_dir / "Developer.mhtml"
+        mhtml_path.write_bytes(msg.as_bytes())
+        process_file(mhtml_path)
+
+        stderr = capsys.readouterr().err
+        assert "LEARNINGS_LOCATION_MARKERS" in stderr
+
+        out = mhtml_path.read_text(encoding="utf-8")
+        assert "<script" not in out
+        assert "secret-token" not in out
+        assert "110772055890077594470" not in out
+        assert "accounts.google.com" not in out
+        assert "ogs.google.com" not in out
+        assert "New layout" in out
+
+    def test_process_file_dom_strips_standalone_html_fallback(self, temp_dir):
+        f = temp_dir / "standalone.mhtml"
+        f.write_text(
+            "<html><body><script>bad()</script><svg></svg>"
+            "<p>user@example.com</p></body></html>",
+            encoding="utf-8",
+        )
+        process_file(f)
+        out = f.read_text(encoding="utf-8")
+        assert "<script" not in out
+        assert "<svg" not in out
+        assert "user@example.com" not in out
+        assert "[EMAIL_REDACTED]" in out
 
 
 class TestWorkflowSanitizationBoundary:
