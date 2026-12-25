@@ -1,17 +1,18 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 892 records.
+This document represents a unified, verifiable list of all 893 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-24T04:32:44.262267+00:00 -->
+<!-- retrieved_at: 2026-12-25T04:12:09.727094+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Catalog Management and Data Organization](https://www.credential.net/7493efd0-ac75-4ac8-b14f-2ec79ded34bd) | Databricks Academy | Credly External Badge |

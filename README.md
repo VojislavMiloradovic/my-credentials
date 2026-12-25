@@ -142,15 +142,16 @@ Showing latest 10 of 1247 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 892
+**Total Portfolio Credentials:** 893
 **Total Verified Skills Mapped:** 3103
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 892 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 893 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Knowledge Badge - Catalog Management and Data Organization](https://www.credential.net/7493efd0-ac75-4ac8-b14f-2ec79ded34bd) | Databricks Academy | Credly External Badge |
@@ -160,7 +161,6 @@ Showing latest 10 of 892 credentials. View full dataset via [Platform Archive In
 | 2026-12-21 | [Academy Accreditation - AI Agent Fundamentals](https://www.credential.net/fc1bdebb-b833-4d36-869d-de66616a4c53) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - AWS Databricks Platform Architect](https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64) | Databricks Academy | Credly External Badge |
 | 2026-12-21 | [Academy Accreditation - Azure Databricks Platform Architect](https://www.credential.net/efb13290-156d-447d-a7c9-5b78a368e2cf) | Databricks Academy | Credly External Badge |
-| 2026-12-21 | [Academy Accreditation - Databricks Fundamentals](https://www.credential.net/b7032af2-9dad-4879-994c-ee6970d443a2) | Databricks Academy | Credly External Badge |
 <!-- CREDLY_BADGES_END -->
 
 
