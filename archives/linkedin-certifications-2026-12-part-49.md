@@ -1,8 +1,8 @@
 ---
 archive_platform: LinkedIn Certifications
-chunk_part: 49 of 51
+chunk_part: 49 of 52
 date_range: 2026-12 to 2026-12
-total_entries: 43
+total_entries: 47
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,17 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **AI Boost Bites: Build an HR Strategy Advisor Agent** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360137?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Cost Estimation and Optimization for Agentic Solutions** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360237?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Gemini for business: Investment Committee Prep** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360289?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Gemini Notebook: Assist Due Diligence Document Review** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360325?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Gemini for business: Digitize Notes and Audit Anomalies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360409?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Customer Responses with Gemini Skills** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360459?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Use Google Workspace with Gemini at Work** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360489?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: The Living Knowledge Engine** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360521?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Organize Projects with Gemini Notebook** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360562?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Build Custom Skills for Project Management** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360594?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **AI Boost Bites: Build Your AI Research Sidekick** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360648?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Support Dashboards in Google Sheets** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360685?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Google Sheets for Financial Analysts** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360731?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **AI Boost Bites: Pro Courses with Gemini & Vids** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360770?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
@@ -58,6 +47,21 @@ artifacts: complete, index
 | 2026-12 | **Gemini Notebook: Prepare for Client Meetings** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Gemini Notebook: Query Regulations and Policies** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Hill Climb Generative and Agentic Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for HR 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Evaluate Agents with Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Explaining Payables Management Master Data** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xifas-mabeb-sopev-pikok-cemym) |
+| 2026-12 | **Explaining Payables Invoice Processing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvob-bymug-tylus-ryvil-racam) |
+| 2026-12 | **Explaining the Outgoing Payment Process** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xycav-besul-gufek-hisut-rosok) |
+| 2026-12 | **Explaining Payables Management Period-End Closing Activities** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvid-lepes-veviv-retet-tedik) |
+| 2026-12 | **Outlining Processes in Record to Report** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xumeg-nubav-bohaf-kyfip-nycyh) |
+| 2026-12 | **Outlining Processes in Payables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xahov-cubuf-karod-pihyb-vagin) |
+| 2026-12 | **Outlining Processes in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xomul-nupag-rycym-ricab-notis) |
+| 2026-12 | **Outlining Processes in Asset Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xagic-nekyh-dygop-bokal-sofes) |
+| 2026-12 | **Production Machine Learning Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456311?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Gemini for business: Automate Investment Deal Reviews** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456439?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Secure your Agents with Gemini Platform** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Dataflow: Templates, Deployment, and Job Updates** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
+| 2026-12 | **Dataflow: Streaming ML, Containers, and Observability** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-48.md](./linkedin-certifications-2026-12-part-48.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-50.md](./linkedin-certifications-2026-12-part-50.md)

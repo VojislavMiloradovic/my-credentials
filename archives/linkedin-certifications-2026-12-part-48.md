@@ -1,8 +1,8 @@
 ---
 archive_platform: LinkedIn Certifications
-chunk_part: 48 of 51
+chunk_part: 48 of 52
 date_range: 2026-12 to 2026-12
-total_entries: 50
+total_entries: 52
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,21 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **AI Boost Bootcamp: How to Use Gemini for HR 201** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Evaluate Agents with Gemini** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442149?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Explaining Payables Management Master Data** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xifas-mabeb-sopev-pikok-cemym) |
-| 2026-12 | **Explaining Payables Invoice Processing** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvob-bymug-tylus-ryvil-racam) |
-| 2026-12 | **Explaining the Outgoing Payment Process** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xycav-besul-gufek-hisut-rosok) |
-| 2026-12 | **Explaining Payables Management Period-End Closing Activities** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvid-lepes-veviv-retet-tedik) |
-| 2026-12 | **Outlining Processes in Record to Report** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xumeg-nubav-bohaf-kyfip-nycyh) |
-| 2026-12 | **Outlining Processes in Payables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xahov-cubuf-karod-pihyb-vagin) |
-| 2026-12 | **Outlining Processes in Receivables Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xomul-nupag-rycym-ricab-notis) |
-| 2026-12 | **Outlining Processes in Asset Accounting** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xagic-nekyh-dygop-bokal-sofes) |
-| 2026-12 | **Production Machine Learning Systems** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456311?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Gemini for business: Automate Investment Deal Reviews** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456439?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Secure your Agents with Gemini Platform** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Dataflow: Templates, Deployment, and Job Updates** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
-| 2026-12 | **Dataflow: Streaming ML, Containers, and Observability** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-12 | **Procurement Process Overview - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudyl-hateb-bovyg-saned-ritol) |
 | 2026-12 | **Creating a Full Project within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucyg-cocuv-cevoc-rinyv-kusyn) |
 | 2026-12 | **Creating Sourcing Events within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xukil-gerek-ryfal-tufob-malyv) |
@@ -65,6 +50,23 @@ artifacts: complete, index
 | 2026-12 | **Academy Accreditation - Azure Databricks Platform Architect** | Databricks | [Verify Record](https://credentials.databricks.com/efb13290-156d-447d-a7c9-5b78a368e2cf) |
 | 2026-12 | **Academy Accreditation - Databricks Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/b7032af2-9dad-4879-994c-ee6970d443a2) |
 | 2026-12 | **Academy Accreditation - Generative AI Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/e4c8f16f-8d12-4570-9830-1ac5ea98e2bf) |
+| 2026-12 | **Academy Accreditation - GCP Databricks Platform Architect** | Databricks | [Verify Record](https://credentials.databricks.com/c0fc511e-1d38-4327-a357-e21497899028) |
+| 2026-12 | **Introduction to Testing Tools in Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xubud-fitim-hyvuk-bituv-ricog) |
+| 2026-12 | **Common Configurations for Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xecom-ciril-hegil-supem-gusav) |
+| 2026-12 | **Configuring SAP Ariba Procurement Transaction Data Integration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xovym-nycis-kecyv-rekic-putoc) |
+| 2026-12 | **Implementing Classification in SAP S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudat-taleb-cudal-tynuc-socyc) |
+| 2026-12 | **Customizing and Configuring in SAP S/4HANA Classification** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-lufun-lemum-dolym-gonug) |
+| 2026-12 | **Working with Primary Configuration in Concur Expense, Professional Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xineh-ralur-pyceb-verat-balyg) |
+| 2026-12 | **Working with Secondary Configuration and Administrative Tools in Concur Expense, Professional Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucag-cyrip-kaloh-kamet-tibeh) |
+| 2026-12 | **Academy Accreditation - Lakehouse Architecture Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/c9510d06-c7e0-4fbb-8d13-70202b9314b1) |
+| 2026-12 | **Knowledge Badge - Data Modeling Strategies** | Databricks | [Verify Record](https://credentials.databricks.com/89edb169-ee40-49d4-b509-86870bc199fb) |
+| 2026-12 | **Knowledge Badge - Data Governance at Scale** | Databricks | [Verify Record](https://credentials.databricks.com/269cd9cb-7905-4713-82a3-473d78527c60) |
+| 2026-12 | **Knowledge Badge - Catalog Management and Data Organization** | Databricks | [Verify Record](https://credentials.databricks.com/7493efd0-ac75-4ac8-b14f-2ec79ded34bd) |
+| 2026-12 | **Knowledge Badge - Building RAG Agents with Agent Bricks** | Databricks | [Verify Record](https://credentials.databricks.com/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) |
+| 2026-12 | **Knowledge Badge - Building Agentic Applications on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/17ac2d09-d354-4716-86f9-dbdff176f2c2) |
+| 2026-12 | **Understanding SAP S/4HANA for Product Compliance** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xafuv-dokon-fuviv-dired-tusuf) |
+| 2026-12 | **Introducing Compliance Data Foundation and Product Marketability** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivup-ryked-danyg-pipam-colyh) |
+| 2026-12 | **Exploring Dangerous Goods in SAP S/4HANA for Product Compliance - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xemyf-dudit-mugum-pycul-pupil) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md)
