@@ -2,7 +2,7 @@
 archive_platform: microsoft-learn
 chunk_part: 8 of 101
 date_range: 2025-11-26 to 2025-11-28
-total_entries: 51
+total_entries: 50
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2025-11-part-08.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -38,7 +38,6 @@ artifacts: complete, index
 | **Enhance meeting productivity with Copilot in Microsoft Teams** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-meeting-productivity/) |
 | **Introduction to Microsoft Surface Pro 13-inch (Intel)** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/introduction-to-surface-pro-13-intel/) |
 | **Microsoft Security Copilot in Education** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/security-copilot-edu/) |
-| **Agent in a day - Online workshop** | Learningpaths | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) |
 | **Build a conversational agent in Copilot Studio - Online workshop** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/agents-copilot-studio-online-workshop/) |
 | **Build agents in Copilot Chat - Online workshop** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/agents-copilot-chat/) |
 | **Make your agent autonomous in Copilot Studio - Online workshop** | Modules | 2025-11-28 | [Verify](https://learn.microsoft.com/en-us/training/modules/autonomous-agents-online-workshop/) |
@@ -51,8 +50,8 @@ artifacts: complete, index
 | **Assemble learners and staff with Microsoft Teams meetings** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/assemble-learners-staff-microsoft-teams-meetings/) |
 | **Use tools in Copilot Studio - Online workshop** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-tools-online-workshop/) |
 | **Perform a Windows 11 device readiness assessment** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/windows-11-readiness-assessment/) |
-| **Explore the business value of generative AI solutions** | Learningpaths | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/explore-business-value-generative-ai-solutions/) |
 | **Build effective generative AI solutions in your organization** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-effective-generative-ai-solutions-organization/) |
+| **Explore the business value of generative AI solutions** | Learningpaths | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/explore-business-value-generative-ai-solutions/) |
 | **Explore prebuilt Microsoft 365 Copilot agents** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/) |
 | **Enhance your productivity with prebuilt Microsoft 365 Copilot agents** | Learningpaths | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/enhance-productivity-prebuilt-agents/) |
 | **Introduction to declarative agents for Microsoft 365 Copilot** | Modules | 2025-11-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-declarative-agent-intro/) |

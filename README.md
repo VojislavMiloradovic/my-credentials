@@ -14,13 +14,13 @@ Welcome to my portfolio! Here is my live learning history:
 
 **Public Profile:** [Verify Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)
 
-- **Total Experience Points (XP):** 6,433,325
+- **Total Experience Points (XP):** 6,457,425
 - **Current Learning Level:** Level 20
-- **Badges Earned (Profile):** 4,185
+- **Badges Earned (Profile):** 4,204
 - **Trophies Earned (Profile):** 942
 - **Completed Learning Paths (Active Tracker):** 541
-- **Completed Modules (Active Tracker):** 2,894
-- **Completed Individual Units:** 38,297
+- **Completed Modules (Active Tracker):** 2,907
+- **Completed Individual Units:** 38,462
 
 ### Verifiable Applied Skills & Credentials
 - **Enhance Agents With Autonomous Capabilities** (Credential ID: `A2805BBD40427267` | Earned: 2026-10-31T02:40:58+00:00 | Status: Active)
@@ -39,20 +39,20 @@ Welcome to my portfolio! Here is my live learning history:
 - **Create An Ai Agent** (Credential ID: `DC86763A7069ABBF` | Earned: 2026-03-14T11:52:24+00:00 | Status: Active)
 
 ### Recent Achievements & Completed Badges
-Showing latest 10 of 5,127 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2026-12-part-101.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
+Showing latest 10 of 5,146 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2026-12-part-101.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
-| **Introduction to Azure Catalyst** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/intro-azure-catalyst/) |
-| **Configure post-quantum ML-DSA templates in Active Directory Certificate Services** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-templates/) |
-| **Configure and validate ML-DSA Online Responder signing** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-online-responder/) |
-| **Explain the basics of quantum computing** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/explain-foundations-quantum-computing/) |
-| **Understand key management, encryption, and confidential computing** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-encryption-confidential-computing/) |
-| **Sovereignty risk & resilience framework** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-risk-resilience-framework/) |
-| **Open source & portability** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-open-source-portability/) |
-| **Explore Sovereign Landing Zone** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-sovereign-landing-zone/) |
-| **Explore Microsoft Sovereign Private Cloud** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-sovereign-private-cloud/) |
-| **AI sovereignty and emerging requirements** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/sovereignty-ai-emerging-requirements/) |
+| **Create AI-powered images with Cocreator in Paint on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-images-cocreator-paint/) |
+| **Explore creative workflows with Surface Laptop Ultra** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-laptop-ultra-creative/) |
+| **Explore Copilot Managed Runtime** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-copilot-managed-runtime/) |
+| **Design business processes for agentic workflows** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-business-processes-agentic-workflows/) |
+| **Supervise agentic execution** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/supervise-agentic-execution/) |
+| **Control Copilot costs, model choice, and governance** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/control-copilot-costs-model-choice-governance/) |
+| **Overview of hybrid cryptography** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/overview-hybrid-cryptography/) |
+| **Agent in a day - Online workshop** | Learningpaths | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) |
+| **Copilot Harness: Agent Builder - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-harness-agent-builder/) |
+| **Prove agentic workflow value** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/prove-agentic-workflow-value/) |
 <!-- MS_LEARN_END -->
 
 ## Google Skills Credentials

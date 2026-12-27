@@ -1,8 +1,8 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 101 of 101
-date_range: 2026-12-10 to 2026-12-14
-total_entries: 24
+date_range: 2026-12-10 to 2026-12-27
+total_entries: 44
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,26 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Create AI-powered images with Cocreator in Paint on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-images-cocreator-paint/) |
+| **Explore creative workflows with Surface Laptop Ultra** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-laptop-ultra-creative/) |
+| **Explore Copilot Managed Runtime** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-copilot-managed-runtime/) |
+| **Design business processes for agentic workflows** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-business-processes-agentic-workflows/) |
+| **Supervise agentic execution** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/supervise-agentic-execution/) |
+| **Control Copilot costs, model choice, and governance** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/control-copilot-costs-model-choice-governance/) |
+| **Overview of hybrid cryptography** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/overview-hybrid-cryptography/) |
+| **Agent in a day - Online workshop** | Learningpaths | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) |
+| **Copilot Harness: Agent Builder - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-harness-agent-builder/) |
+| **Prove agentic workflow value** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/prove-agentic-workflow-value/) |
+| **Work orchestration with GitHub Copilot** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-orchestration-github-copilot/) |
+| **Get started with Microsoft Foundry Toolkit** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-with-foundry-toolkit/) |
+| **Microsoft Copilot harness - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/component-model-harness/) |
+| **Workflows - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/workflows/) |
+| **Create and refine content with AI in Notepad on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/notepad-ai-features/) |
+| **Standard harness: Tools and variables - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/standard-harness-tools-variables/) |
+| **Standard harness: Component model - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/standard-harness-component-model/) |
+| **Defend against ARTEX-enabled attacks with Microsoft Perception** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/defend-artex-attacks-microsoft-perception/) |
+| **Copilot setup - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-setup/) |
+| **Understand visual content with AI-powered Narrator on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/narrator-visual-content/) |
 | **Introduction to Azure Catalyst** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/intro-azure-catalyst/) |
 | **Configure post-quantum ML-DSA templates in Active Directory Certificate Services** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-templates/) |
 | **Configure and validate ML-DSA Online Responder signing** | Modules | 2026-12-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-online-responder/) |
