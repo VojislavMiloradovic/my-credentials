@@ -142,15 +142,17 @@ Showing latest 10 of 1264 credentials. View full dataset via [Platform Archive I
 
 **Public Profile:** [Verify Credly Profile](https://www.credly.com/users/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 899
-**Total Verified Skills Mapped:** 3114
+**Total Portfolio Credentials:** 901
+**Total Verified Skills Mapped:** 3128
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 899 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
+Showing latest 10 of 901 credentials. View full dataset via [Platform Archive Index](./archives/credly-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-index.md)), latest slice [Latest Slice](./archives/credly-2026-12-part-17.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-17.md)), or [Monolithic File](./archives/credly-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-27 | [Networking Devices and Initial Configuration](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/public_url) | Cisco | Credly Verified Badge |
+| 2026-12-27 | [Knowledge Badge -  Data Ingestion with Lakeflow Connect](https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
@@ -159,8 +161,6 @@ Showing latest 10 of 899 credentials. View full dataset via [Platform Archive In
 | 2026-12-25 | [Knowledge Badge - Stream Processing and Analysis with Apache Spark™](https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c) | Databricks Academy | Credly External Badge |
 | 2026-12-24 | [Knowledge Badge - Building Agentic Applications on Databricks](https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2) | Databricks Academy | Credly External Badge |
 | 2026-12-23 | [Academy Accreditation - Lakehouse Architecture Fundamentals](https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1) | Databricks Academy | Credly External Badge |
-| 2026-12-23 | [Knowledge Badge - Building RAG Agents with Agent Bricks](https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831) | Databricks Academy | Credly External Badge |
-| 2026-12-23 | [Knowledge Badge - Catalog Management and Data Organization](https://www.credential.net/7493efd0-ac75-4ac8-b14f-2ec79ded34bd) | Databricks Academy | Credly External Badge |
 <!-- CREDLY_BADGES_END -->
 
 

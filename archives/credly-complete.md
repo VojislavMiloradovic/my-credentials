@@ -1,17 +1,19 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 899 records.
+This document represents a unified, verifiable list of all 901 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-27T03:52:01.876547+00:00 -->
+<!-- retrieved_at: 2026-12-27T18:31:54.993919+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-27 | [Networking Devices and Initial Configuration](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/public_url) | Cisco | Credly Verified Badge |
+| 2026-12-27 | [Knowledge Badge -  Data Ingestion with Lakeflow Connect](https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
