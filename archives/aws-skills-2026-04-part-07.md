@@ -1,0 +1,65 @@
+---
+archive_platform: AWS Skill Builder Credentials
+chunk_part: 7 of 32
+date_range: 2026-03-24 to 2026-04-14
+total_entries: 44
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-04-part-07.md
+layer: L2_published
+transform: 1:1_pass_through
+artifacts: complete, index
+---
+
+# AWS Skill Builder Credentials -- Part 07
+
+> **Navigation:** Prev: [aws-skills-2026-03-part-06.md](./aws-skills-2026-03-part-06.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-04-part-08.md](./aws-skills-2026-04-part-08.md) | [Complete Archive](./aws-skills-complete.md)
+
+| Date Earned | Credential Name | Issuer | Verification Type |
+| :---: | :--- | :--- | :---: |
+| 2026-04-14 | [AWS Panorama - Building Edge Computer Vision (CV) Applications](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-04-14)* |
+| 2026-04-13 | [SaaS Technical Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-12 | [AWS Graviton - Knowledge Badge Readiness Path](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-04-12)* |
+| 2026-04-12 | [AWS Graviton: Performance and Migration Best Practices](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-11 | [Getting Started with AWS RTB Fabric](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-11 | [Transform Live Video for Mobile Audiences with AWS Elemental Inference](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-10 | [AWS Graviton Processors Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-09 | [AWS for Media & Entertainment Post-Production Workflow Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-08 | [AWS Trainium Development Environment Setup](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-08 | [Introduction to Amazon VPC Lattice](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-07 | [Authentication and Authorization with AWS Identity and Access Management](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-07 | [AWS Elemental Link - Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-07 | [AWS Identity and Access Management - Architecture and Terminology](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-07 | [AWS Identity and Access Management - Basics](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-06 | [Amazon EC2 Auto Scaling Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-06 | [AWS Elemental Statmux](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-05 | [Amazon EKS Anywhere Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-05 | [Getting‍‍‌‌‍‌ Started‍‌ with‍‍ AWS‌‌‌‌ IoT‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‌‍‌‍‍‍‍‌‌‍‍‌‌‍‌‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‌‍‍‌‍‌‌‍‌‌‌‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‍‍‌‌‌‍‌‌‌‍‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‌‍‌‍‍‍‍‌‌‍‍‌‌‍‌‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‍‌‍‍‌‌‍‍‍‌‌‌‍‍‌‌‍‌‌‍‍‌‌‍‍‌‌‍‍‌‍‌‌‍‌‍‍‍‌‌‌‍‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‌‌‌‌‌‍‍‌‌‌‍‌‌‍‍‌‍‍‍‌‍‍‍‍‍‌‍‍‍‌‌‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‍‍‍‌‌‌‍‍‍‌‍‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‍‌‌‍‌‌‍‍‍‌‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‍‍‍‌‌‌‌‌‍‍‌‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-05 | [Introduction to AWS Neuron](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-04 | [AWS Elemental Live - Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-04 | [Getting Started with Cloud Acquisition](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-03 | [Building a Machine Learning Ready Organization](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-04-03)* |
+| 2026-04-03 | [AWS Foundations: How Amazon SageMaker Can Help](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-03 | [Understanding AWS Networking Gateways](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-02 | [Application Load Balancer Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-02 | [Gateway Load Balancer Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-02 | [Network Load Balancer (NLB) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-02 | [Video Streaming Concepts: AWS Media Services](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-04-01 | [AWS SimuLearn: Computing Solutions](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-03-30 | [AWS SimuLearn: Connecting VPCs](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-03-29 | [Amazon Transcribe Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-29 | [AWS Cloud Essentials for Business Leaders (Financial Services)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-29 | [From Punch Card to Cloud: A Brief History of Mainframe Modernization](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-27 | [Amazon Simple Storage Service (Amazon S3) Essentials - Beyond the Basics](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-27 | [AWS Transform for VMware Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-25 | [AWS AI Chips - Trainium and Inferentia Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-25 | [Getting Started with AWS Transform](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-25 | [Introduction to AWS Transform custom](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-25 | [Introduction to AWS Transform for full-stack Windows modernization](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-24 | [Amazon ECS Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-24 | [AWS Fargate Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-24 | [AWS SimuLearn: Build and Understand Code with Amazon Q](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-03-24 | [AWS Step Functions Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-24 | [Elastic Load Balancing (ELB) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+
+---
+> **Navigation:** Prev: [aws-skills-2026-03-part-06.md](./aws-skills-2026-03-part-06.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-04-part-08.md](./aws-skills-2026-04-part-08.md)
+

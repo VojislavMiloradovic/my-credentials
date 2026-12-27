@@ -1,0 +1,61 @@
+---
+archive_platform: AWS Skill Builder Credentials
+chunk_part: 5 of 32
+date_range: 2026-03-11 to 2026-03-15
+total_entries: 40
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-05.md
+layer: L2_published
+transform: 1:1_pass_through
+artifacts: complete, index
+---
+
+# AWS Skill Builder Credentials -- Part 05
+
+> **Navigation:** Prev: [aws-skills-2026-03-part-04.md](./aws-skills-2026-03-part-04.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-03-part-06.md](./aws-skills-2026-03-part-06.md) | [Complete Archive](./aws-skills-complete.md)
+
+| Date Earned | Credential Name | Issuer | Verification Type |
+| :---: | :--- | :--- | :---: |
+| 2026-03-15 | [Amazon Connect - Troubleshooting with Amazon CloudWatch](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Amazon Connect Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Amazon Connect: Creating and Managing Amazon Connect Instances](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Amazon Connect: Implementing Chat in Connect](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Amazon EKS Deployment Options](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Amazon RDS for Oracle Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [AWS CloudFormation Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [AWS Organizations Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [AWS Secrets Manager Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Build With Amazon DocumentDB (with MongoDB compatibility)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Fundamentals of Amazon Aurora](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Introduction to Amazon Connect and the Connect Control Panel (CCP)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-15 | [Spec-Driven Development with Kiro](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [Introduction to AWS Global Accelerator](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-03-14)* |
+| 2026-03-14 | [Introduction to AWS Service Catalog](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-03-14)* |
+| 2026-03-14 | [Succeeding in the Cloud- Rethinking your Levers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-03-14)* |
+| 2026-03-14 | [Amazon Application Recovery Controller Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [Amazon Connect Introduction](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [Amazon Elastic Kubernetes Service (EKS) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [AWS Control Tower Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [Installing AWS Outposts Servers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-14 | [Introduction to Amazon API Gateway](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-14 | [Introduction to Amazon CloudFront](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-14 | [Introduction to Amazon EC2](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-14 | [Introduction to AWS Key Management Service](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Introduction to Amazon DynamoDB](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Introduction to Amazon Simple Storage Service (S3)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Introduction to Amazon Virtual Private Cloud (VPC)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Introduction to AWS Identity and Access Management (IAM)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Introduction to AWS Lambda](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-13 | [Performing a Basic Audit of your AWS Environment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
+| 2026-03-12 | [AWS Cloud Development Kit (CDK) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-12 | [AWS Lambda Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Introduction to AWS Mainframe Modernization Replatform with NTT Data UniKix](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-03-11)* |
+| 2026-03-11 | [Amazon Connect Flows Lambda Integrations Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Amazon Connect Metrics & Analytics](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Amazon GuardDuty Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Amazon Lightsail Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [AWS CloudTrail Lake Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [AWS‍‌‍‍‌‌‌ Security‍‌‌‍ Incident‍‌‌‍ Response‌‌‍‌‍ -‍‍‌‌ User‌‌‍ Training‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‍‌‌‍‍‌‍‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‍‍‍‌‍‍‍‌‌‌‌‌‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‍‍‍‍‍‍‌‌‌‌‌‍‌‌‍‌‍‌‍‌‍‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‍‌‌‍‍‌‍‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‍‍‍‌‍‍‍‌‌‌‌‌‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‍‌‍‌‍‌‌‍‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‍‌‌‍‌‍‌‍‌‌‍‌‍‌‌‌‍‍‌‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‌‌‌‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‌‍‍‌‌‌‍‍‍‌‌‍‍‍‌‍‌‍‍‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‌‌‌‌‌‌‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‌‍‌‍‌‌‌‌‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+
+---
+> **Navigation:** Prev: [aws-skills-2026-03-part-04.md](./aws-skills-2026-03-part-04.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-03-part-06.md](./aws-skills-2026-03-part-06.md)
+

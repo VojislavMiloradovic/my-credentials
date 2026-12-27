@@ -1,22 +1,20 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 9 of 24
-date_range: 2026-07-14 to 2026-07-30
-total_entries: 55
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-07-part-09.md
+chunk_part: 11 of 32
+date_range: 2026-07-16 to 2026-07-30
+total_entries: 44
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-07-part-11.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
 ---
 
-# AWS Skill Builder Credentials -- Part 09
+# AWS Skill Builder Credentials -- Part 11
 
-> **Navigation:** Prev: [aws-skills-2026-07-part-08.md](./aws-skills-2026-07-part-08.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-08-part-10.md](./aws-skills-2026-08-part-10.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-07-part-10.md](./aws-skills-2026-07-part-10.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-08-part-12.md](./aws-skills-2026-08-part-12.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-07-30 | [AWS for SAP Cloud ERP Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-30 | [AWS Transit Gateway - Troubleshooting](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-30 | [Build an intelligent contract management solution with Amazon Quick Suite and Bedrock AgentCore](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-30 | [Introducing OpenTelemetry and PromQL support in Amazon CloudWatch](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-30 | [Kick off Nova customization experiments using Nova Forge SDK](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -52,25 +50,16 @@ artifacts: complete, index
 | 2026-07-20 | [Getting Started with Amazon Verified Permissions](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-20 | [Introduction to Amazon Connect Decisions](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-20 | [Using AWS Solutions: AWS Cloud Migration Factory](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-07-17 | [[RETIRING‍‍‌‍‌‌ -‌‌‌‌ 2027-01-07]‌‍‌‍‍‍‍‍ Instance‌‌‍‍ Isolation‍ with‌‍‌ Elastic‌‌‌ Network‍‍‍‍‌‍ Interfaces‌‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‌‌‍‍‌‍‍‌‌‍‍‍‍‌‌‍‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‌‌‍‍‌‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‍‌‌‌‍‌‍‍‌‍‍‍‍‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‍‍‌‍‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‌‌‍‍‌‍‍‌‌‍‍‍‍‌‌‍‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‌‌‍‍‌‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‌‍‍‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‍‌‌‌‍‍‌‌‌‌‍‍‍‌‍‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‍‍‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‌‍‍‌‍‍‍‍‍‍‍‌‌‌‍‌‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‌‍‌‍‌‌‌‌‌‌‌‍‍‍‌‌‌‍‍‌‌‍‍‌‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‌‍‍‍‌‌‍‍‌‌‌‌‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‍‌‌‍‌‌‍‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-17 | [AWS Batch Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-17 | [AWS Cloud Practitioner Power Hour - Overview and Cloud Concepts](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-17 | [AWS File Storage Services Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-17 | [Getting Started with AWS Auto Scaling](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-17 | [Instance Isolation with Elastic Network Interfaces](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-16 | [AgentCore Evaluation on Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-16 | [Amazon Aurora Service Primer](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-16 | [Amazon Keyspaces Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-07-16 | [Amazon Neptune Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [Amazon Redshift Service Primer](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [AWS CodeBuild Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [AWS End User Messaging SMS Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [Building AI Agent Harnesses with Strands Agents](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [Getting Started with Amazon MemoryDB for Redis](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-16 | [Integrating WhatsApp Business Messaging with AWS: Foundations for Developers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-14 | [A Day in the Life of an Everyday User with Amazon Quick](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-14 | [A day in the life of CxO with Amazon Quick](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-07-14 | [AI for Everyone: Your First Practical Steps](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-07-part-08.md](./aws-skills-2026-07-part-08.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-08-part-10.md](./aws-skills-2026-08-part-10.md)
+> **Navigation:** Prev: [aws-skills-2026-07-part-10.md](./aws-skills-2026-07-part-10.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-08-part-12.md](./aws-skills-2026-08-part-12.md)
 
