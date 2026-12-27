@@ -1,7 +1,7 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 2 of 32
-date_range: 2026-01-16 to 2026-02-09
+chunk_part: 2 of 33
+date_range: 2026-01-14 to 2026-02-06
 total_entries: 33
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-02-part-02.md
 layer: L2_published
@@ -15,9 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-02-09 | [AWS Transform MGN Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-02-08 | [Introduction to Amazon CloudWatch Logs Insights](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-02-07 | [Fundamentals of Generative AI](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-02-06 | [Introduction to Robotics on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-02-06)* |
 | 2026-02-05 | [Introduction to Decoupled Applications](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-02-04 | [Amazon Connect Instance Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -48,6 +45,9 @@ artifacts: complete, index
 | 2026-01-17 | [Introduction to the AWS Cloud Adoption Framework (CAF)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-01-17 | [The‍‍‍‍‍‍ Cloud‍‌ Architect‌‍‍ Role‍‍ in‍ the‌‍ AWS‍‍ Cloud‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‍‍‌‍‍‍‍‍‌‍‌‌‌‌‌‍‌‍‌‌‌‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‌‍‌‌‌‍‌‍‌‌‍‍‌‌‌‌‌‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‌‍‍‌‌‍‌‌‌‌‍‌‍‌‍‍‌‍‌‌‍‌‍‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‍‍‌‍‍‍‍‍‌‍‌‌‌‌‌‍‌‍‌‌‌‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‌‍‌‌‌‍‌‍‌‌‍‍‌‌‌‌‌‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‍‍‍‍‍‍‌‍‍‍‌‌‍‍‍‌‌‌‍‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‌‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‍‍‍‍‍‌‌‌‍‌‌‌‌‍‍‍‌‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‍‍‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‌‌‍‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‌‍‍‌‍‍‍‌‌‌‍‌‌‌‌‍‌‍‌‌‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‍‍‍‍‍‌‍‌‍‍‍‍‍‌‌‍‍‌‌‍‌‌‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‍‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-01-16 | [AWS SimuLearn: Cloud Computing Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-01-16 | [Introduction to Containers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-15 | [Planning a Generative AI Project](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-14 | [Exploring Artificial Intelligence Use Cases and Applications](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
 > **Navigation:** Prev: [aws-skills-2026-01-part-01.md](./aws-skills-2026-01-part-01.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-02-part-03.md](./aws-skills-2026-02-part-03.md)

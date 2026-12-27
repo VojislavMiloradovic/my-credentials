@@ -102,8 +102,8 @@ Showing latest 10 of 509 credentials. View full dataset via [Platform Archive In
 
 **Public Profile:** [Verify AWS Skill Builder Profile](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic)
 
-**Total Portfolio Credentials:** 1264
-**Total Verified Skills Mapped:** 1256
+**Total Portfolio Credentials:** 1278
+**Total Verified Skills Mapped:** 1270
 
 #### AWS Cloud Quest Summary
 
@@ -118,20 +118,20 @@ Showing latest 10 of 509 credentials. View full dataset via [Platform Archive In
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 1264 credentials. View full dataset via [Platform Archive Index](./archives/aws-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-index.md)), latest slice [Latest Slice](./archives/aws-skills-2026-12-part-32.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-32.md)), or [Monolithic File](./archives/aws-skills-complete.md).
+Showing latest 10 of 1278 credentials. View full dataset via [Platform Archive Index](./archives/aws-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-index.md)), latest slice [Latest Slice](./archives/aws-skills-2026-12-part-33.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-33.md)), or [Monolithic File](./archives/aws-skills-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-27 | [Amazon API Gateway – Simply Explained](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Amazon CloudWatch Database Insights](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Amazon Quick: Building a Unified Semantic Layer with Multi-Dataset Topics in Amazon Quick Sight](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [AWS for Media & Entertainment Content Production Workstation Design](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [AWS for Media & Entertainment Content Production Workstation Requirements](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [AWS Quick for Healthcare](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-12-27 | [Domain‌‌‌‍‍‌‍ 1‍‍‍‍‌ Review:‍‌‍‍‌ AWS‌‍‍‌‍ Certified‍‌‌ Developer‍‌ -‍‍‍‌ Associate‌‌ (DVA-C03‌‍‍‍‍‍ -‍‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‍‌‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‌‌‍‍‍‍‍‍‌‌‌‌‍‌‌‍‍‌‍‍‌‍‍‌‍‍‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‍‌‌‍‌‌‍‍‌‌‌‍‍‍‌‌‍‌‍‍‍‍‍‌‌‍‌‍‍‌‍‍‌‍ English)‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‍‌‍‌‍‌‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‌‌‍‍‍‍‍‍‌‌‌‌‍‌‌‍‍‌‍‍‌‍‍‌‍‍‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‌‌‌‍‌‍‌‌‌‌‍‌‍‍‍‌‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‍‍‍‍‌‌‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‍‍‍‍‌‍‍‌‍‌‌‍‍‍‌‍‌‌‍‌‌‌‌‍‍‍‍‍‌‍‌‍‍‍‌‌‌‍‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‌‍‌‍‌‍‌‌‌‍‍‌‍‍‌‍‍‌‍‌‍‍‌‍‌‍‍‌‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‌‍‍‍‍‌‌‌‌‍‌‌‍‍‌‌‌‌‌‌‌‌‌‍‍‌‍‌‌‍‌‍‌‌‍‍‍‍‌‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-12-27 | [Getting Started with Database Cluster Groups for Aurora](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-12-27 | [Getting Started with Kiro Memory](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-12-27 | [Getting‌‌‍‌‌‍ Started‌‍ with‌ AWS‌‍‌‍‌‌ Deadline‍‌‍‌ Cloud‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‌‍‌‍‍‌‌‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‍‌‍‍‌‍‌‍‌‍‌‍‌‌‌‍‍‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‌‌‌‍‌‍‌‍‍‌‌‌‍‍‍‌‌‍‌‌‍‌‌‍‌‌‍‍‍‍‍‍‌‍‌‌‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‌‍‌‍‍‌‌‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‍‍‍‌‍‌‍‍‌‍‌‍‌‍‌‍‌‌‌‍‍‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‍‍‍‌‌‍‌‍‌‍‌‌‍‍‌‍‍‌‌‍‍‍‍‍‌‍‌‌‍‌‌‌‌‌‍‍‌‍‌‍‍‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‍‌‍‍‍‌‌‍‌‌‍‍‍‍‍‍‌‌‌‌‌‍‌‌‌‍‍‌‌‌‍‌‍‌‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‍‌‍‍‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‌‌‌‍‍‌‌‌‍‍‍‌‌‌‌‍‍‍‌‍‌‌‍‌‍‌‌‌‌‍‍‍‍‍‌‌‍‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-12-27 | [Getting‌‍‌‍‍ Started‌ with‌‍‌ AWS‌‌‍‌‍ Lambda‌‍‍‌ Customer-Managed‍‍‍‍ Runtimes‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‍‌‌‍‍‌‌‍‍‌‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‌‍‌‍‌‌‌‌‌‌‌‍‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‌‍‍‍‌‍‌‍‍‌‌‌‌‍‍‍‌‌‌‌‍‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‍‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‌‍‍‌‌‍‍‌‌‍‍‌‌‌‍‌‌‌‌‍‌‍‌‌‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‌‍‌‍‌‌‌‌‌‌‌‍‍‍‍‌‍‍‌‌‍‌‌‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‌‍‍‌‍‌‍‌‍‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‍‌‍‍‍‌‌‌‌‌‍‍‍‍‍‌‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‌‍‍‌‌‍‍‍‌‍‍‍‌‍‌‍‍‌‌‍‍‍‍‌‍‌‍‍‍‌‌‍‌‌‌‌‍‌‍‍‌‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‌‌‌‍‍‌‍‌‌‍‍‌‍‍‍‌‍‍‍‍‌‌‍‌‌‍‌‌‍‌‌‌‌‍‌‍‍‌‌‍‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‍‌‍‍‍‍‌‍‍‍‌‌‌‌‍‍‌‌‌‌‌‍‌‍‍‍‍‍‍‍‍‍‍‍‍‌‌‍‌‍‌‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-12-27 | [Getting‍‌‍‍‌‌ Started‍‌ with‌ Elastic‌‌‌‌ Load‌‌‍‌ Balancing‌‍ for‍ Envoy‍‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‌‍‍‌‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‌‍‌‍‍‍‌‍‍‍‍‍‌‍‌‍‍‌‍‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‌‍‍‍‌‍‍‌‍‍‌‍‌‍‌‍‍‍‌‌‍‍‍‌‌‌‍‍‍‌‌‌‌‌‌‍‍‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‌‍‍‌‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‌‍‍‌‌‌‍‌‍‌‍‍‍‌‍‍‍‍‍‌‍‌‍‍‌‍‌‍‌‌‌‌‍‌‌‍‌‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‍‍‍‌‌‌‍‍‌‌‌‍‍‌‍‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‌‍‌‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‍‍‍‍‍‍‍‌‌‌‌‍‌‌‌‌‌‍‌‍‌‍‍‍‌‍‌‌‍‍‌‍‌‌‍‍‌‍‍‌‌‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‍‌‌‌‍‌‍‍‍‍‌‌‍‍‍‌‌‌‌‌‍‍‍‍‍‍‍‌‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‌‌‌‌‌‍‌‍‌‌‍‌‍‍‍‌‌‌‌‌‍‍‍‌‍‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [AWS‌‍‍‍‌‍‌ DevOps‍‌‍‍ Agent‌‌‌‍ –‍‍‌‍ Simply‍‍‍‌‌ Explained‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‍‍‍‍‍‌‍‍‌‍‌‌‌‍‌‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‍‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‍‌‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‌‌‌‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‍‍‍‍‍‌‍‍‌‍‌‌‌‍‌‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‍‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‍‍‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‌‍‌‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‍‍‍‌‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‌‌‍‍‌‌‍‍‍‍‍‌‍‌‌‍‌‌‍‍‌‌‍‍‌‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‍‍‍‌‍‌‍‍‍‌‌‌‌‍‍‌‌‍‌‌‌‍‌‍‌‍‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Deploying Microservices to Amazon EKS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Domain 1 Review: AWS Certified DevOps Engineer - Professional (DOP-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
+| 2026-12-27 | [Domain 3 Review: AWS Certified DevOps Engineer - Professional (DOP-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
 <!-- AWS_SKILLS_END -->
 
 

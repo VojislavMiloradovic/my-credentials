@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 5 of 32
-date_range: 2026-03-11 to 2026-03-15
-total_entries: 40
+chunk_part: 5 of 33
+date_range: 2026-03-10 to 2026-03-15
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-05.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -55,6 +55,9 @@ artifacts: complete, index
 | 2026-03-11 | [Amazon Lightsail Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-03-11 | [AWS CloudTrail Lake Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-03-11 | [AWS‍‌‍‍‌‌‌ Security‍‌‌‍ Incident‍‌‌‍ Response‌‌‍‌‍ -‍‍‌‌ User‌‌‍ Training‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‍‌‌‍‍‌‍‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‍‍‍‌‍‍‍‌‌‌‌‌‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‍‍‍‍‍‍‌‌‌‌‌‍‌‌‍‌‍‌‍‌‍‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‍‌‌‍‍‍‌‌‌‌‍‍‍‌‌‍‍‌‍‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‍‍‍‌‍‍‍‌‌‌‌‌‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‍‌‍‌‍‌‌‍‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‍‌‌‍‌‍‌‍‌‌‍‌‍‌‌‌‍‍‌‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‌‌‌‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‌‍‍‌‌‌‍‍‍‌‌‍‍‍‌‍‌‍‍‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‌‌‌‌‌‌‌‍‌‌‍‍‌‍‌‌‌‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‌‍‌‍‌‌‌‌‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Media Glossary](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-11 | [Migrating VMware Workloads to AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-03-10 | [Using Amazon Q to Enhance Applications and Developer Productivity](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-03-10)* |
 
 ---
 > **Navigation:** Prev: [aws-skills-2026-03-part-04.md](./aws-skills-2026-03-part-04.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-03-part-06.md](./aws-skills-2026-03-part-06.md)

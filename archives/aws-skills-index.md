@@ -7,7 +7,7 @@
 <!-- artifacts: complete, index -->
 
 
-<!-- retrieved_at: 2026-12-27T00:25:23.719514+00:00 -->
+<!-- retrieved_at: 2026-12-27T20:11:05.645403+00:00 -->
 
 
 
@@ -15,21 +15,22 @@ This directory provides chunked, AI-readable historical records for AWS Skill Bu
 
 ## Archive Overview
 
-- **Total Records Archived:** 1264
-- **Monolithic File Size:** ~284.67 KB (92,272 tokens)
-- **Total Chunk Parts:** 32 chunk(s)
+- **Total Records Archived:** 1278
+- **Monolithic File Size:** ~290.99 KB (94,894 tokens)
+- **Total Chunk Parts:** 33 chunk(s)
 
 ### Monolithic Archive (Complete)
 
 | File Name | Size (KB) | Tokens | Recommended For | Direct Raw URL |
 | :--- | :---: | :---: | :--- | :--- |
-| [`aws-skills-complete.md`](./aws-skills-complete.md) | 284.67 KB | 92,272 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-complete.md) |
+| [`aws-skills-complete.md`](./aws-skills-complete.md) | 290.99 KB | 94,894 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-complete.md) |
 
 ### Chunked Archive Parts (~10 KB Slices)
 
 | Part | File Name | Date Range | Entries | Size (KB) | Tokens | Direct Raw URL |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| Part 32 | [`aws-skills-2026-12-part-32.md`](./aws-skills-2026-12-part-32.md) | `2026-12-27 to 2026-12-27` | 8 | 5.88 KB | 2,532 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-32.md) |
+| Part 33 | [`aws-skills-2026-12-part-33.md`](./aws-skills-2026-12-part-33.md) | `2026-12-27 to 2026-12-27` | 7 | 3.8 KB | 1,513 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-33.md) |
+| Part 32 | [`aws-skills-2026-12-part-32.md`](./aws-skills-2026-12-part-32.md) | `2026-12-27 to 2026-12-27` | 13 | 8.92 KB | 3,856 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-32.md) |
 | Part 31 | [`aws-skills-2026-12-part-31.md`](./aws-skills-2026-12-part-31.md) | `2026-12-27 to 2026-12-27` | 8 | 9.67 KB | 4,464 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-31.md) |
 | Part 30 | [`aws-skills-2026-12-part-30.md`](./aws-skills-2026-12-part-30.md) | `2026-11-15 to 2026-12-27` | 41 | 8.96 KB | 2,433 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-30.md) |
 | Part 29 | [`aws-skills-2026-11-part-29.md`](./aws-skills-2026-11-part-29.md) | `2026-11-05 to 2026-11-15` | 50 | 10.18 KB | 2,776 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-11-part-29.md) |
@@ -39,7 +40,7 @@ This directory provides chunked, AI-readable historical records for AWS Skill Bu
 | Part 25 | [`aws-skills-2026-10-part-25.md`](./aws-skills-2026-10-part-25.md) | `2026-10-10 to 2026-10-14` | 35 | 9.09 KB | 2,980 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-25.md) |
 | Part 24 | [`aws-skills-2026-10-part-24.md`](./aws-skills-2026-10-part-24.md) | `2026-10-05 to 2026-10-10` | 40 | 10.06 KB | 3,203 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-24.md) |
 | Part 23 | [`aws-skills-2026-10-part-23.md`](./aws-skills-2026-10-part-23.md) | `2026-09-30 to 2026-10-05` | 42 | 10.11 KB | 3,218 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-23.md) |
-| Part 22 | [`aws-skills-2026-09-part-22.md`](./aws-skills-2026-09-part-22.md) | `2026-09-25 to 2026-09-30` | 41 | 10.16 KB | 3,267 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-22.md) |
+| Part 22 | [`aws-skills-2026-09-part-22.md`](./aws-skills-2026-09-part-22.md) | `2026-09-25 to 2026-09-30` | 41 | 10.19 KB | 3,269 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-22.md) |
 | Part 21 | [`aws-skills-2026-09-part-21.md`](./aws-skills-2026-09-part-21.md) | `2026-09-13 to 2026-09-25` | 55 | 10.06 KB | 2,820 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-21.md) |
 | Part 20 | [`aws-skills-2026-09-part-20.md`](./aws-skills-2026-09-part-20.md) | `2026-09-06 to 2026-09-13` | 52 | 10.08 KB | 2,768 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-20.md) |
 | Part 19 | [`aws-skills-2026-09-part-19.md`](./aws-skills-2026-09-part-19.md) | `2026-08-29 to 2026-09-06` | 52 | 10.05 KB | 2,758 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-19.md) |
@@ -56,11 +57,11 @@ This directory provides chunked, AI-readable historical records for AWS Skill Bu
 | Part 08 | [`aws-skills-2026-04-part-08.md`](./aws-skills-2026-04-part-08.md) | `2026-04-15 to 2026-04-30` | 44 | 10.15 KB | 3,291 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-04-part-08.md) |
 | Part 07 | [`aws-skills-2026-04-part-07.md`](./aws-skills-2026-04-part-07.md) | `2026-03-24 to 2026-04-14` | 44 | 10.1 KB | 3,289 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-04-part-07.md) |
 | Part 06 | [`aws-skills-2026-03-part-06.md`](./aws-skills-2026-03-part-06.md) | `2026-03-15 to 2026-03-23` | 43 | 10.18 KB | 3,309 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-06.md) |
-| Part 05 | [`aws-skills-2026-03-part-05.md`](./aws-skills-2026-03-part-05.md) | `2026-03-11 to 2026-03-15` | 40 | 9.49 KB | 3,122 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-05.md) |
-| Part 04 | [`aws-skills-2026-03-part-04.md`](./aws-skills-2026-03-part-04.md) | `2026-02-27 to 2026-03-11` | 44 | 10.12 KB | 3,331 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-04.md) |
-| Part 03 | [`aws-skills-2026-02-part-03.md`](./aws-skills-2026-02-part-03.md) | `2026-02-09 to 2026-02-27` | 55 | 10.09 KB | 2,860 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-02-part-03.md) |
-| Part 02 | [`aws-skills-2026-02-part-02.md`](./aws-skills-2026-02-part-02.md) | `2026-01-16 to 2026-02-09` | 33 | 10.12 KB | 3,745 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-02-part-02.md) |
-| Part 01 | [`aws-skills-2026-01-part-01.md`](./aws-skills-2026-01-part-01.md) | `null to 2026-01-16` | 33 | 10.06 KB | 3,606 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-01-part-01.md) |
+| Part 05 | [`aws-skills-2026-03-part-05.md`](./aws-skills-2026-03-part-05.md) | `2026-03-10 to 2026-03-15` | 43 | 10.04 KB | 3,281 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-05.md) |
+| Part 04 | [`aws-skills-2026-03-part-04.md`](./aws-skills-2026-03-part-04.md) | `2026-02-27 to 2026-03-10` | 44 | 10.04 KB | 3,299 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-03-part-04.md) |
+| Part 03 | [`aws-skills-2026-02-part-03.md`](./aws-skills-2026-02-part-03.md) | `2026-02-07 to 2026-02-27` | 55 | 10.09 KB | 2,863 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-02-part-03.md) |
+| Part 02 | [`aws-skills-2026-02-part-02.md`](./aws-skills-2026-02-part-02.md) | `2026-01-14 to 2026-02-06` | 33 | 10.13 KB | 3,743 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-02-part-02.md) |
+| Part 01 | [`aws-skills-2026-01-part-01.md`](./aws-skills-2026-01-part-01.md) | `null to 2026-01-13` | 32 | 9.93 KB | 3,566 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-01-part-01.md) |
 
 
 [[UP] Back to Main README](../README.md)
