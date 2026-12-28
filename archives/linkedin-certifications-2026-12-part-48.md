@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 48 of 52
 date_range: 2026-12 to 2026-12
-total_entries: 52
+total_entries: 53
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,23 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Procurement Process Overview - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudyl-hateb-bovyg-saned-ritol) |
-| 2026-12 | **Creating a Full Project within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucyg-cocuv-cevoc-rinyv-kusyn) |
-| 2026-12 | **Creating Sourcing Events within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xukil-gerek-ryfal-tufob-malyv) |
-| 2026-12 | **Working with Pricing Tactics and Response Options within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xobis-gylac-bifim-takyk-vuryk) |
-| 2026-12 | **Project Monitoring and Event Administration within SAP Ariba Guided Sourcing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelit-guseg-nebin-penic-mohel) |
-| 2026-12 | **Knowledge Badge - Get Started with AI Agents on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/40b2e09f-af87-41d6-bfe3-4d675b87ed73) |
-| 2026-12 | **Knowledge Badge - Get Started with Data Governance on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/9a0e7d26-37a2-4638-9a59-ab2060b293eb) |
-| 2026-12 | **Knowledge Badge - Get Started with Databricks Apps** | Databricks | [Verify Record](https://credentials.databricks.com/dfdd3984-6f37-4375-b99f-948dd7d451cd) |
-| 2026-12 | **Knowledge Badge -  Get Started with Databricks for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) |
-| 2026-12 | **Knowledge Badge - Get Started with Databricks for Data Warehousing** | Databricks | [Verify Record](https://credentials.databricks.com/e6e18123-d312-451f-b627-93920ec14921) |
-| 2026-12 | **Knowledge Badge -   Get Started with Databricks for Generative AI** | Databricks | [Verify Record](https://credentials.databricks.com/b7950c00-b888-4e85-8216-736cc75c8d38) |
-| 2026-12 | **Knowledge Badge - Get Started with Databricks for Machine Learning** | Databricks | [Verify Record](https://credentials.databricks.com/b09dd6bb-0133-42d2-9428-128ecb3daba8) |
-| 2026-12 | **Knowledge Badge - Get Started with Databricks: End to End** | Databricks | [Verify Record](https://credentials.databricks.com/8e9c1e48-91d6-4b54-9b00-b8aecd06d759) |
-| 2026-12 | **Knowledge Badge - Get Started with Lakebase** | Databricks | [Verify Record](https://credentials.databricks.com/f55df850-8026-4638-a5f0-b4d2c18b7461) |
-| 2026-12 | **Knowledge Badge -  Get Started with SQL Analytics and BI on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) |
-| 2026-12 | **Implementing SAP S/4HANA Cloud Public Edition, Sales Configuration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhud-kagum-bacaf-cahyl-sekit) |
-| 2026-12 | **Introduction to SAP Integration Suite, managed gateway for spend management and SAP Business Network** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xosos-vutin-bofar-mopur-hamin) |
 | 2026-12 | **Configuring Global Settings for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepos-colol-dakon-tilan-godub) |
 | 2026-12 | **Deep-dive into SAP Integration Suite Managed Gateway for Spend Management and SAP Business Network - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xofed-bocyb-pigic-fyton-kufyv) |
 | 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course  Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
@@ -67,6 +50,24 @@ artifacts: complete, index
 | 2026-12 | **Understanding SAP S/4HANA for Product Compliance** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xafuv-dokon-fuviv-dired-tusuf) |
 | 2026-12 | **Introducing Compliance Data Foundation and Product Marketability** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivup-ryked-danyg-pipam-colyh) |
 | 2026-12 | **Exploring Dangerous Goods in SAP S/4HANA for Product Compliance - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xemyf-dudit-mugum-pycul-pupil) |
+| 2026-12 | **Managing Safety Data Sheets in SAP S/4HANA for Product Compliance** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavap-migem-kenar-dyper-kamaf) |
+| 2026-12 | **SAP Sustainability Data Exchange for Buyers and Sellers** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xevyn-rynec-vedep-cafun-bucod) |
+| 2026-12 | **Implementing SAP Sustainability Data Exchange** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xydun-fecag-dakov-pybeg-limot) |
+| 2026-12 | **Knowledge Badge - Agent Evaluation on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) |
+| 2026-12 | **Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) |
+| 2026-12 | **Knowledge Badge - Introduction to Python for Data Science and Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/21eb3e86-cb7f-463e-a583-ee75cebf68f0) |
+| 2026-12 | **Knowledge Badge - Introduction to Apache Spark** | Databricks | [Verify Record](https://credentials.databricks.com/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) |
+| 2026-12 | **Knowledge Badge -  Developing Applications with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) |
+| 2026-12 | **Knowledge Badge - Stream Processing and Analysis with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/4066248f-e98a-4fd7-922d-d60131d3783c) |
+| 2026-12 | **Knowledge Badge - AI/BI for Data Analysts** | Databricks | [Verify Record](https://credentials.databricks.com/73239568-bf08-47c2-b1b9-e79153e4569c) |
+| 2026-12 | **Discovering SAP Ariba Supplier Management - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitel-tunib-bisur-cemab-rocek) |
+| 2026-12 | **Getting Started with SAP Ariba Supplier Risk - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xekuk-bitav-lenam-nipyv-firyr) |
+| 2026-12 | **Monitoring Supplier Risk** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xonek-nycar-vinub-fagom-rekih) |
+| 2026-12 | **SAP Ariba Creating Reports - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xugog-banor-foves-gotap-ladic) |
+| 2026-12 | **Running SAP Ariba Supplier Risk Reports** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuvoh-kogyl-lodyv-rakih-luryt) |
+| 2026-12 | **Configuring a New Strategic Sourcing Realm - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohec-hirop-nonup-codel-pohah) |
+| 2026-12 | **Designing SAP Analytics Cloud Extended Stories - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelif-nycof-botag-maban-hicet) |
+| 2026-12 | **Optimizing Performance in SAP Analytics Cloud Story Design - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitip-galob-sysup-vorak-lavek) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md)

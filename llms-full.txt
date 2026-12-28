@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2026-12-28 23:19 UTC
+> **Last Generated:** 2026-12-28 23:31 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -183,7 +183,7 @@ Showing latest 10 of 907 credentials. View full dataset via [Platform Archive In
 
 | Metric | Count |
 | :--- | :--- |
-| **Total External Certifications Verified** | 2,392 |
+| **Total External Certifications Verified** | 2,409 |
 
 #### Recent Certifications
 
@@ -4908,13 +4908,13 @@ This document represents a unified, verifiable list of all 509 records.
 
 # Complete LinkedIn Certifications Archive
 
-This document represents a unified, verifiable list of all 2392 records.
+This document represents a unified, verifiable list of all 2409 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-26T23:26:16.407937+00:00 -->
+<!-- retrieved_at: 2026-12-28T23:31:06.335894+00:00 -->
 
 ## Verified Records Archive
 
@@ -5134,6 +5134,23 @@ This document represents a unified, verifiable list of all 2392 records.
 | 2026-12 | **Optimizing Performance in SAP Analytics Cloud Story Design - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitip-galob-sysup-vorak-lavek) |
 | 2026-12 | **Creating R Visualizations in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudip-bylad-sugon-rygah-cegah) |
 | 2026-12 | **Creating and Working with Custom Widgets in SAP Analytics Cloud Stories** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xotuv-tuhuv-hobib-lalat-vulet) |
+| 2026-12 | **Networking Devices and Initial Configuration** | Cisco | [Verify Record](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile) |
+| 2026-12 | **Knowledge Badge -  Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
+| 2026-12 | **SAP S/4HANA EHS - Environment Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev) |
+| 2026-12 | **SAP Ariba Supplier Management: Configuration and Administration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg) |
+| 2026-12 | **Getting Started with Basic Configuration in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg) |
+| 2026-12 | **Setting Up the Core Configuration for Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetot-ninuh-higyr-herog-nyrik) |
+| 2026-12 | **Working with Payment Manager and Processing Invoices in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xirah-gesit-lefuc-nukyr-medid) |
+| 2026-12 | **Setting Up Optional Configurations in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xibyv-hubif-cotik-tutal-magyt) |
+| 2026-12 | **Working with Payment Manager for Check Payments in SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamuv-nemam-luhav-gumyt-decaf) |
+| 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh) |
+| 2026-12 | **Working with Payment Manager for Virtual Card Payments SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik) |
+| 2026-12 | **Knowledge Badge - Deploy Workloads with Lakeflow Jobs** | Databricks | [Verify Record](https://credentials.databricks.com/dade23f3-1e43-4de1-b05f-11f4438d7253) |
+| 2026-12 | **Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
+| 2026-12 | **Knowledge Badge - DevOps Essentials for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/3cb4ab95-d514-4433-8110-f68c9d8b3425) |
+| 2026-12 | **Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/5f0fd87c-8f49-4929-a933-6340090b3d5b) |
+| 2026-12 | **Knowledge Badge -  Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
+| 2026-12 | **Knowledge Badge - Databricks Performance Optimization** | Databricks | [Verify Record](https://credentials.databricks.com/c7d838cd-f910-434f-8d4e-b38207782b34) |
 | 2026-11 | **Understand Your Google Cloud Costs** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29320786?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-11 | **SQL and Relational Databases 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/b6c4f284b1e44b3e908099e266a202e3) |
 | 2026-11 | **Data Science Foundations - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/linked_in_profile) |
