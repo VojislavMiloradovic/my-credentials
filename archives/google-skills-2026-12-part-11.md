@@ -28,7 +28,7 @@ artifacts: complete, index
 | 2026-12-18 | [Gemini Notebook: Analyze and Compare Financial Reports](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Skills in Gemini: Draft Investor Relations Themes](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Use Machine Learning APIs on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441767) | Google Cloud | Google Skill Badge |
-| 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
+| 2026-12-17 | [Manage and Audit Agent Access in Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Accelerate Prospect Research with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859) | Google Cloud | Google Skill Badge |

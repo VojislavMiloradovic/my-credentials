@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 509 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-28T03:41:12.830802+00:00 -->
+<!-- retrieved_at: 2026-12-29T05:07:12.906348+00:00 -->
 
 ## Verified Records Archive
 
@@ -25,7 +25,7 @@ This document represents a unified, verifiable list of all 509 records.
 | 2026-12-18 | [Gemini Notebook: Analyze and Compare Financial Reports](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442017) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Skills in Gemini: Draft Investor Relations Themes](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441998) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Use Machine Learning APIs on Google Cloud](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30441767) | Google Cloud | Google Skill Badge |
-| 2026-12-17 | [Manage and Audit Agent Access in Gemini Enterprise](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
+| 2026-12-17 | [Manage and Audit Agent Access in Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30417053) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Sales Dashboards with Sheets](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360937) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Support Inbox Triage in Workspace Studio](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360898) | Google Cloud | Google Skill Badge |
 | 2026-12-15 | [AI Boost Bites: Accelerate Prospect Research with Gemini](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30360859) | Google Cloud | Google Skill Badge |
@@ -144,7 +144,7 @@ This document represents a unified, verifiable list of all 509 records.
 | 2026-08-27 | [Arcade Re-Trail: Vaults & Vectors](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27327295) | Google Cloud | Google Skill Badge |
 | 2026-08-27 | [Implement Cloud Storage and Data Protection Solutions](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27325786) | Google Cloud | Google Skill Badge |
 | 2026-08-27 | [Build LookML Objects in Looker](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27324095) | Google Cloud | Google Skill Badge |
-| 2026-08-27 | [Generative AI Explorer - Agent Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27296691) | Google Cloud | Google Skill Badge |
+| 2026-08-27 | [Build Generative AI Solutions in Gemini Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27296691) | Google Cloud | Google Skill Badge |
 | 2026-08-26 | [Build a Certification Study Guide: ADP Exam Prep](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27286575) | Google Cloud | Google Skill Badge |
 | 2026-08-26 | [Secure Enterprise AI Agents](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27286386) | Google Cloud | Google Skill Badge |
 | 2026-08-26 | [Google DeepMind : 08 Capstone: Develop Your Model for Real-World Impact](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/27286333) | Google Cloud | Google Skill Badge |
