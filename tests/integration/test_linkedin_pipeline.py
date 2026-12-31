@@ -15,6 +15,9 @@ from update_linkedin import (
     MARKER_END,
     MARKER_START,
     LinkedInCertModel,
+    LinkedInCertPipeline,
+    PipelineDataLossAnomaly,
+    detect_day31_month_overflow,
     execute_data_loss_guard,
     locate_certifications_csv,
     main,
@@ -131,6 +134,54 @@ class TestLinkedInLossGuard:
 
         with patch("update_linkedin.ARCHIVE_MONOLITH", str(monolith)):
             execute_data_loss_guard(certs)
+
+
+class TestLinkedInDay31OverflowGuard:
+    """Tests for LinkedIn day-31 CSV export date-overflow detection."""
+
+    def test_detects_missing_short_months_on_large_export(self):
+        long_months = ("01", "03", "05", "07", "08", "10", "12")
+        records = [
+            {"issued": f"2026-{long_months[i % len(long_months)]}"} for i in range(100)
+        ]
+        assert detect_day31_month_overflow(records) is True
+
+    def test_allows_large_export_with_short_month_present(self):
+        long_months = ("01", "03", "05", "07", "08", "10", "12")
+        records = [
+            {"issued": f"2026-{long_months[i % len(long_months)]}"} for i in range(99)
+        ]
+        records.append({"issued": "2026-04"})
+        assert detect_day31_month_overflow(records) is False
+
+    def test_ignores_small_exports_below_threshold(self):
+        records = [{"issued": "2026-01"}, {"issued": "2026-12"}]
+        assert detect_day31_month_overflow(records) is False
+
+    def test_fetch_data_fails_fast_on_day31_overflow(self, temp_dir):
+        csv_file = temp_dir / "Certifications.csv"
+        long_months = ("01", "03", "05", "07", "08", "10", "12")
+        overflow_certs = [
+            {
+                "name": f"Cert {i}",
+                "authority": "Test",
+                "issued": f"2026-{long_months[i % len(long_months)]}",
+            }
+            for i in range(100)
+        ]
+        csv_file.write_text("placeholder", encoding="utf-8")
+
+        with (
+            patch(
+                "update_linkedin.locate_certifications_csv", return_value=str(csv_file)
+            ),
+            patch(
+                "update_linkedin.parse_certifications_csv",
+                return_value=overflow_certs,
+            ),
+            pytest.raises(PipelineDataLossAnomaly, match="day-31"),
+        ):
+            LinkedInCertPipeline().fetch_data()
 
 
 class TestLinkedInPipelineIntegration:
