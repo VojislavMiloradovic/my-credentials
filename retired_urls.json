@@ -1190,6 +1190,13 @@
       "reason": "Auto-retired: removed from source data on 2026-12-27",
       "retired_at": "2026-12-27",
       "title": "fd9b05ed3091db66"
+    },
+    {
+      "id": "c8a2421ef959a4db",
+      "match_type": "id",
+      "reason": "Auto-retired: removed from source data on 2026-12-31",
+      "retired_at": "2026-12-31",
+      "title": "c8a2421ef959a4db"
     }
   ],
   "credly": [

@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 31 of 33
-date_range: 2026-12-27 to 2026-12-27
-total_entries: 8
+chunk_part: 31 of 34
+date_range: 2026-11-26 to 2026-12-27
+total_entries: 10
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-31.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # AWS Skill Builder Credentials -- Part 31
 
-> **Navigation:** Prev: [aws-skills-2026-12-part-30.md](./aws-skills-2026-12-part-30.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-30.md](./aws-skills-2026-11-part-30.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
@@ -23,7 +23,9 @@ artifacts: complete, index
 | 2026-12-27 | [Introduction to Shared Kiro Crew](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Introduction‌‍‍‍‍‍‌ to‌ Automatic‌‌‌‍ Cataloging‌‌‌‍‍ of‍‌ Amazon‍‍‌‌ SageMaker‌‍‌‍ AI‌‌‌‌ Assets‍‍‍‍ in‍‌ AWS‌‌‌‍‌‌ Glue‍‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‌‌‍‍‌‍‌‍‌‌‍‍‍‍‍‌‌‌‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‌‍‍‌‌‍‍‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‌‍‌‌‌‍‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‌‍‌‍‍‍‍‌‍‌‌‍‍‍‍‌‌‍‌ Data‍‍‌‍ Catalog‌‌‍ and‌‌ AWS‌‌‌‍ Context‍‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‍‌‌‍‍‌‍‌‍‌‌‍‍‍‍‍‌‌‌‍‌‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‌‍‍‌‌‍‍‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‍‍‍‍‍‌‌‌‍‍‌‌‌‌‌‍‌‍‍‍‍‌‌‌‌‍‍‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‍‍‍‍‍‌‌‍‍‍‌‍‍‍‍‌‌‌‌‌‍‌‍‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‌‌‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‍‍‌‍‍‌‍‍‌‍‍‌‌‌‍‌‌‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‍‌‌‍‍‍‍‍‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‍‍‍‍‍‍‍‍‍‌‌‌‌‌‌‌‍‌‍‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‌‌‌‌‍‌‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Introduction‍‍‌‍‌‍‌ to‍‍‍ Amazon‌‌ S3‍‍‌‌‍‌ Tables‌‍‌‌ Managed‍ Migration‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‌‌‌‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‍‌‌‌‍‌‌‍‌‍‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‌‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‍‌‍‌‌‌‍‍‌‍‌‍‌‍‍‍‌‌‍‍‍‌‌‍‍‍‍‍‌‌‌‍‍‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‌‌‌‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‍‌‌‌‍‌‌‍‌‍‌‍‍‍‌‍‍‌‍‍‌‌‌‍‍‌‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‌‍‍‍‌‌‌‌‌‍‍‌‌‌‌‌‍‍‍‌‌‌‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‌‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‌‍‌‌‌‍‍‌‍‌‍‌‌‍‌‌‍‍‍‌‌‍‌‍‌‍‍‌‌‍‍‌‍‍‌‌‍‌‍‍‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‍‌‍‍‍‍‌‍‍‌‍‍‌‌‍‌‌‍‍‍‍‌‌‌‌‌‍‍‍‌‍‌‌‍‌‍‌‍‍‍‌‌‌‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‍‍‌‌‍‌‍‍‍‍‍‍‍‍‍‍‌‍‌‌‍‌‍‌‍‍‌‌‌‍‍‌‍‍‌‍‌‌‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Managing Certificates Across Your AWS Organization with ACM Plans](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-26 | [Amazon WorkSpaces Operations at Scale Knowledge Badge Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Assessment |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-12-part-30.md](./aws-skills-2026-12-part-30.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-30.md](./aws-skills-2026-11-part-30.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md)
 

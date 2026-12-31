@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 20 of 33
+chunk_part: 20 of 34
 date_range: 2026-09-06 to 2026-09-13
-total_entries: 52
+total_entries: 41
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-09-part-20.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,17 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-09-13 | [Amazon DevOps Guru Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Managed Grafana - Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Managed Service for Prometheus Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Polly Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Quick: Desktop and Mobile App Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon RDS for MySQL Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Route 53 Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon S3 Vectors Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Simple Email Service (Amazon SES) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [Amazon Translate Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-13 | [AWS Certificate Manager Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-13 | [AWS Developer - Introduction to AWS Developer Learning Plan](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-13 | [AWS Direct Connect Getting Started - Digital](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-13 | [AWS Global Accelerator Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -45,9 +34,9 @@ artifacts: complete, index
 | 2026-09-10 | [Amazon WorkSpaces Deep Dive](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [AWS Cloud Trail Deep Dive and Security Analysis with MCP Server Tools](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Build an Intelligent eDiscovery Solution Using Amazon Bedrock Agents](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-10 | [Building Generative AI Applications Using Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Building Language Models on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Building Production-Ready AI Agents with Amazon Bedrock AgentCore](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-09-10 | [Building‌‌‍‍‌ Generative‌‌‌‍‌‌‌ AI‌‌‍‌‌ Applications‍‍‌‌‌ Using‍‌‌ Amazon‌‌‌‌‌‍ Bedrock‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‌‌‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‌‌‌‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‍‌‌‍‍‍‍‌‌‍‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‌‍‍‍‍‌‌‌‍‍‍‌‌‍‌‌‍‌‌‌‌‍‍‍‌‌‌‍‍‍‍‌‌‌‍‍‍‌‍‍‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‍‍‍‌‍‌‍‌‌‍‍‌‌‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‌‍‌‌‌‌‍‍‌‌‌‍‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Cloud Audit Academy for Federal and DoD Workloads in AWS – Interactive Walkthroughs](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Data Perimeter Implementation in AWS Organizations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |

@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 26 of 33
+chunk_part: 26 of 34
 date_range: 2026-10-14 to 2026-10-18
-total_entries: 29
+total_entries: 20
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-26.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,16 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-10-18 | [Amazon Connect - Infrastructure as Code Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [Amazon Connect Conversational Interfaces Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [Amazon Connect Customer Profiles Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [Amazon Connect Development Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [Amazon Inspector - Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [Architecting with RDS Proxy](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [AWS Health Adoption and Maturity Acceleration](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [AWS Nitro System Deep Dive](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [AWS Object Storage Services Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-18 | [AWS Transform for mainframe - Beyond the Basics](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-18 | [AWS Unified Operations: Building Resilient Operations for Mission-Critical Workloads](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-18 | [Beyond Monitoring: Building Agentic SOC with Amazon Quick](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-18 | [Build RAG Without a Separate Vector DB — Amazon DocumentDB \| Databases for AI](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -44,6 +34,7 @@ artifacts: complete, index
 | 2026-10-15 | [AWS Security Champion Badge Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-14 | [[RETIRING‌‍‍‌‌‌‌ -‍‍‌‌‌ 2027-01-07]‍‍‍‌‍‍‌‍ Amazon‌‌‌‍‌ File‍‌‌‌ Cache‍‍‌‍ Getting‌‌‌‍ Started‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‌‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‍‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‌‍‌‍‌‌‌‍‌‍‌‍‌‌‍‌‍‍‌‍‍‍‌‌‌‌‍‍‍‍‍‌‌‍‌‍‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‌‌‌‌‌‌‍‌‌‌‌‍‌‌‍‌‌‌‍‍‍‌‌‍‍‌‌‌‌‌‍‍‌‌‍‌‍‌‍‌‍‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‍‍‍‌‌‌‌‌‍‌‌‍‍‌‌‍‍‍‍‌‌‌‍‍‌‌‌‌‍‍‍‍‍‍‍‌‌‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‌‌‍‌‍‍‌‍‌‌‍‍‌‌‌‍‍‍‍‍‌‍‌‌‌‍‍‌‍‍‍‍‌‌‌‌‌‌‌‌‍‍‍‌‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‌‍‍‍‍‌‌‌‌‌‌‌‌‌‍‌‍‍‌‍‍‍‌‌‌‌‍‌‌‍‍‍‍‌‌‌‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‌‌‌‌‌‍‍‍‌‍‍‌‌‌‌‌‍‌‌‍‌‍‌‍‍‍‍‌‌‌‌‌‌‍‌‌‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-14 | [[RETIRING‍‌‌‌‍‍‌‍ -‍‌‌‍ 2027-01-07]‌‍‍‌‌‌‌ Decarbonization‍‍‍‌‍ with‌‍ AWS‍‌‍‍‌ Introduction‌‍‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‍‍‍‍‌‍‍‌‍‍‌‌‌‌‌‍‍‌‌‌‌‍‌‍‌‍‍‌‍‌‍‍‌‍‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‍‍‌‍‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‌‍‌‍‍‍‌‌‍‍‌‍‍‍‌‌‍‌‌‍‍‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‍‍‍‍‌‍‍‌‍‍‌‌‌‌‌‍‍‌‌‌‌‍‌‍‌‍‍‌‍‌‍‍‌‍‌‌‍‍‍‍‌‌‍‌‌‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‌‍‍‌‍‌‌‍‌‌‌‌‌‍‌‌‍‍‌‍‌‍‍‍‍‍‌‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‍‌‍‌‍‌‌‍‌‌‍‍‌‍‌‌‍‌‌‍‌‌‍‍‌‌‍‍‌‌‍‍‍‍‌‌‌‍‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‌‌‍‌‌‍‍‍‍‍‌‍‍‌‍‍‍‍‌‌‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‌‍‌‌‍‌‌‌‍‍‍‌‌‌‌‍‌‌‍‍‌‍‌‌‍‍‌‍‌‍‌‌‍‍‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-14 | [[RETIRING‍‍‍‍‍‌‌ -‌‍ 2027-01-07]‌‍‌‍‍‍‌ Amazon‍‌‍‍‍ Interactive‌‌‍‌‌ Video‌‍‍‌ Service‌‌‍ (Amazon‌‍ IVS)‍‍‌‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‌‍‌‍‍‍‌‍‍‍‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‍‍‌‍‍ Getting‌‍‌‌ Started‌‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‌‍‍‍‍‍‌‍‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‍‍‍‍‌‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‌‌‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‍‌‍‍‍‍‌‍‍‌‍‍‌‌‍‍‌‌‍‍‌‍‌‍‍‍‌‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‍‍‍‌‍‍‌‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
 > **Navigation:** Prev: [aws-skills-2026-10-part-25.md](./aws-skills-2026-10-part-25.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-27.md](./aws-skills-2026-10-part-27.md)

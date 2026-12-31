@@ -1,17 +1,31 @@
 # Complete AWS Skill Builder Credentials Archive
 
-This document represents a unified, verifiable list of all 1278 records.
+This document represents a unified, verifiable list of all 1293 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-30T14:06:24.892532+00:00 -->
+<!-- retrieved_at: 2026-12-31T03:17:05.777383+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-31 | [Amazon Bedrock Data Automation (BDA)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Amazon SageMaker JumpStart Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Amazon Simple Storage Service (Amazon S3) Storage Classes Deep Dive](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Amazon‌‍‌‌‌‍ SageMaker‍‌‌‌ AI‍‍‌‌ Simply‌‍‍‌‍ Explained‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‍‍‌‍‌‍‌‍‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‍‍‌‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‌‌‌‌‌‍‌‌‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‌‍‌‍‌‍‍‌‍‌‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‍‍‍‍‌‍‌‌‍‌‍‌‌‍‍‍‌‌‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‌‌‌‍‍‍‌‌‌‌‌‍‌‌‌‍‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Amazon‍‌‍‍‍‍‌ Bedrock‌‌‌‍‌ Knowledge‌‍ Bases‌‌‍‍‌ Simply‌‌‍‍ Explained‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‌‌‌‍‍‌‍‌‍‍‍‌‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‍‌‌‍‌‍‍‌‍‌‍‍‌‌‍‍‍‌‍‌‌‌‌‍‍‌‍‌‌‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‌‌‌‍‍‌‍‌‍‍‍‌‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‍‌‍‌‌‌‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‍‌‍‌‍‍‍‍‌‍‍‍‌‍‍‌‌‌‍‌‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‌‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‍‌‍‌‍‍‍‌‍‌‍‌‍‌‍‌‍‍‍‌‌‌‌‍‍‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‌‍‍‍‍‍‍‍‌‍‌‌‌‍‍‌‌‍‍‍‌‌‍‍‍‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Automate legacy web applications with Amazon Bedrock AgentCore Browser Tool](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Build Trustworthy AI - Amazon Bedrock Guardrails Automated Reasoning checks](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Foundational Researcher Learning Plan](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan |
+| 2026-12-31 | [Generative AI Learning Plan for Model Builders](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan |
+| 2026-12-31 | [Machine Learning Terminology and Process](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Migrating‍‍‌‌‍‌ multi-model‍‌‍‌ AI‍‌‌‌‌ agents‍ to‍‍ Amazon‍‌‌‌‍ Bedrock‍‍‍‍‍ AgentCore‍‌‍‌ runtime‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‌‌‌‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‍‍‌‌‌‍‍‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‌‍‍‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‌‌‌‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‌‌‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‌‍‍‌‌‍‌‍‍‍‍‍‍‍‌‍‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‍‍‍‌‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‌‍‍‍‌‌‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‌‌‍‌‍‍‍‍‍‍‍‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‌‌‌‍‍‍‌‌‍‌‍‌‍‍‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‌‌‌‌‍‍‌‌‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [MLOps:‍‌‌‍‌‌ Machine‌‌‌‍ Learning‍‍ Operations‍‌‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‍‍‍‍‍‍‌‍‌‍‍‍‌‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‍‍‍‍‌‍‍‍‌‌‌‌‍‍‍‌‍‌‍‌‍‍‌‍‌‌‌‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‍‍‍‍‍‍‌‍‌‍‍‍‌‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‌‍‍‍‌‌‍‍‍‍‍‌‌‌‍‍‌‍‌‍‌‍‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‌‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‌‌‌‍‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‍‍‌‌‍‌‌‍‌‌‌‌‍‌‌‍‌‍‌‍‍‌‍‍‍‍‍‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‌‍‍‍‌‍‍‍‌‌‌‍‍‍‍‍‌‌‌‌‍‍‍‌‍‍‍‍‍‌‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [ML‍‍‌‌‍‌‍‍ Foundations:‍‍‌‌‍ Data‌‍ Quality‌‌‍‍ &‌‍‌‍ Feature‍‌‍‍‍ Engineering‌‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‍‌‍‍‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‍‌‌‍‌‌‌‌‍‍‍‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‍‌‍‍‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‍‌‌‍‌‍‌‌‌‍‍‌‍‌‌‍‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‌‌‌‍‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‍‌‍‌‌‌‍‌‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‌‍‍‍‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‌‍‌‌‌‌‌‍‍‌‌‌‍‍‌‌‌‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-31 | [Retrieval Augmented Generation options on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Amazon API Gateway – Simply Explained](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Amazon CloudWatch Database Insights](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-27 | [Amazon Quick: Building a Unified Semantic Layer with Multi-Dataset Topics in Amazon Quick Sight](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -474,9 +488,9 @@ This document represents a unified, verifiable list of all 1278 records.
 | 2026-09-10 | [Amazon WorkSpaces Deep Dive](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [AWS Cloud Trail Deep Dive and Security Analysis with MCP Server Tools](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Build an Intelligent eDiscovery Solution Using Amazon Bedrock Agents](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-09-10 | [Building Generative AI Applications Using Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Building Language Models on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Building Production-Ready AI Agents with Amazon Bedrock AgentCore](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-09-10 | [Building‌‌‍‍‌ Generative‌‌‌‍‌‌‌ AI‌‌‍‌‌ Applications‍‍‌‌‌ Using‍‌‌ Amazon‌‌‌‌‌‍ Bedrock‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‌‌‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‌‌‌‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‍‌‌‍‍‍‍‌‌‍‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‌‍‍‍‍‌‌‌‍‍‍‌‌‍‌‌‍‌‌‌‌‍‍‍‌‌‌‍‍‍‍‌‌‌‍‍‍‌‍‍‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‍‍‍‌‍‌‍‌‌‍‍‌‌‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‌‍‌‌‌‌‍‍‌‌‌‍‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Cloud Audit Academy for Federal and DoD Workloads in AWS – Interactive Walkthroughs](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Customizing and Evaluating LLMs Using Amazon SageMaker JumpStart](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-09-10 | [Data Perimeter Implementation in AWS Organizations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -1283,6 +1297,7 @@ This document represents a unified, verifiable list of all 1278 records.
 | null | [AWS Serverless Demonstrated](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Microcredential |
 | null | [AWS Skill Builder Trivia](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | null | [BluAge Level 2 (L2) Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| null | [Create an HR Agent with Amazon Quick](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
 | null | [Getting Started with Amazon Connect Customer Agentic CX Designer](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | null | [Lab Tutorial - Modernize .NET Applications with AWS Transform (BETA)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Builder Lab |
 | null | [Mainframe Discovery Approach and Questions (Technical)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |

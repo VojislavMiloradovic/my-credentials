@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 25 of 33
+chunk_part: 25 of 34
 date_range: 2026-10-10 to 2026-10-14
-total_entries: 35
+total_entries: 43
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-25.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,7 +15,6 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-10-14 | [[RETIRING‍‍‍‍‍‌‌ -‌‍ 2027-01-07]‌‍‌‍‍‍‌ Amazon‍‌‍‍‍ Interactive‌‌‍‌‌ Video‌‍‍‌ Service‌‌‍ (Amazon‌‍ IVS)‍‍‌‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‌‍‌‍‍‍‌‍‍‍‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‍‍‌‍‍ Getting‌‍‌‌ Started‌‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‍‌‌‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‍‍‍‍‌‌‍‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‌‍‍‍‍‍‌‍‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‍‍‍‍‌‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‌‍‍‍‍‌‍‌‌‍‍‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‌‌‌‍‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‍‌‍‍‍‍‌‍‍‌‍‍‌‌‍‍‌‌‍‍‌‍‌‍‍‍‌‍‍‌‍‌‌‍‌‌‍‌‌‌‌‌‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‍‍‍‌‍‍‌‍‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-14 | [Amazon Location Service Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-14 | [Amazon Quick Automate - Building Intelligent Workflows](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-14 | [Architecting on AWS - Online Course Supplement](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -50,6 +49,15 @@ artifacts: complete, index
 | 2026-10-10 | [AWS Security Hub: Unify your security at scale](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-10 | [Build AI-powered dashboard automation agents with NLP on Amazon Bedrock AgentCore](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-10 | [Build bespoke operational workflows with AWS DevOps Agent custom SRE agents](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building a serverless AI assistant at Pelago: concept to care in two weeks](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building bilingual NER for cargo logistics with Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building Intelligent Search with Bedrock and OpenSearch for hybrid RAG](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building multi-Region resiliency for AWS CloudFormation custom resource deployment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building web search-enabled agents with Strands and Exa](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Building Your Agentic Applications the Well-Architected Way](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Designing and Deploying SAP Workloads on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Eliminating Java cold starts with AWS Lambda Managed Instances](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-10 | [Enterprise Cost Optimization Strategies: Compute, Storage, and Network Efficiency](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
 > **Navigation:** Prev: [aws-skills-2026-10-part-24.md](./aws-skills-2026-10-part-24.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-26.md](./aws-skills-2026-10-part-26.md)

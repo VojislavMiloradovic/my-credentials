@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 29 of 33
-date_range: 2026-11-05 to 2026-11-15
-total_entries: 50
+chunk_part: 29 of 34
+date_range: 2026-11-05 to 2026-11-14
+total_entries: 51
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-11-part-29.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -11,17 +11,10 @@ artifacts: complete, index
 
 # AWS Skill Builder Credentials -- Part 29
 
-> **Navigation:** Prev: [aws-skills-2026-11-part-28.md](./aws-skills-2026-11-part-28.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-30.md](./aws-skills-2026-12-part-30.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-28.md](./aws-skills-2026-11-part-28.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-11-part-30.md](./aws-skills-2026-11-part-30.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Cloud Practitioner (CLF-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified CloudOps Engineer - Associate (SOA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Data Engineer - Associate (DEA-C01 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Developer - Associate (DVA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Solutions Architect - Associate (SAA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Solutions Architect - Professional (SAP-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
 | 2026-11-14 | [Amazon EventBridge Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-14 | [Amazon Managed Workflows for Apache Airflow (MWAA) Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-14 | [Amazon MQ Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -65,7 +58,15 @@ artifacts: complete, index
 | 2026-11-05 | [HippoRAG: Neurobiologically inspired RAG using Amazon Bedrock, Amazon Neptune, and personalized PageRank](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-05 | [How CyberArk uses Apache Iceberg and Amazon Bedrock to deliver up to 4x support productivity](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-05 | [How WeatherBug reduced storage costs by 80% using Amazon S3 Storage Lens and Kiro CLI](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Migrate Oracle Materialized Views with AWS DMS and Fast Refresh](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [OpenAI GPT-5.6 Sol, Terra, and Luna are now generally available on Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Orchestrating multi-agent AI architectures with Amazon S3 Files](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Propagate user authorization context in AI agents with Amazon Bedrock AgentCore](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Querying raw log data using SQL and PPL with the optimized engine in Amazon OpenSearch Service](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Reduce inference cold starts on Amazon SageMaker HyperPod with model caching](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Scale pgvector with binary quantization on Amazon Aurora PostgreSQL](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-05 | [Securing Amazon Quick from POC to production: Agents, Flows, and Spaces](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-11-part-28.md](./aws-skills-2026-11-part-28.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-30.md](./aws-skills-2026-12-part-30.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-28.md](./aws-skills-2026-11-part-28.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-11-part-30.md](./aws-skills-2026-11-part-30.md)
 
