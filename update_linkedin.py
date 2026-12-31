@@ -254,8 +254,32 @@ class LinkedInCertModel(ProvenanceBase):
 # ==============================================================================
 
 
+SHORT_MONTHS = frozenset({"02", "04", "06", "09", "11"})
+DAY31_OVERFLOW_MIN_RECORDS = 100
+
+
 class PipelineDataLossAnomaly(Exception):
     """Raised when incoming dataset drops drastically below previous archive baseline."""
+
+
+def detect_day31_month_overflow(
+    records: list[dict], min_records: int = DAY31_OVERFLOW_MIN_RECORDS
+) -> bool:
+    """Detect LinkedIn's day-31 CSV export bug where <31-day months shift +1.
+
+    On the 31st of a month, LinkedIn's CSV exporter overflows Feb/Apr/Jun/Sep/Nov
+    into the following month, leaving zero records across all five short months.
+    """
+    dated_months: list[str] = []
+    for record in records:
+        issued = str(record.get("issued", "")).strip()
+        if len(issued) >= 7 and issued[4] == "-":
+            month = issued[5:7]
+            if month.isdigit():
+                dated_months.append(month)
+    if len(dated_months) < min_records:
+        return False
+    return set(dated_months).isdisjoint(SHORT_MONTHS)
 
 
 def get_stored_archive_baseline_count() -> int:
@@ -437,6 +461,17 @@ class LinkedInCertPipeline(PipelineBase):
         if not certs:
             self.logger.error("[FAIL] No certification records extracted. Aborting.")
             sys.exit(1)
+
+        if detect_day31_month_overflow(certs):
+            msg = (
+                "[FAIL] Detected LinkedIn day-31 CSV export date-overflow bug: "
+                f"{len(certs)} parsed records contain zero dates in any <31-day month "
+                "(Feb, Apr, Jun, Sep, Nov). LinkedIn shifts short months forward by +1 "
+                "month when exported on the 31st (or Feb on the 29th/30th). "
+                "Re-export Certifications.csv on day 1-28 and re-upload."
+            )
+            self.logger.error(msg)
+            raise PipelineDataLossAnomaly(msg)
 
         # Store retrieved_at for provenance
         for c in certs:
