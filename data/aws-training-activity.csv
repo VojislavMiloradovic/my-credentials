@@ -1,6 +1,6 @@
 ﻿Complete Training Activity List
-Generated on: 27. децембар 2026.
-Total rows: 1278
+Generated on: 31. децембар 2026.
+Total rows: 1293
 
 Title,Type,Status,Highest Score,Assigned on,Enrolled on,Started on,Completed on,Duration,Level,Language
 [RETIRED]  AWS Command Line Interface (CLI) Basics,Digital course,Retired,0,-,"January 11, 2026","January 11, 2026","January 11, 2026",7 minutes,Fundamental,English
@@ -142,6 +142,7 @@ Amazon Aurora Serverless V2,Digital course,Completed,0,-,"September 6, 2026","Se
 Amazon Aurora Service Primer,Digital course,Completed,100,-,"July 16, 2026","July 16, 2026","July 16, 2026",20 minutes,Fundamental,English
 Amazon Bedrock AgentCore Getting Started,Digital course,Completed,0,-,"May 24, 2026","May 24, 2026","May 24, 2026",1 hour,Fundamental,English
 Amazon Bedrock Business Value and ROI Assessment,Digital course,Completed,0,-,"September 21, 2026","September 21, 2026","September 21, 2026",1 hour,Fundamental,English
+Amazon Bedrock Data Automation (BDA),Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",35 minutes,Fundamental,English
 Amazon Bio Discovery: In silico  Experimentation for Drug Discovery,Digital course,Completed,0,-,"April 16, 2026","April 16, 2026","April 16, 2026",1 hour,Fundamental,English
 Amazon Braket Getting Started,Digital course,Completed,0,-,"September 30, 2026","September 30, 2026","September 30, 2026",1 hour,Fundamental,English
 Amazon Braket Knowledge Badge Assessment,Digital course,Completed,91.66666666666667,-,"June 7, 2026","June 7, 2026","June 7, 2026",1 hour 30 minutes,Intermediate,English
@@ -321,6 +322,7 @@ Amazon S3 Glacier Getting Started,Digital course,Completed,0,-,"September 20, 20
 Amazon S3 Vectors Getting Started,Digital course,Completed,0,-,"September 13, 2026","September 13, 2026","September 13, 2026",1 hour,Fundamental,English
 Amazon SageMaker AI Getting Started,Digital course,Completed,0,-,"July 14, 2026","July 14, 2026","July 14, 2026",1 hour,Fundamental,English
 Amazon SageMaker AI now supports optimized generative AI inference recommendations,Digital course,Completed,0,-,"October 5, 2026","October 5, 2026","October 5, 2026",45 minutes,Fundamental,English
+Amazon SageMaker JumpStart Foundations,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",1 hour,Intermediate,English
 Amazon SageMaker Unified Studio - Administrator Fundamentals,Digital course,Completed,0,-,"March 18, 2026","March 18, 2026","March 18, 2026",1 hour 30 minutes,Fundamental,English
 Amazon SageMaker Unified Studio Foundations,Digital course,Completed,0,-,"March 8, 2026","March 8, 2026","March 8, 2026",1 hour,Fundamental,English
 Amazon SageMaker Unified Studio Foundations for Data Analytics - Digital,Digital course,Completed,0,-,"October 2, 2026","October 2, 2026","October 2, 2026",1 hour,Fundamental,English
@@ -334,6 +336,7 @@ Amazon Simple Storage Service (Amazon S3) Business Continuity and Disaster Recov
 Amazon Simple Storage Service (Amazon S3) Cost Optimization,Digital course,Completed,0,-,"August 24, 2026","August 24, 2026","August 24, 2026",1 hour,Advanced,English
 Amazon Simple Storage Service (Amazon S3) Essentials - Beyond the Basics,Digital course,Completed,0,-,"March 27, 2026","March 27, 2026","March 27, 2026",1 hour,Fundamental,English
 Amazon Simple Storage Service (Amazon S3) Performance Optimization,Digital course,Completed,0,-,"August 25, 2026","August 25, 2026","August 25, 2026",1 hour,Advanced,English
+Amazon Simple Storage Service (Amazon S3) Storage Classes Deep Dive,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",1 hour,Intermediate,English
 Amazon Textract Getting Started,Digital course,Completed,0,-,"July 14, 2026","July 14, 2026","July 14, 2026",1 hour,Fundamental,English
 Amazon Transcribe Getting Started,Digital course,Completed,0,-,"March 29, 2026","March 29, 2026","March 29, 2026",1 hour 30 minutes,Fundamental,English
 Amazon Translate Getting Started,Digital course,Completed,0,-,"September 13, 2026","September 13, 2026","September 13, 2026",1 hour,Fundamental,English
@@ -348,7 +351,9 @@ Amazon WorkSpaces Migrations — Additional Partner Offerings on WorkSpaces Core
 Amazon WorkSpaces Migrations — Citrix on WorkSpaces Core,Digital course,Completed,0,-,"August 29, 2026","August 29, 2026","August 29, 2026",1 hour,Advanced,English
 Amazon WorkSpaces Operations at Scale Knowledge Badge Assessment,AWS Assessment,Completed,100,-,"November 26, 2026","November 26, 2026","November 26, 2026",0 minutes,Intermediate,English
 Amazon WorkSpaces Primer,Digital course,Completed,100,-,"August 12, 2026","August 12, 2026","August 12, 2026",1 hour 20 minutes,Intermediate,English
+Amazon‌‍‌‌‌‍ SageMaker‍‌‌‌ AI‍‍‌‌ Simply‌‍‍‌‍ Explained‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‍‍‌‍‌‍‌‍‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‍‍‌‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‍‍‌‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‌‌‌‌‌‍‌‌‌‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‌‍‌‍‌‍‍‌‍‌‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‌‌‍‌‌‍‍‌‍‍‍‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‍‍‍‍‌‍‌‌‍‌‍‌‌‍‍‍‌‌‌‌‌‌‍‍‌‍‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‌‌‌‍‍‍‌‌‌‌‌‍‌‌‌‍‍‍‍,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",45 minutes,Fundamental,English
 Amazon‌‍‌‌‍‍‌ Bedrock‍‌‌‌ Getting‌‍‍‌ Started‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‌‍‍‌‌‍‍‌‌‍‍‌‍‍‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‌‍‍‍‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‌‍‌‌‍‍‌‌‍‌‍‌‌‌‍‍‍‌‍‍‍‌‌‍‌‍‍‌‍‍‌‌‌‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‌‍‍‌‌‍‍‌‌‍‍‌‍‍‍‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‌‍‍‍‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‌‌‍‍‍‌‍‌‍‌‌‍‍‍‌‌‌‌‌‍‌‍‍‍‍‌‍‍‍‍‍‍‌‌‍‍‌‌‌‌‌‍‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‍‌‌‌‍‍‍‍‍‌‍‌‌‌‌‌‌‍‍‍‍‍‍‍‍‍‌‌‍‌‍‍‌‌‍‌‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‌‌‌‌‌‍‌‌‌‌‌‌‍‍‌‌‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‌‌‍‍‌‍‌‍‍‌‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‌‍‍‌‌‌‌‍‍‍‍‍‌,Digital course,Completed,0,-,"January 22, 2026","January 22, 2026","January 22, 2026",1 hour,Fundamental,English
+Amazon‍‌‍‍‍‍‌ Bedrock‌‌‌‍‌ Knowledge‌‍ Bases‌‌‍‍‌ Simply‌‌‍‍ Explained‌‌‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‌‌‌‍‍‌‍‌‍‍‍‌‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‍‍‍‌‌‍‌‍‍‌‍‌‍‍‌‌‍‍‍‌‍‌‌‌‌‍‍‌‍‌‌‌‌‌‍‍‍‍‌‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‌‍‍‌‌‍‍‍‍‍‌‌‍‍‌‍‌‌‌‌‌‍‍‌‍‌‍‍‍‌‍‌‌‍‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‍‍‌‍‍‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‍‌‍‍‌‍‌‌‌‍‌‌‍‌‍‌‌‍‌‌‌‌‌‍‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‌‌‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‍‍‍‍‍‍‍‌‌‍‌‍‌‌‌‍‌‌‌‍‍‌‍‌‍‍‍‍‌‍‍‍‌‍‍‌‌‌‍‌‌‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‍‍‌‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‍‌‍‌‍‍‍‌‍‌‍‌‍‌‍‌‍‍‍‌‌‌‌‍‍‍‍‌‍‍‍‍‍‌‌‌‍‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‌‌‍‍‍‌‍‍‍‌‌‌‌‍‍‍‍‍‍‍‌‍‌‌‌‍‍‌‌‍‍‍‌‌‍‍‍‌,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",40 minutes,Fundamental,English
 An Executive's Guide to Generative AI Success,Digital course,Completed,0,-,"March 21, 2026","March 21, 2026","March 21, 2026",1 hour 30 minutes,Fundamental,English
 Analyzing Claude Code usage with CloudWatch and OpenTelemetry,Digital course,Completed,0,-,"August 25, 2026","August 25, 2026","August 25, 2026",45 minutes,Advanced,English
 API Gateway Getting Started,Digital course,Completed,0,-,"March 6, 2026","March 6, 2026","March 6, 2026",1 hour,Fundamental,English
@@ -369,6 +374,7 @@ Automate CI/CD troubleshooting with AWS DevOps Agent and GitHub,Digital course,C
 Automate custom PII detection at scale with Amazon Macie and Step Functions,Digital course,Completed,0,-,"November 13, 2026","November 13, 2026","November 13, 2026",45 minutes,Intermediate,English
 Automate Generative AI workflows using Amazon Bedrock Flows,Digital course,Completed,0,-,"October 16, 2026","October 16, 2026","October 16, 2026",30 minutes,Intermediate,English
 Automate IAM Identity Center governance with continuous discovery and reporting,Digital course,Completed,0,-,"October 29, 2026","October 29, 2026","October 29, 2026",45 minutes,Advanced,English
+Automate legacy web applications with Amazon Bedrock AgentCore Browser Tool,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",45 minutes,Advanced,English
 Automate Model Quota Request and Operational Issue Triage on Amazon Bedrock,Digital course,Completed,0,-,"October 10, 2026","October 10, 2026","October 10, 2026",45 minutes,Intermediate,English
 Automate root cause analysis for AWS Backup failures with AWS DevOps Agent,Digital course,Completed,0,-,"October 29, 2026","October 29, 2026","October 29, 2026",45 minutes,Advanced,English
 Automate the creation of handout notes using Amazon Bedrock Data Automation,Digital course,Completed,0,-,"September 6, 2026","September 6, 2026","September 6, 2026",1 hour 30 minutes,Advanced,English
@@ -651,6 +657,7 @@ Build multi-tenant agentic chat applications on enterprise data with Amazon Bedr
 Build RAG Without a Separate Vector DB — Amazon DocumentDB | Databases for AI,Digital course,Completed,0,-,"October 18, 2026","October 18, 2026","October 18, 2026",1 hour,Intermediate,English
 Build secure RAG applications with AWS serverless data lakes,Digital course,Completed,0,-,"September 6, 2026","September 6, 2026","September 6, 2026",1 hour 45 minutes,Advanced,English
 Build Strands Agents with SageMaker AI models and MLflow,Digital course,Completed,0,-,"June 29, 2026","June 29, 2026","June 29, 2026",45 minutes,Advanced,English
+Build Trustworthy AI - Amazon Bedrock Guardrails Automated Reasoning checks,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",45 minutes,Fundamental,English
 Build with AgentCore Policy,Digital course,Completed,0,-,"August 11, 2026","August 11, 2026","August 11, 2026",1 hour 20 minutes,Intermediate,English
 Build with Amazon API Gateway,Digital course,Completed,0,-,"August 11, 2026","August 11, 2026","August 11, 2026",1 hour 30 minutes,Intermediate,English
 Build With Amazon DocumentDB (with MongoDB compatibility),Digital course,Completed,0,-,"March 15, 2026","March 15, 2026","March 15, 2026",1 hour,Intermediate,English
@@ -675,7 +682,6 @@ Building bilingual NER for cargo logistics with Amazon Bedrock,Digital course,Co
 Building cost-effective RAG applications with Amazon Bedrock Knowledge Bases and Amazon S3 Vectors,Digital course,Completed,0,-,"August 11, 2026","August 11, 2026","August 11, 2026",1 hour 30 minutes,Intermediate,English
 Building Enterprise Architectures in Amazon ECS,Digital course,Completed,0,-,"September 1, 2026","September 1, 2026","September 1, 2026",1 hour 30 minutes,Advanced,English
 Building Event-Driven Applications With Amazon EventBridge,Digital course,Completed,0,-,"November 14, 2026","November 14, 2026","November 14, 2026",2 hours,Intermediate,English
-Building Generative AI Applications Using Amazon Bedrock,Digital course,Completed,0,-,"September 10, 2026","September 10, 2026","September 10, 2026",4 hours,Advanced,English
 Building hybrid multi-tenant architecture for stateful services on AWS,Digital course,Completed,0,-,"August 2, 2026","August 2, 2026","August 2, 2026",45 minutes,Intermediate,English
 Building intelligent event agents using Amazon Bedrock AgentCore and Amazon Bedrock Knowledge Bases,Digital course,Completed,0,-,"July 28, 2026","July 28, 2026","July 28, 2026",45 minutes,Intermediate,English
 Building Intelligent Search with Amazon Bedrock and Amazon OpenSearch for hybrid RAG solutions,Digital course,Completed,0,-,"August 29, 2026","August 29, 2026","August 29, 2026",45 minutes,Advanced,English
@@ -693,6 +699,7 @@ Building web search-enabled agents with Strands and Exa,Digital course,Completed
 Building with AWS IoT SiteWise,Digital course,Completed,100,-,"August 20, 2026","August 20, 2026","August 20, 2026",2 hours 15 minutes,Intermediate,English
 Building with Custom Agents in Amazon Quick,Digital course,Completed,0,-,"August 6, 2026","August 6, 2026","August 6, 2026",1 hour,Intermediate,English
 Building Your Agentic Applications the Well-Architected Way,Digital course,Completed,0,-,"October 10, 2026","October 10, 2026","October 10, 2026",2 hours,Intermediate,English
+Building‌‌‍‍‌ Generative‌‌‌‍‌‌‌ AI‌‌‍‌‌ Applications‍‍‌‌‌ Using‍‌‌ Amazon‌‌‌‌‌‍ Bedrock‍‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‌‌‌‍‌‍‌‍‌‍‍‍‍‌‍‌‍‌‌‍‍‍‌‍‍‌‌‍‍‌‍‍‍‍‌‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‌‍‍‌‌‍‍‌‌‌‍‍‌‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‍‌‍‍‌‌‍‍‍‌‌‌‍‌‌‌‍‌‌‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‌‌‌‌‌‌‍‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‌‌‌‍‌‍‍‍‍‍‌‍‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‍‍‍‌‌‌‌‌‍‌‍‍‌‍‍‌‌‍‍‍‍‌‌‍‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‌‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‍‌‍‌‍‌‌‍‍‍‍‌‌‌‍‍‍‌‌‍‌‌‍‌‌‌‌‍‍‍‌‌‌‍‍‍‍‌‌‌‍‍‍‌‍‍‌‍‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‌‍‍‍‌‍‌‍‌‌‍‍‌‌‍‌‌‌‌‌‍‍‌‍‍‍‍‍‌‌‍‌‌‌‌‍‍‌‌‌‍‌,Digital course,Completed,0,-,"September 10, 2026","September 10, 2026","September 10, 2026",4 hours,Advanced,English
 Burst to Region: Overflow AWS Outposts workloads to Amazon EC2,Digital course,Completed,0,-,"October 23, 2026","October 23, 2026","October 23, 2026",45 minutes,Advanced,English
 Cases in Amazon Connect Customer - AI Powered Customer Engagement,Digital course,Completed,0,-,"August 19, 2026","August 19, 2026","August 19, 2026",1 hour 15 minutes,Intermediate,English
 Checkpointless Training on Amazon SageMaker HyperPod,Digital course,Completed,0,-,"August 25, 2026","August 25, 2026","August 25, 2026",1 hour,Advanced,English
@@ -735,6 +742,7 @@ Control where your AI agents can browse with Chrome enterprise policies on Amazo
 Cost Optimization Solutions for FinOps (Part 1),Digital course,Completed,0,-,"October 14, 2026","October 14, 2026","October 14, 2026",1 hour,Fundamental,English
 Cost Optimization Solutions for FinOps (Part 2),Digital course,Completed,0,-,"March 4, 2026","March 4, 2026","March 4, 2026",1 hour,Intermediate,English
 Cost-effective multilingual audio transcription at scale with Parakeet-TDT and AWS Batch,Digital course,Completed,0,-,"October 5, 2026","October 5, 2026","October 5, 2026",45 minutes,Fundamental,English
+Create an HR Agent with Amazon Quick,AWS Builder Lab,Enrolled,0,-,"December 31, 2026",-,-,45 minutes,Fundamental,English
 "Create streaming video with captions, subtitles, and audio tracks using AWS AI services",Digital course,Completed,100,-,"November 26, 2026","November 26, 2026","November 26, 2026",30 minutes,Intermediate,English
 Custom reward functions for multi-turn reinforcement learning with Amazon Nova Forge,Digital course,Completed,0,-,"November 5, 2026","November 5, 2026","November 5, 2026",45 minutes,Advanced,English
 Customization in Amazon Q Developer,Digital course,Completed,0,-,"April 25, 2026","April 25, 2026","April 25, 2026",30 minutes,Fundamental,English
@@ -862,6 +870,7 @@ Extended Thinking with Amazon Nova,Digital course,Completed,0,-,"August 12, 2026
 Extending MCP support for Amazon Bedrock AgentCore Gateway,Digital course,Completed,0,-,"August 29, 2026","August 29, 2026","August 29, 2026",45 minutes,Advanced,English
 File Storage Knowledge Badge Assessment,Digital course,Completed,95,-,"June 8, 2026","June 8, 2026","June 8, 2026",1 hour 30 minutes,Intermediate,English
 Forensic container checkpointing on Amazon Elastic Kubernetes Service (Amazon EKS),Digital course,Completed,0,-,"November 22, 2026","November 22, 2026","November 22, 2026",45 minutes,Advanced,English
+Foundational Researcher Learning Plan,Learning plan,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",7 hours 10 minutes,Advanced,English
 Foundations of Prompt Engineering,Digital course,Completed,0,-,"February 13, 2026","February 13, 2026","February 13, 2026",4 hours,Intermediate,English
 From code to diagrams: Agentic architecture documentation with Amazon Bedrock AgentCore,Digital course,Completed,0,-,"November 5, 2026","November 5, 2026","November 5, 2026",45 minutes,Advanced,English
 From Fragile to Resilient: Hardening a Bedrock Client for Production,Digital course,Completed,0,-,"August 29, 2026","August 29, 2026","August 29, 2026",1 hour,Advanced,English
@@ -882,6 +891,7 @@ Generate dashboards from natural language prompts in Amazon Quick,Digital course
 Generate structured output from LLMs with Dottxt Outlines in AWS,Digital course,Completed,0,-,"August 9, 2026","August 9, 2026","August 9, 2026",1 hour,Intermediate,English
 Generative AI for Executives,Digital course,Completed,0,-,"January 12, 2026","January 12, 2026","January 12, 2026",50 minutes,Fundamental,English
 Generative AI Inference on AWS Hybrid and Edge Services,Digital course,Completed,0,-,"October 18, 2026","October 18, 2026","October 18, 2026",1 hour,Intermediate,English
+Generative AI Learning Plan for Model Builders,Learning plan,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",15 hours,Advanced,English
 Generative AI Workloads on AWS AI Chips - Trainium and Inferentia,Digital course,Completed,0,-,"August 24, 2026","August 24, 2026","August 24, 2026",2 hours 30 minutes,Intermediate,English
 Generative BI with Amazon Q in Quicksight - Getting Started,Digital course,Retired,0,-,"February 25, 2026","February 25, 2026","February 25, 2026",1 hour,Fundamental,English
 Getting into the Serverless Mindset,Digital course,Completed,0,-,"March 16, 2026","March 16, 2026","March 16, 2026",30 minutes,Fundamental,English
@@ -1080,6 +1090,7 @@ Landing Zone Accelerator on AWS (LZA),Digital course,Completed,0,-,"August 11, 2
 "Low-latency, high-throughput SQS event processing with AWS Lambda provisioned mode",Digital course,Completed,0,-,"October 10, 2026","October 10, 2026","October 10, 2026",45 minutes,Intermediate,English
 Machine Learning Essentials for Business and Technical Decision Makers,Digital course,Completed,0,-,"March 21, 2026","March 21, 2026","March 21, 2026",1 hour 30 minutes,Fundamental,English
 Machine Learning Exam Basics,Digital course,Completed,0,-,"August 11, 2026","August 11, 2026","August 11, 2026",2 hours,Intermediate,English
+Machine Learning Terminology and Process,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",1 hour,Intermediate,English
 Mainframe Discovery Approach and Questions (Technical),Digital course,In progress,0,-,"October 18, 2026","October 18, 2026",-,1 hour,Intermediate,English
 Mainframe Modernization Patterns and Best Practices,Digital course,Completed,0,-,"May 15, 2026","May 15, 2026","May 15, 2026",1 hour,Fundamental,English
 Mainframe Workloads Fast Track to Agility,Digital course,Completed,0,-,"August 19, 2026","August 19, 2026","August 19, 2026",1 hour 15 minutes,Intermediate,English
@@ -1110,9 +1121,12 @@ Migrating SAP Workloads to AWS,Digital course,Completed,0,-,"October 23, 2026","
 Migrating to Amazon MQ for RabbitMQ,Digital course,Completed,0,-,"August 9, 2026","August 9, 2026","August 9, 2026",1 hour 30 minutes,Intermediate,English
 Migrating to AWS Graviton,Digital course,Completed,0,-,"August 19, 2026","August 19, 2026","August 19, 2026",2 hours 30 minutes,Intermediate,English
 Migrating VMware Workloads to AWS,Digital course,Completed,0,-,"March 11, 2026","March 11, 2026","March 11, 2026",1 hour,Fundamental,English
+Migrating‍‍‌‌‍‌ multi-model‍‌‍‌ AI‍‌‌‌‌ agents‍ to‍‍ Amazon‍‌‌‌‍ Bedrock‍‍‍‍‍ AgentCore‍‌‍‌ runtime‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‌‌‌‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‌‌‌‍‌‍‍‍‌‌‌‍‍‍‍‍‍‌‍‍‍‌‍‌‌‍‍‍‌‌‌‌‌‍‌‌‌‍‌‌‍‍‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‌‍‍‌‌‍‍‌‍‌‌‌‍‌‍‌‍‍‌‌‌‌‍‌‌‌‍‍‌‍‍‌‌‌‍‍‍‍‌‌‌‍‌‌‍‌‍‌‌‌‌‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‍‍‍‍‌‌‍‍‍‍‌‍‍‌‌‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‌‍‍‌‍‍‌‌‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‌‍‍‌‍‌‍‍‌‌‍‌‍‍‍‍‍‍‍‌‍‌‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‍‍‍‌‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‌‍‍‌‍‍‍‌‌‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‌‌‍‌‍‍‍‍‍‍‍‍‍‌‌‍‍‌‌‌‌‌‍‍‍‌‌‍‌‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‌‌‌‍‍‍‌‌‍‌‍‌‍‍‌‌‍‍‍‍‌‍‍‍‍‌‍‍‍‌‌‌‌‍‍‌‌‍‍,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",30 minutes,Advanced,English
 Migration Evaluator – Gather Insights to Deliver a Migration Business Case,Digital course,Completed,0,-,"October 18, 2026","October 18, 2026","October 18, 2026",1 hour 30 minutes,Intermediate,English
 Migration Foundations Knowledge Badge Assessment,Digital course,Completed,98.33333333333333,-,"June 27, 2026","June 27, 2026","June 27, 2026",1 hour 30 minutes,Intermediate,English
 Mitigating Adversarial Prompting with Amazon Bedrock,Digital course,Completed,0,-,"October 23, 2026","October 23, 2026","October 23, 2026",2 hours,Intermediate,English
+MLOps:‍‌‌‍‌‌ Machine‌‌‌‍ Learning‍‍ Operations‍‌‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‍‍‍‍‍‍‌‍‌‍‍‍‌‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‍‍‍‍‌‍‍‍‌‌‌‌‍‍‍‌‍‌‍‌‍‍‌‍‌‌‌‍‌‌‌‍‍‍‌‌‍‌‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‍‍‍‍‍‍‌‍‌‍‍‍‌‍‍‍‌‌‌‌‍‌‍‌‌‍‍‍‌‌‌‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‌‍‍‍‌‌‍‍‍‍‍‌‌‌‍‍‌‍‌‍‌‍‍‌‌‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‌‌‌‍‍‌‍‌‍‌‍‌‍‌‌‍‍‌‌‌‍‌‌‌‍‍‌‍‍‍‌‌‌‍‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‍‍‍‌‌‍‍‍‌‌‌‍‍‌‌‍‌‌‍‌‌‌‌‍‌‌‍‌‍‌‍‍‌‍‍‍‍‍‍‌‍‌‍‍‌‍‌‌‍‍‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‌‍‍‌‌‌‍‌‍‍‍‌‍‍‍‌‌‌‍‍‍‍‍‌‌‌‌‍‍‍‌‍‍‍‍‍‌‌,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",45 minutes,Fundamental,English
+ML‍‍‌‌‍‌‍‍ Foundations:‍‍‌‌‍ Data‌‍ Quality‌‌‍‍ &‌‍‌‍ Feature‍‌‍‍‍ Engineering‌‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‍‌‍‍‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‍‌‌‍‌‌‌‌‍‍‍‍‌‌‍‍‍‌‍‌‌‌‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‍‌‌‍‌‌‍‍‌‌‌‍‌‍‍‌‌‍‍‍‍‌‌‍‌‍‌‌‌‌‌‌‌‌‍‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‌‌‌‍‍‍‌‌‍‍‍‌‍‍‌‍‌‍‍‍‌‍‍‍‌‌‍‌‌‍‌‍‍‌‍‍‌‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‌‌‌‍‍‍‌‍‌‌‍‌‍‌‌‌‍‍‌‍‌‌‍‍‌‌‌‌‍‌‌‌‍‍‍‌‌‍‌‌‌‍‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‌‍‍‌‌‍‌‍‌‌‌‍‌‍‍‌‍‍‌‌‍‌‌‍‌‍‍‌‍‌‍‌‌‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‍‌‍‍‍‍‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‍‍‍‌‍‍‍‌‌‌‍‍‌‍‍‌‍‍‌‌‍‍‌‌‍‌‌‌‌‌‍‍‌‌‌‍‍‌‌‌‌,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",45 minutes,Fundamental,English
 Model Context Protocol (MCP) – Simply explained,Digital course,Completed,0,-,"November 14, 2026","November 14, 2026","November 14, 2026",1 hour,Fundamental,English
 Modernization and Migration as a Resilience Strategy,Learning plan,In progress,0,-,"December 27, 2026","December 27, 2026",-,9 hours 20 minutes,Intermediate,English
 Modernize a monolith to ECS and Fargate using Application Discovery,Digital course,Completed,0,-,"October 16, 2026","October 16, 2026","October 16, 2026",50 minutes,Intermediate,English
@@ -1187,6 +1201,7 @@ Reduce inference cold starts on Amazon SageMaker HyperPod with model caching,Dig
 Referencing Your Own Secrets in Amazon Bedrock AgentCore Identity,Digital course,Completed,0,-,"July 28, 2026","July 28, 2026","July 28, 2026",30 minutes,Fundamental,English
 Responsible Artificial Intelligence Practices,Digital course,Completed,0,-,"January 13, 2026","January 13, 2026","January 13, 2026",1 hour,Fundamental,English
 Restrict access to sensitive documents in your Amazon Quick knowledge bases for Amazon S3,Digital course,Completed,0,-,"October 2, 2026","October 2, 2026","October 2, 2026",45 minutes,Intermediate,English
+Retrieval Augmented Generation options on AWS,Digital course,Completed,0,-,"December 31, 2026","December 31, 2026","December 31, 2026",1 hour 11 minutes,Intermediate,English
 "Retrieval, Citations, and Why RAG Quietly Fails",Digital course,Completed,0,-,"August 29, 2026","August 29, 2026","August 29, 2026",1 hour,Advanced,English
 Right Size Your Amazon EC2 Workload,Digital course,Completed,0,-,"October 2, 2026","October 2, 2026","October 2, 2026",2 hours,Intermediate,English
 Run Spark 31% faster and optimize compute costs with Amazon S3 Express One Zone on Amazon EMR,Digital course,Completed,0,-,"October 29, 2026","October 29, 2026","October 29, 2026",45 minutes,Advanced,English
