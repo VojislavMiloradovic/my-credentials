@@ -1,28 +1,30 @@
 # Complete Credly Verified Credentials Archive
 
-This document represents a unified, verifiable list of all 912 records.
+This document represents a unified, verifiable list of all 914 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-30T04:34:59.914214+00:00 -->
+<!-- retrieved_at: 2026-12-31T02:15:57.335039+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-12-30 | [Knowledge Badge - Data Interoperability with Unity Catalog](https://www.credential.net/720d6644-c7d9-4623-a71f-ef8bca209f8c) | Databricks Academy | Credly External Badge |
+| 2026-12-31 | [Academy Accreditation - Analytics Fundamentals](https://www.credential.net/af0b938f-96e9-4d1f-99c3-c87510d0ffd9) | Databricks Academy | Credly External Badge |
+| 2026-12-31 | [Knowledge Badge - SQL Programming and Procedural Logic](https://www.credential.net/ed0eea41-db3e-46bb-8703-a3d97e42150c) | Databricks Academy | Credly External Badge |
 | 2026-12-30 | [Knowledge Badge - Architecting Data Warehouses for Large-Scale Deployments](https://www.credential.net/ea790230-7934-4b57-8620-8ce1bc094648) | Databricks Academy | Credly External Badge |
 | 2026-12-30 | [Knowledge Badge - Building Semantic Models in Databricks with UC Metric Views](https://www.credential.net/390949e0-d34e-4deb-b38b-04b710b2a384) | Databricks Academy | Credly External Badge |
+| 2026-12-30 | [Knowledge Badge - Data Interoperability with Unity Catalog](https://www.credential.net/720d6644-c7d9-4623-a71f-ef8bca209f8c) | Databricks Academy | Credly External Badge |
 | 2026-12-29 | [Academy Accreditation - Data Governance Fundamentals](https://www.credential.net/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa) | Databricks Academy | Credly External Badge |
 | 2026-12-29 | [Knowledge Badge - Automated Deployment with Declarative Automation Bundles](https://www.credential.net/890d9589-89a3-43c7-a9d8-bead799464e5) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines](https://www.credential.net/5f0fd87c-8f49-4929-a933-6340090b3d5b) | Databricks Academy | Credly External Badge |
+| 2026-12-28 | [Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines](https://www.credential.net/51bf438b-cef7-4200-b508-71e33b7cdb16) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge -  Databricks Data Privacy](https://www.credential.net/8f337f2e-f2af-468e-bca8-4a001e5017ec) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Databricks Performance Optimization](https://www.credential.net/c7d838cd-f910-434f-8d4e-b38207782b34) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Deploy Workloads with Lakeflow Jobs](https://www.credential.net/dade23f3-1e43-4de1-b05f-11f4438d7253) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - DevOps Essentials for Data Engineering](https://www.credential.net/3cb4ab95-d514-4433-8110-f68c9d8b3425) | Databricks Academy | Credly External Badge |
-| 2026-12-28 | [Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines](https://www.credential.net/51bf438b-cef7-4200-b508-71e33b7cdb16) | Databricks Academy | Credly External Badge |
 | 2026-12-27 | [Networking Devices and Initial Configuration](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/public_url) | Cisco | Credly Verified Badge |
 | 2026-12-27 | [Knowledge Badge -  Data Ingestion with Lakeflow Connect](https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
