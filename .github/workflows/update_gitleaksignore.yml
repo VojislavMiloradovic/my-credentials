@@ -9,7 +9,7 @@ on:
         default: false
         type: boolean
       commit_sha:
-        description: "Optional commit SHA to scan (blank = scan full history)"
+        description: "Optional commit SHA to scan (blank = scan data/microsoft-learn.json since last .gitleaksignore update)"
         required: false
         default: ""
         type: string
@@ -93,14 +93,36 @@ jobs:
               --report-path="${REPORT_PATH}" \
               --exit-code=0
           else
-            echo "Scanning full git history for unignored findings..."
-            "${{ runner.temp }}/gitleaks" detect \
-              --config .gitleaks.toml \
-              --redact \
-              --no-banner \
-              --report-format=json \
-              --report-path="${REPORT_PATH}" \
-              --exit-code=0
+            LAST_IGNORE_SHA="$(git log -n 1 --format=%H -- .gitleaksignore)"
+            if [ -n "${LAST_IGNORE_SHA}" ]; then
+              RANGE="${LAST_IGNORE_SHA}..HEAD"
+              PENDING_COMMITS="$(git log --oneline "${RANGE}" -- data/microsoft-learn.json)"
+              if [ -z "${PENDING_COMMITS}" ]; then
+                echo "No commits modified data/microsoft-learn.json since ${LAST_IGNORE_SHA:0:8}; skipping scan."
+                printf '[]\n' > "${REPORT_PATH}"
+              else
+                echo "Scanning data/microsoft-learn.json commits since ${LAST_IGNORE_SHA:0:8}:"
+                echo "${PENDING_COMMITS}"
+                "${{ runner.temp }}/gitleaks" detect \
+                  --config .gitleaks.toml \
+                  --redact \
+                  --no-banner \
+                  --log-opts="${RANGE} -- data/microsoft-learn.json" \
+                  --report-format=json \
+                  --report-path="${REPORT_PATH}" \
+                  --exit-code=0
+              fi
+            else
+              echo "No prior .gitleaksignore history found; scanning data/microsoft-learn.json history..."
+              "${{ runner.temp }}/gitleaks" detect \
+                --config .gitleaks.toml \
+                --redact \
+                --no-banner \
+                --log-opts="-- data/microsoft-learn.json" \
+                --report-format=json \
+                --report-path="${REPORT_PATH}" \
+                --exit-code=0
+            fi
           fi
 
           EXTRA_ARGS=()
