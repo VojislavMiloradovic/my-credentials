@@ -136,9 +136,7 @@ def apply_findings_bytes(
             new_unique_by_rule[rule_id].append(fp_bytes)
 
     added_flat: list[str] = [
-        fp.decode("utf-8")
-        for rule in ALLOWED_RULES
-        for fp in new_unique_by_rule[rule]
+        fp.decode("utf-8") for rule in ALLOWED_RULES for fp in new_unique_by_rule[rule]
     ]
     if not added_flat:
         return original, [], 0
@@ -174,9 +172,7 @@ def apply_findings_bytes(
         if sec_match is None:
             raise ValueError(f"Could not locate section header for rule '{rule_id}'")
         old_rule_count = int(sec_match.group(4))
-        new_rule_date = _bump_date(
-            sec_match.group(2), latest_date_by_rule.get(rule_id)
-        )
+        new_rule_date = _bump_date(sec_match.group(2), latest_date_by_rule.get(rule_id))
         new_sec_header = (
             sec_match.group(1)
             + new_rule_date
@@ -243,9 +239,7 @@ def main(argv: list[str] | None = None) -> int:
         description="Safely append sanitized MS Learn findings to .gitleaksignore."
     )
     parser.add_argument("--report", required=True, type=Path)
-    parser.add_argument(
-        "--ignore-file", default=Path(".gitleaksignore"), type=Path
-    )
+    parser.add_argument("--ignore-file", default=Path(".gitleaksignore"), type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--summary-file", default=None, type=Path)
     args = parser.parse_args(argv)

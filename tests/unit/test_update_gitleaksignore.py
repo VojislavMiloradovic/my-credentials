@@ -75,9 +75,14 @@ class TestUpdateGitleaksIgnore:
         assert b"\r\n" not in updated
 
         text = updated.decode("utf-8")
-        assert "(2026-07-14 through 2027-01-05). All 5 unique fingerprints (7 raw log entries)" in text
+        assert (
+            "(2026-07-14 through 2027-01-05). All 5 unique fingerprints (7 raw log entries)"
+            in text
+        )
         assert "2026-07-14..2027-01-05) (2 unique)" in text
-        assert f"{sha}:data/microsoft-learn.json:azure-storage-account-key:85999" in text
+        assert (
+            f"{sha}:data/microsoft-learn.json:azure-storage-account-key:85999" in text
+        )
         assert f"{sha}:data/microsoft-learn.json:azure-sas-signature:85970" in text
 
     def test_is_idempotent_when_findings_already_present(self):
