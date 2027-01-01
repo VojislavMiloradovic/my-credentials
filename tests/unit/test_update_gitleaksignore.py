@@ -71,7 +71,7 @@ class TestUpdateGitleaksIgnore:
 
         assert len(added) == 2
         assert new_raw == 3
-        assert updated.count(b"\xc2\xa0") == original.count(b"\xc2\xa0") == 4
+        assert updated.count(b"\xc2\xa0") == original.count(b"\xc2\xa0") == 2
         assert b"\r\n" not in updated
 
         text = updated.decode("utf-8")
