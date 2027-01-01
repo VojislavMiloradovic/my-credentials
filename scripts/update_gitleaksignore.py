@@ -57,7 +57,7 @@ def load_and_validate_findings(report_path: Path) -> list[dict]:
     if parsed is None:
         return []
     if not isinstance(parsed, list):
-        raise ValueError(f"Expected JSON array in Gitleaks report: {report_path}")
+        raise TypeError(f"Expected JSON array in Gitleaks report: {report_path}")
 
     disallowed: list[str] = []
     for item in parsed:
@@ -104,7 +104,7 @@ def _bump_date(old_date: bytes, candidate: str | None) -> bytes:
     if not candidate:
         return old_date
     cand_bytes = candidate.encode("ascii")
-    return cand_bytes if cand_bytes > old_date else old_date
+    return max(old_date, cand_bytes)
 
 
 def apply_findings_bytes(
@@ -248,7 +248,7 @@ def main(argv: list[str] | None = None) -> int:
         findings = load_and_validate_findings(args.report)
         original = args.ignore_file.read_bytes()
         updated, added, new_raw_count = apply_findings_bytes(original, findings)
-    except (OSError, ValueError, json.JSONDecodeError) as exc:
+    except (OSError, TypeError, ValueError, json.JSONDecodeError) as exc:
         print(f"[FAIL] {exc}", file=sys.stderr)
         return 1
 
