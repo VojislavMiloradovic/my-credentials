@@ -1,17 +1,20 @@
 # Complete AWS Skill Builder Credentials Archive
 
-This document represents a unified, verifiable list of all 1293 records.
+This document represents a unified, verifiable list of all 1296 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2026-12-31T03:17:05.777383+00:00 -->
+<!-- retrieved_at: 2027-01-01T01:39:08.070993+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2027-01-01 | [AI-Powered Video Advertising & Operations - Knowledge Badge Readiness Path](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan |
+| 2027-01-01 | [AWS Communication Developer Services Fundamentals - Knowledge Badge Readiness Path](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan |
+| 2027-01-01 | [AWS 云原生向量数据库的选择与最佳实践 (简体中文)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-31 | [Amazon Bedrock Data Automation (BDA)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-31 | [Amazon SageMaker JumpStart Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-12-31 | [Amazon Simple Storage Service (Amazon S3) Storage Classes Deep Dive](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |

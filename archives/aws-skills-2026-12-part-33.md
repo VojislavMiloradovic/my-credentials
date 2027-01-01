@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # AWS Skill Builder Credentials -- Part 33
 
-> **Navigation:** Prev: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-34.md](./aws-skills-2026-12-part-34.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2027-01-part-34.md](./aws-skills-2027-01-part-34.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
@@ -28,5 +28,5 @@ artifacts: complete, index
 | 2026-12-27 | [AWS‌‍‍‍‌‍‌ DevOps‍‌‍‍ Agent‌‌‌‍ –‍‍‌‍ Simply‍‍‍‌‌ Explained‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‍‍‍‍‍‌‍‍‌‍‌‌‌‍‌‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‍‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‍‌‍‌‌‍‌‍‍‍‌‌‌‍‌‌‍‌‌‌‌‌‌‍‍‍‌‍‌‌‌‍‍‌‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‌‍‍‌‌‍‍‍‍‌‍‍‍‌‍‍‍‌‌‍‍‍‍‍‌‍‍‌‍‌‌‌‍‌‍‌‌‌‌‌‍‌‌‌‍‌‍‍‍‍‍‍‌‌‍‍‍‍‍‍‍‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‍‌‍‌‌‌‌‍‍‌‌‍‌‍‍‍‍‌‍‌‍‍‌‌‍‌‌‍‌‌‍‍‍‍‌‌‌‍‍‌‌‌‍‍‌‌‍‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‍‌‍‌‍‌‌‍‍‌‍‌‍‍‌‌‌‍‌‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‍‍‍‌‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‍‍‍‍‍‍‌‌‌‍‍‍‌‌‍‍‌‍‌‌‍‍‌‌‍‍‍‍‍‌‍‌‌‍‌‌‍‍‌‌‍‍‌‍‍‍‌‍‍‌‌‌‌‌‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‍‍‌‍‍‌‌‌‌‌‌‌‌‍‍‍‍‌‍‌‍‍‍‌‌‌‌‍‍‌‌‍‌‌‌‍‌‍‌‍‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-34.md](./aws-skills-2026-12-part-34.md)
+> **Navigation:** Prev: [aws-skills-2026-12-part-32.md](./aws-skills-2026-12-part-32.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2027-01-part-34.md](./aws-skills-2027-01-part-34.md)
 
