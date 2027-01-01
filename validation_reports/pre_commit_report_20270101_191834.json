@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T13:56:11.154217+00:00",
+  "timestamp": "2027-01-01T19:18:36.854912+00:00",
   "summary": {
     "total": 120,
     "passed": 120,
@@ -8,19 +8,19 @@
   },
   "platforms": {
     "microsoft-learn": {
-      "source_records": 5701,
-      "archive_complete_records": 5146,
-      "index_total": 5146,
-      "readme_count": 38462,
-      "jsonld_count": 5146,
-      "llms_txt_count": 38462,
+      "source_records": 5702,
+      "archive_complete_records": 5147,
+      "index_total": 5147,
+      "readme_count": 38483,
+      "jsonld_count": 5147,
+      "llms_txt_count": 38483,
       "llms_full_count": 1,
       "retired_in_source": 2,
       "retired_in_archive": 1,
       "retired_in_jsonld": 1,
       "latest_record_date_source": null,
-      "latest_record_date_archive": "2026-12-27T00:00:00+00:00",
-      "latest_record_date_jsonld": "2026-12-27T00:00:00+00:00"
+      "latest_record_date_archive": "2027-01-01T00:00:00+00:00",
+      "latest_record_date_jsonld": "2027-01-01T00:00:00+00:00"
     },
     "google-skills": {
       "source_records": 509,
@@ -104,8 +104,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 5701,
-      "message": "Source snapshot has 5701 records (2 retired)",
+      "actual": 5702,
+      "message": "Source snapshot has 5702 records (2 retired)",
       "severity": "warning"
     },
     {
@@ -158,8 +158,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 5146,
-      "message": "Complete archive has 5146 records (1 retired)",
+      "actual": 5147,
+      "message": "Complete archive has 5147 records (1 retired)",
       "severity": "error"
     },
     {
@@ -212,8 +212,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 5146,
-      "message": "Index reports 5146 total records",
+      "actual": 5147,
+      "message": "Index reports 5147 total records",
       "severity": "error"
     },
     {
@@ -266,8 +266,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 38462,
-      "message": "README reports 38462 records",
+      "actual": 38483,
+      "message": "README reports 38483 records",
       "severity": "error"
     },
     {
@@ -320,8 +320,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 5146,
-      "message": "JSON-LD has 5146 credentials (1 retired)",
+      "actual": 5147,
+      "message": "JSON-LD has 5147 credentials (1 retired)",
       "severity": "error"
     },
     {
@@ -427,9 +427,9 @@
       "check": "feed_json_count_parity",
       "platform": null,
       "passed": true,
-      "expected": 12156,
-      "actual": "totalCount=12156, items=12156",
-      "message": "credentials.feed.json matches JSON-LD count (12156)",
+      "expected": 12157,
+      "actual": "totalCount=12157, items=12157",
+      "message": "credentials.feed.json matches JSON-LD count (12157)",
       "severity": "error"
     },
     {
@@ -442,7 +442,7 @@
         "google-developer": 1859,
         "google-skills": 509,
         "linkedin-certifications": 2431,
-        "microsoft-learn": 5146
+        "microsoft-learn": 5147
       },
       "actual": {
         "aws-skills": 1296,
@@ -450,7 +450,7 @@
         "google-developer": 1859,
         "google-skills": 509,
         "linkedin-certifications": 2431,
-        "microsoft-learn": 5146
+        "microsoft-learn": 5147
       },
       "message": "credentials.feed.json per-platform counts match JSON-LD",
       "severity": "error"
@@ -470,7 +470,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.feed.json has 12156 globally unique ids",
+      "message": "credentials.feed.json has 12157 globally unique ids",
       "severity": "error"
     },
     {
@@ -486,9 +486,9 @@
       "check": "feed_ndjson_parity",
       "platform": null,
       "passed": true,
-      "expected": 12156,
-      "actual": 12156,
-      "message": "credentials.ndjson has 12156 records matching JSON-LD",
+      "expected": 12157,
+      "actual": 12157,
+      "message": "credentials.ndjson has 12157 records matching JSON-LD",
       "severity": "error"
     },
     {
@@ -497,7 +497,7 @@
       "passed": true,
       "expected": "0 empty ids and 0 duplicate id groups",
       "actual": "empty=0, duplicate_groups=0",
-      "message": "credentials.ndjson has 12156 globally unique ids",
+      "message": "credentials.ndjson has 12157 globally unique ids",
       "severity": "error"
     },
     {
@@ -513,9 +513,9 @@
       "check": "feed_snapshot_integrity",
       "platform": null,
       "passed": true,
-      "expected": "contentHash=ccca48ed6947007f... with compatibilityPolicy",
-      "actual": "snapshotId=2.0:ccca48ed6947007f, contentHash=ccca48ed6947007f..., hasPolicy=True",
-      "message": "credentials.feed.json snapshotId (2.0:ccca48ed6947007f) and contentHash verified",
+      "expected": "contentHash=f0fb2b60c7b71fde... with compatibilityPolicy",
+      "actual": "snapshotId=2.0:f0fb2b60c7b71fde, contentHash=f0fb2b60c7b71fde..., hasPolicy=True",
+      "message": "credentials.feed.json snapshotId (2.0:f0fb2b60c7b71fde) and contentHash verified",
       "severity": "error"
     },
     {
@@ -540,9 +540,9 @@
       "check": "l1_jsonld_source_hash_parity",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": 5146,
-      "actual": 5146,
-      "message": "L1->JSON-LD sourceHash parity verified (5146 records)",
+      "expected": 5147,
+      "actual": 5147,
+      "message": "L1->JSON-LD sourceHash parity verified (5147 records)",
       "severity": "error"
     },
     {
@@ -595,8 +595,8 @@
       "platform": "microsoft-learn",
       "passed": true,
       "expected": "> 0",
-      "actual": 38462,
-      "message": "llms.txt reports 38462 records",
+      "actual": 38483,
+      "message": "llms.txt reports 38483 records",
       "severity": "error"
     },
     {
@@ -728,45 +728,45 @@
       "check": "count_consistency_complete_vs_index",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": 5146,
-      "actual": 5146,
-      "message": "complete vs index (L2_published, 1:1_pass_through): complete=5146 vs index=5146 [OK]",
+      "expected": 5147,
+      "actual": 5147,
+      "message": "complete vs index (L2_published, 1:1_pass_through): complete=5147 vs index=5147 [OK]",
       "severity": "error"
     },
     {
       "check": "count_consistency_readme_vs_llms_txt",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": 38462,
-      "actual": 38462,
-      "message": "readme vs llms_txt (L3_display, compute_display_metrics): readme=38462 vs llms_txt=38462 [OK]",
+      "expected": 38483,
+      "actual": 38483,
+      "message": "readme vs llms_txt (L3_display, compute_display_metrics): readme=38483 vs llms_txt=38483 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L0_raw_to_L1_normalized",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": "5701 (transform: extract_achievements_dedupe_by_id)",
-      "actual": 5146,
-      "message": "Declared transform L0_raw -> L1_normalized (extract_achievements_dedupe_by_id): 5701 -> 5146 [OK]",
+      "expected": "5702 (transform: extract_achievements_dedupe_by_id)",
+      "actual": 5147,
+      "message": "Declared transform L0_raw -> L1_normalized (extract_achievements_dedupe_by_id): 5702 -> 5147 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L2_published",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": "5146 (transform: 1:1_pass_through)",
-      "actual": 5146,
-      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 5146 -> 5146 [OK]",
+      "expected": "5147 (transform: 1:1_pass_through)",
+      "actual": 5147,
+      "message": "Declared transform L1_normalized -> L2_published (1:1_pass_through): 5147 -> 5147 [OK]",
       "severity": "error"
     },
     {
       "check": "declared_transform_L1_normalized_to_L3_display",
       "platform": "microsoft-learn",
       "passed": true,
-      "expected": "5146 (transform: compute_display_metrics)",
-      "actual": 38462,
-      "message": "Declared transform L1_normalized -> L3_display (compute_display_metrics): 5146 -> 38462 [OK]",
+      "expected": "5147 (transform: compute_display_metrics)",
+      "actual": 38483,
+      "message": "Declared transform L1_normalized -> L3_display (compute_display_metrics): 5147 -> 38483 [OK]",
       "severity": "error"
     },
     {
@@ -1232,7 +1232,7 @@
       "passed": true,
       "expected": "within 30 days",
       "actual": "0 days",
-      "message": "Latest record dates span 0 days across artifacts (2026-12-27 to 2026-12-27)",
+      "message": "Latest record dates span 0 days across artifacts (2027-01-01 to 2027-01-01)",
       "severity": "warning"
     },
     {
