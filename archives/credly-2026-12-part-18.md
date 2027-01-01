@@ -2,7 +2,7 @@
 archive_platform: Credly Verified Credentials
 chunk_part: 18 of 18
 date_range: 2026-12-28 to 2026-12-31
-total_entries: 9
+total_entries: 10
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/credly-2026-12-part-18.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-31 | [AWS Knowledge: Architecting Vector Databases - Training Badge](https://www.credly.com/badges/e7ccb05e-9d5d-48f6-9977-4e4b810a8757/public_url) | Amazon Web Services Training and Certification | Credly Verified Badge |
 | 2026-12-31 | [Academy Accreditation - Analytics Fundamentals](https://www.credential.net/af0b938f-96e9-4d1f-99c3-c87510d0ffd9) | Databricks Academy | Credly External Badge |
 | 2026-12-31 | [Knowledge Badge - SQL Programming and Procedural Logic](https://www.credential.net/ed0eea41-db3e-46bb-8703-a3d97e42150c) | Databricks Academy | Credly External Badge |
 | 2026-12-30 | [Knowledge Badge - Architecting Data Warehouses for Large-Scale Deployments](https://www.credential.net/ea790230-7934-4b57-8620-8ce1bc094648) | Databricks Academy | Credly External Badge |
