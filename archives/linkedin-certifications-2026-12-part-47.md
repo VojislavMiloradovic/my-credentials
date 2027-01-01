@@ -2,7 +2,7 @@
 archive_platform: LinkedIn Certifications
 chunk_part: 47 of 52
 date_range: 2026-11 to 2026-12
-total_entries: 52
+total_entries: 51
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-47.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,25 +15,24 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Creating R Visualizations in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudip-bylad-sugon-rygah-cegah) |
-| 2026-12 | **Creating and Working with Custom Widgets in SAP Analytics Cloud Stories** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xotuv-tuhuv-hobib-lalat-vulet) |
-| 2026-12 | **Networking Devices and Initial Configuration** | Cisco | [Verify Record](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile) |
-| 2026-12 | **Knowledge Badge -  Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
-| 2026-12 | **SAP S/4HANA EHS - Environment Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev) |
-| 2026-12 | **SAP Ariba Supplier Management: Configuration and Administration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg) |
-| 2026-12 | **Getting Started with Basic Configuration in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg) |
-| 2026-12 | **Setting Up the Core Configuration for Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetot-ninuh-higyr-herog-nyrik) |
-| 2026-12 | **Working with Payment Manager and Processing Invoices in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xirah-gesit-lefuc-nukyr-medid) |
-| 2026-12 | **Setting Up Optional Configurations in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xibyv-hubif-cotik-tutal-magyt) |
-| 2026-12 | **Working with Payment Manager for Check Payments in SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamuv-nemam-luhav-gumyt-decaf) |
-| 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh) |
-| 2026-12 | **Working with Payment Manager for Virtual Card Payments SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik) |
-| 2026-12 | **Knowledge Badge - Deploy Workloads with Lakeflow Jobs** | Databricks | [Verify Record](https://credentials.databricks.com/dade23f3-1e43-4de1-b05f-11f4438d7253) |
-| 2026-12 | **Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
 | 2026-12 | **Knowledge Badge - DevOps Essentials for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/3cb4ab95-d514-4433-8110-f68c9d8b3425) |
 | 2026-12 | **Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/5f0fd87c-8f49-4929-a933-6340090b3d5b) |
 | 2026-12 | **Knowledge Badge -  Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
 | 2026-12 | **Knowledge Badge - Databricks Performance Optimization** | Databricks | [Verify Record](https://credentials.databricks.com/c7d838cd-f910-434f-8d4e-b38207782b34) |
+| 2026-12 | **Knowledge Badge - Automated Deployment with Declarative Automation Bundles** | Databricks | [Verify Record](https://credentials.databricks.com/890d9589-89a3-43c7-a9d8-bead799464e5) |
+| 2026-12 | **Academy Accreditation - Data Governance Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa) |
+| 2026-12 | **Knowledge Badge - Data Interoperability with Unity Catalog** | Databricks | [Verify Record](https://credentials.databricks.com/720d6644-c7d9-4623-a71f-ef8bca209f8c) |
+| 2026-12 | **Knowledge Badge - Building Semantic Models in Databricks with UC Metric Views** | Databricks | [Verify Record](https://credentials.databricks.com/390949e0-d34e-4deb-b38b-04b710b2a384) |
+| 2026-12 | **Knowledge Badge - Architecting Data Warehouses for Large-Scale Deployments** | Databricks | [Verify Record](https://credentials.databricks.com/ea790230-7934-4b57-8620-8ce1bc094648) |
+| 2026-12 | **Knowledge Badge - SQL Programming and Procedural Logic** | Databricks | [Verify Record](https://credentials.databricks.com/ed0eea41-db3e-46bb-8703-a3d97e42150c) |
+| 2026-12 | **Academy Accreditation - Analytics Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/af0b938f-96e9-4d1f-99c3-c87510d0ffd9) |
+| 2026-12 | **Getting Started with Basic Configuration in Concur Expense, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xunad-nimac-myfid-bahub-recyb) |
+| 2026-12 | **Setting Up the Core Configuration in Concur Expense, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xofyp-redaf-rinur-punuv-denyh) |
+| 2026-12 | **Working with the Payment Manager and Processing Expense Reports in Concur Expense, Standard Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/ximyp-kuhad-sehyc-negyc-mygim) |
+| 2026-12 | **Setting Up Optional Configurations in Concur Expense, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xytav-gumuh-polis-vapil-dasun) |
+| 2026-12 | **Working with Payment Manager for Check Payments in SAP Concur Invoice, professional edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyrab-camof-nober-lalal-lesok) |
+| 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, professional edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xymub-ruben-pinyf-binut-vekyf) |
+| 2026-12 | **Working with Payment Manager for Virtual Card Payments in SAP Concur Invoice, professional edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xoduf-pikah-gupag-puket-memul) |
 | 2026-11 | **Understand Your Google Cloud Costs** | Google | [Verify Record](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29320786?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) |
 | 2026-11 | **SQL and Relational Databases 101** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/b6c4f284b1e44b3e908099e266a202e3) |
 | 2026-11 | **Data Science Foundations - Level 1** | IBM | [Verify Record](https://www.credly.com/badges/8b535dbd-76db-4713-9e2e-1137abe99da0/linked_in_profile) |

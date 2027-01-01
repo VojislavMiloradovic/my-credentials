@@ -7,7 +7,7 @@
 <!-- artifacts: complete, index -->
 
 
-<!-- retrieved_at: 2026-12-30T14:03:55.645113+00:00 -->
+<!-- retrieved_at: 2027-01-01T13:55:59.397184+00:00 -->
 
 
 
@@ -15,26 +15,26 @@ This directory provides chunked, AI-readable historical records for LinkedIn Cer
 
 ## Archive Overview
 
-- **Total Records Archived:** 2409
-- **Monolithic File Size:** ~475.13 KB (164,941 tokens)
+- **Total Records Archived:** 2431
+- **Monolithic File Size:** ~479.14 KB (166,200 tokens)
 - **Total Chunk Parts:** 52 chunk(s)
 
 ### Monolithic Archive (Complete)
 
 | File Name | Size (KB) | Tokens | Recommended For | Direct Raw URL |
 | :--- | :---: | :---: | :--- | :--- |
-| [`linkedin-certifications-complete.md`](./linkedin-certifications-complete.md) | 475.13 KB | 164,941 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-complete.md) |
+| [`linkedin-certifications-complete.md`](./linkedin-certifications-complete.md) | 479.14 KB | 166,200 | Large Context Windows (>100k tokens) | [Raw Link](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-complete.md) |
 
 ### Chunked Archive Parts (~10 KB Slices)
 
 | Part | File Name | Date Range | Entries | Size (KB) | Tokens | Direct Raw URL |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| Part 52 | [`linkedin-certifications-2026-12-part-52.md`](./linkedin-certifications-2026-12-part-52.md) | `2026-12 to 2026-12` | 22 | 4.59 KB | 1,436 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-52.md) |
-| Part 51 | [`linkedin-certifications-2026-12-part-51.md`](./linkedin-certifications-2026-12-part-51.md) | `2026-12 to 2026-12` | 49 | 10.27 KB | 3,263 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-51.md) |
-| Part 50 | [`linkedin-certifications-2026-12-part-50.md`](./linkedin-certifications-2026-12-part-50.md) | `2026-12 to 2026-12` | 40 | 10.36 KB | 3,249 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-50.md) |
-| Part 49 | [`linkedin-certifications-2026-12-part-49.md`](./linkedin-certifications-2026-12-part-49.md) | `2026-12 to 2026-12` | 48 | 10.21 KB | 3,209 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md) |
-| Part 48 | [`linkedin-certifications-2026-12-part-48.md`](./linkedin-certifications-2026-12-part-48.md) | `2026-12 to 2026-12` | 53 | 10.28 KB | 3,207 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md) |
-| Part 47 | [`linkedin-certifications-2026-12-part-47.md`](./linkedin-certifications-2026-12-part-47.md) | `2026-11 to 2026-12` | 52 | 10.32 KB | 3,362 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-47.md) |
+| Part 52 | [`linkedin-certifications-2027-01-part-52.md`](./linkedin-certifications-2027-01-part-52.md) | `2026-12 to 2027-01` | 48 | 8.86 KB | 2,803 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2027-01-part-52.md) |
+| Part 51 | [`linkedin-certifications-2026-12-part-51.md`](./linkedin-certifications-2026-12-part-51.md) | `2026-12 to 2026-12` | 42 | 10.21 KB | 3,233 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-51.md) |
+| Part 50 | [`linkedin-certifications-2026-12-part-50.md`](./linkedin-certifications-2026-12-part-50.md) | `2026-12 to 2026-12` | 43 | 10.15 KB | 3,173 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-50.md) |
+| Part 49 | [`linkedin-certifications-2026-12-part-49.md`](./linkedin-certifications-2026-12-part-49.md) | `2026-12 to 2026-12` | 49 | 10.33 KB | 3,211 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-49.md) |
+| Part 48 | [`linkedin-certifications-2026-12-part-48.md`](./linkedin-certifications-2026-12-part-48.md) | `2026-12 to 2026-12` | 53 | 10.29 KB | 3,233 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-48.md) |
+| Part 47 | [`linkedin-certifications-2026-12-part-47.md`](./linkedin-certifications-2026-12-part-47.md) | `2026-11 to 2026-12` | 51 | 10.2 KB | 3,332 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-47.md) |
 | Part 46 | [`linkedin-certifications-2026-11-part-46.md`](./linkedin-certifications-2026-11-part-46.md) | `2026-11 to 2026-11` | 53 | 10.32 KB | 3,312 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-11-part-46.md) |
 | Part 45 | [`linkedin-certifications-2026-11-part-45.md`](./linkedin-certifications-2026-11-part-45.md) | `2026-11 to 2026-11` | 47 | 10.21 KB | 3,218 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-11-part-45.md) |
 | Part 44 | [`linkedin-certifications-2026-11-part-44.md`](./linkedin-certifications-2026-11-part-44.md) | `2026-11 to 2026-11` | 54 | 10.32 KB | 3,363 | [Raw URL](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-11-part-44.md) |

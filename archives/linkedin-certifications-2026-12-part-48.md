@@ -15,21 +15,6 @@ artifacts: complete, index
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
-| 2026-12 | **Configuring Global Settings for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepos-colol-dakon-tilan-godub) |
-| 2026-12 | **Deep-dive into SAP Integration Suite Managed Gateway for Spend Management and SAP Business Network - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xofed-bocyb-pigic-fyton-kufyv) |
-| 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course  Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
-| 2026-12 | **Content-based Routing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavas-ralol-cimek-dygeb-caler) |
-| 2026-12 | **Configuring General Settings  AddOn for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyp-gybyp-bobuh-mukut-kamem) |
-| 2026-12 | **Configure SAP Ariba Procurement Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucol-pesob-nycos-notet-fuhin) |
-| 2026-12 | **Configure SAP Ariba Sourcing Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabyc-tuseg-furor-cofep-hogat) |
-| 2026-12 | **Configure Supplier Lifecycle and Performance (SLP) Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xatof-detes-limus-pumyb-sofac) |
-| 2026-12 | **Configuring SAP Business Network Outbound IDOC Transaction Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xorut-munyf-tyhok-tahan-natet) |
-| 2026-12 | **Configure SAP Business Network Proxy Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivih-puris-gemuv-robyg-sanyv) |
-| 2026-12 | **Configuring SAP Ariba Strategic Sourcing Transaction Data Integration** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeguh-litus-gicil-kosar-litep) |
-| 2026-12 | **Calculating Selected GHG Scope Emissions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xysil-temap-hepoc-dutel-lylon) |
-| 2026-12 | **Identifying decarbonization hotspots in Corporate Carbon Footprint** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xivev-gycal-kasec-hasun-vadih) |
-| 2026-12 | **Academy Accreditation - AI Agent Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/fc1bdebb-b833-4d36-869d-de66616a4c53) |
-| 2026-12 | **Academy Accreditation - AWS Databricks Platform Architect** | Databricks | [Verify Record](https://credentials.databricks.com/6cf47461-984f-47a6-979e-ec17f6a94c64) |
 | 2026-12 | **Academy Accreditation - Azure Databricks Platform Architect** | Databricks | [Verify Record](https://credentials.databricks.com/efb13290-156d-447d-a7c9-5b78a368e2cf) |
 | 2026-12 | **Academy Accreditation - Databricks Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/b7032af2-9dad-4879-994c-ee6970d443a2) |
 | 2026-12 | **Academy Accreditation - Generative AI Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/e4c8f16f-8d12-4570-9830-1ac5ea98e2bf) |
@@ -68,6 +53,21 @@ artifacts: complete, index
 | 2026-12 | **Configuring a New Strategic Sourcing Realm - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohec-hirop-nonup-codel-pohah) |
 | 2026-12 | **Designing SAP Analytics Cloud Extended Stories - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xelif-nycof-botag-maban-hicet) |
 | 2026-12 | **Optimizing Performance in SAP Analytics Cloud Story Design - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitip-galob-sysup-vorak-lavek) |
+| 2026-12 | **Creating R Visualizations in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudip-bylad-sugon-rygah-cegah) |
+| 2026-12 | **Creating and Working with Custom Widgets in SAP Analytics Cloud Stories** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xotuv-tuhuv-hobib-lalat-vulet) |
+| 2026-12 | **Networking Devices and Initial Configuration** | Cisco | [Verify Record](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile) |
+| 2026-12 | **Knowledge Badge -  Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
+| 2026-12 | **SAP S/4HANA EHS - Environment Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev) |
+| 2026-12 | **SAP Ariba Supplier Management: Configuration and Administration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg) |
+| 2026-12 | **Getting Started with Basic Configuration in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg) |
+| 2026-12 | **Setting Up the Core Configuration for Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetot-ninuh-higyr-herog-nyrik) |
+| 2026-12 | **Working with Payment Manager and Processing Invoices in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xirah-gesit-lefuc-nukyr-medid) |
+| 2026-12 | **Setting Up Optional Configurations in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xibyv-hubif-cotik-tutal-magyt) |
+| 2026-12 | **Working with Payment Manager for Check Payments in SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xamuv-nemam-luhav-gumyt-decaf) |
+| 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh) |
+| 2026-12 | **Working with Payment Manager for Virtual Card Payments SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik) |
+| 2026-12 | **Knowledge Badge - Deploy Workloads with Lakeflow Jobs** | Databricks | [Verify Record](https://credentials.databricks.com/dade23f3-1e43-4de1-b05f-11f4438d7253) |
+| 2026-12 | **Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md)

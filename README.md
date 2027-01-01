@@ -175,24 +175,24 @@ Showing latest 10 of 915 credentials. View full dataset via [Platform Archive In
 
 | Metric | Count |
 | :--- | :--- |
-| **Total External Certifications Verified** | 2,409 |
+| **Total External Certifications Verified** | 2,431 |
 
 #### Recent Certifications
 
-Showing latest 10 items. View the full dataset via [Platform Archive Index](./archives/linkedin-certifications-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-index.md)), latest slice [Latest Slice](./archives/linkedin-certifications-2026-12-part-52.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2026-12-part-52.md)), or [Monolithic Complete File](./archives/linkedin-certifications-complete.md).
+Showing latest 10 items. View the full dataset via [Platform Archive Index](./archives/linkedin-certifications-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-index.md)), latest slice [Latest Slice](./archives/linkedin-certifications-2027-01-part-52.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/linkedin-certifications-2027-01-part-52.md)), or [Monolithic Complete File](./archives/linkedin-certifications-complete.md).
 
 | Date Completed | Certification Title | Issuing Authority | Verification Reference |
 | :---: | :--- | :--- | :--- |
+| *2027-01* | **AWS Knowledge: Architecting Vector Databases - Training Badge** | Amazon Web Services (AWS) | [Verify Record](https://www.credly.com/badges/e7ccb05e-9d5d-48f6-9977-4e4b810a8757/linked_in_profile) |
+| *2027-01* | **Introducing Greenhouse Gas (GHG) Protocol and Corporate Carbon Footprint Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiban-gicys-muviv-mebap-batyr) |
+| *2027-01* | **Introducing to SAP Sustainability Footprint Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutoc-gefet-damon-tulen-gobum) |
+| *2027-01* | **Configuring SAP Sustainability Footprint Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xehiv-pinut-resid-tadum-fafeh) |
+| *2027-01* | **Calculating GHG Scope 1, Scope 2, Scope 3 Emissions with Business Activities** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvuv-subus-gicop-nenef-nilam) |
+| *2027-01* | **Releasing GHG data to corporate steering in SAP Sustainability Control Tower** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xapyg-bosyv-vemuf-hacet-dogyh) |
+| *2027-01* | **Implementing Variant Configuration in SAP S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xulik-lodoc-vynuc-gimof-livit) |
+| *2027-01* | **Configuring Variant Configuration in SAP S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xukyc-toval-popyf-pekub-voryn) |
 | *2026-12* | **Fundamentals of Javascript through rock-paper-scissors** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/07fd40ec2bb94673aff2ffbd66d424ec) |
 | *2026-12* | **Getting Started with Machine Learning with PyTorch** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/c185197c344c4fe6ad3d52bdbe69462a) |
-| *2026-12* | **Precise Predictions: Classification for Flower and Tumors** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/8f2f019c8aec4068968754a833d97e3e) |
-| *2026-12* | **Combining Machine Learning and Rules for Cybersecurity** | Cognitive Class | [Verify Record](https://courses.cognitiveclass.ai/certificates/03a8c79340de4627b870474840db8460) |
-| *2026-12* | **Data Science with Scala** | IBM | [Verify Record](https://www.credly.com/badges/4525ed58-8c2d-4339-ba5f-a4423dc10878/linked_in_profile) |
-| *2026-12* | **Applying Business Processes in Logistics Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xesak-dypyl-disem-fisuh-canif) |
-| *2026-12* | **Learning to Use SAP LeanIX for Successful Enterprise Architecture** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xovad-banak-cucuh-figem-hosus) |
-| *2026-12* | **Mastering Advanced SAP LeanIX Knowledge for Enterprise Architecture Success** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xameb-tufec-gugyc-lygam-tirin) |
-| *2026-12* | **SAP Master Data Governance on SAP S/4HANA - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xocup-dipes-velut-rygus-cuduc) |
-| *2026-12* | **Master Data Governance on S/4HANA** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeseb-hykev-celas-pelug-lubag) |
 <!-- LINKEDIN_END -->
 
 
