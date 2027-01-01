@@ -1,12 +1,13 @@
 # Acknowledged historical Gitleaks findings from pre-sanitization raw-upload commits
-# (2026-07-14 through 2026-12-27). All 84 unique fingerprints (116 raw log entries)
+# (2026-07-14 through 2027-01-01). All 86 unique fingerprints (119 raw log entries)
 # are already removed/sanitized from main. New commits containing any secret—even
 # matching the same patterns—will still fail Gitleaks.
 #
 # NOTE: Eight google-xsrf-token fingerprints contain literal UTF-8 non-breaking spaces
 # (U+00A0) matching the historical filename; preserve this file's bytes verbatim.
 
-# azure-storage-account-key: Historical MS Learn lab transcript AccountKey (already pruned from main; 2026-07-14..2026-12-27) (32 unique)
+# azure-storage-account-key: Historical MS Learn lab transcript AccountKey (already pruned from main; 2026-07-14..2027-01-01) (33 unique)
+604a919c4b981d1fed6c16f474cd14b6d46737ca:data/microsoft-learn.json:azure-storage-account-key:85907
 81f3f5b6be9f21aeb2aa72b55414faf2b17bfec8:data/microsoft-learn.json:azure-storage-account-key:85892
 e3f6d7e6bbaf4b7bf1e31fe848f9273093619c9b:data/microsoft-learn.json:azure-storage-account-key:85607
 a0bc8ee3a95b2bb3d807eeaa3bf51ed4cbbcba36:data/microsoft-learn.json:azure-storage-account-key:85547
@@ -40,7 +41,8 @@ c641c8d39e4c929f3a8c77a1255b58c51b90712c:data/microsoft-learn.json:azure-storage
 2b8bcf64fb196891391a98bfe1100ad51377bcad:data/microsoft-learn.json:azure-storage-account-key:71903
 605218909b7f4fbb3dc1cc50e7fe781244e4ab5c:data/microsoft-learn.json:azure-storage-account-key:77177
 
-# azure-sas-signature: Historical MS Learn lab transcript SAS signature (already pruned from main; 2026-07-14..2026-12-27) (35 unique)
+# azure-sas-signature: Historical MS Learn lab transcript SAS signature (already pruned from main; 2026-07-14..2027-01-01) (36 unique)
+604a919c4b981d1fed6c16f474cd14b6d46737ca:data/microsoft-learn.json:azure-sas-signature:85883
 81f3f5b6be9f21aeb2aa72b55414faf2b17bfec8:data/microsoft-learn.json:azure-sas-signature:85868
 e3f6d7e6bbaf4b7bf1e31fe848f9273093619c9b:data/microsoft-learn.json:azure-sas-signature:85583
 a0bc8ee3a95b2bb3d807eeaa3bf51ed4cbbcba36:data/microsoft-learn.json:azure-sas-signature:85523
