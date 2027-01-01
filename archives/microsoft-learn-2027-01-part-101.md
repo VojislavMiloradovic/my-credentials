@@ -1,9 +1,9 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 101 of 101
-date_range: 2026-12-10 to 2026-12-27
+date_range: 2026-12-10 to 2027-01-01
 total_entries: 44
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2027-01-part-101.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
@@ -15,6 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Build Copilot UX components with the SharePoint Framework** | Modules | 2027-01-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/sharepoint-spfx-copilot-ux-components/) |
+| **Extend Microsoft SharePoint – Associate** | Learningpaths | 2027-01-01 | [Verify](https://learn.microsoft.com/en-us/training/paths/m365-sharepoint-associate/) |
 | **Create AI-powered images with Cocreator in Paint on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-images-cocreator-paint/) |
 | **Explore creative workflows with Surface Laptop Ultra** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-laptop-ultra-creative/) |
 | **Explore Copilot Managed Runtime** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-copilot-managed-runtime/) |
@@ -57,8 +59,6 @@ artifacts: complete, index
 | **Manage Azure IaaS VM fleet updates with Azure Update Manager** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-update-strategy/) |
 | **Introduction to Azure AI Gateway** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/intro-azure-ai-gateway/) |
 | **Determine Active Directory Certificate Services post-quantum readiness** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-post-quantum-readiness/) |
-| **Implement semiautomated tests for Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-semiautomated-tests/) |
-| **Test and monitor Application Language code** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/test-and-monitor-al-code/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-12-part-100.md](./microsoft-learn-2026-12-part-100.md) | [Index](./microsoft-learn-index.md) | Next: None

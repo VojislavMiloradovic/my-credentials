@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Design and manage Active Directory Certificate Services certificate templates** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-manage-certificate-templates/) |
 | **Build your first agent in Microsoft 365 Copilot Chat** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-copilot-agent/) |
 | **Perform advanced searches in mPower Clinical Analytics** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/mpower-clinical-analytics-perform-advanced-searches/) |
 | **Introduction to Microsoft AI models** | Learningpaths | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/paths/microsoft-ai/) |
@@ -49,8 +50,8 @@ artifacts: complete, index
 | **Organize data with arrays and lists in C#** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-arrays-lists/) |
 | **Build an AI-supported coaching workflow** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/building-ai-supported-coaching-workflow/) |
 | **AI basics for job coaches** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/ai-basics-for-job-coaches/) |
-| **AI for people with intellectual and developmental disabilities** | Learningpaths | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/paths/ai-people-intellectual-developmental-disabilities/) |
 | **Use AI to communicate** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/use-ai-to-communicate/) |
+| **AI for people with intellectual and developmental disabilities** | Learningpaths | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/paths/ai-people-intellectual-developmental-disabilities/) |
 | **Use AI to plan your day** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/use-ai-plan-your-day/) |
 | **How AI can help with work and school** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/how-ai-can-help-work-school/) |
 | **What is Artificial Intelligence (AI)?** | Modules | 2026-09-30 | [Verify](https://learn.microsoft.com/en-us/training/modules/what-is-artificial-intelligence/) |
@@ -66,7 +67,6 @@ artifacts: complete, index
 | **Deploy and manage apps on Azure Container Apps** | Learningpaths | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/deploy-manage-apps-azure-container-apps/) |
 | **Run AI-generated code securely in Azure Container Apps dynamic sessions** | Modules | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/dynamic-sessions-azure-container-apps/) |
 | **Manage usage and cost for agents in Microsoft Copilot Studio** | Modules | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-usage-cost-agents-copilot-studio/) |
-| **Surface for Business Accreditation 2026-2027** | Learningpaths | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/surface-for-business-accreditation-2027/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-09-part-95.md](./microsoft-learn-2026-09-part-95.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-10-part-97.md](./microsoft-learn-2026-10-part-97.md)

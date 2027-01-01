@@ -1,7 +1,7 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 98 of 101
-date_range: 2026-10-11 to 2026-10-15
+date_range: 2026-10-11 to 2026-10-23
 total_entries: 55
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-10-part-98.md
 layer: L2_published
@@ -15,6 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Restrict unauthorized code execution with Code Integrity policies on Windows Server** | Modules | 2026-10-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/app-control-windows-server/) |
+| **Extend Dataverse with code and Azure compute** | Learningpaths | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/paths/extend-dataverse-code-azure/) |
 | **Get started with Microsoft Power Platform development** | Modules | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-power-platform-development/) |
 | **Build professional Power Apps experiences** | Learningpaths | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/paths/build-power-apps-experiences/) |
 | **Build reusable controls with Power Apps component framework** | Modules | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-power-apps-component-framework-code-components/) |
@@ -62,14 +64,12 @@ artifacts: complete, index
 | **Distributed computing on the cloud: GraphLab** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-analytics-engines-graphlab/) |
 | **Distributed computing on the cloud: MapReduce** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-analytics-engines-mapreduce/) |
 | **What is distributed programming?** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-distributed-programming-introduction/) |
-| **Case studies: NoSQL databases and cloud object storage** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-case-study-nosql-databases/) |
 | **Cloud storage** | Learningpaths | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/paths/cmu-cloud-computing-cloud-storage/) |
+| **Case studies: NoSQL databases and cloud object storage** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-case-study-nosql-databases/) |
 | **Case studies: Distributed file systems** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-case-study-distributed-file-systems/) |
 | **Cloud storage overview** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-cloud-storage/) |
 | **Cloud computing basics for developers** | Learningpaths | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/paths/cmu-cloud-developer-basics/) |
 | **Cloud management** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-data-center-cloud-service/) |
-| **Datacenter components** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-data-center-design/) |
-| **Datacenter trends in cloud computing** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-data-centers/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-10-part-97.md](./microsoft-learn-2026-10-part-97.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md)

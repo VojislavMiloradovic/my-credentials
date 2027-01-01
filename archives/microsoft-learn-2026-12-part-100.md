@@ -11,12 +11,14 @@ artifacts: complete, index
 
 # microsoft-learn -- Part 100
 
-> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-101.md](./microsoft-learn-2026-12-part-101.md) | [Complete Archive](./microsoft-learn-complete.md)
+> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2027-01-part-101.md](./microsoft-learn-2027-01-part-101.md) | [Complete Archive](./microsoft-learn-complete.md)
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
-| **Develop codeunits in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/develop-codeunits/) |
+| **Implement semiautomated tests for Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-semiautomated-tests/) |
+| **Test and monitor Application Language code** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/test-and-monitor-al-code/) |
 | **Develop objects by using Application Language** | Learningpaths | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/paths/develop-objects-by-using-al/) |
+| **Develop codeunits in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/develop-codeunits/) |
 | **Create and manage entitlement and permission set objects in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-manage-entitlement/) |
 | **Build and extend reports in Business Central** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/build-extend-reports/) |
 | **Get started with Microsoft Agent 365** | Modules | 2026-12-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/microsoft-agent-365/) |
@@ -64,9 +66,7 @@ artifacts: complete, index
 | **Welcome to Dragon Copilot for radiologists** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/dragon-radiologists-welcome/) |
 | **Configure and validate agents in Microsoft Perception** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/perception-agentic-security-configure-validate-agents/) |
 | **Optimize business value of usage-based AI** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-business-value-usage-based-ai/) |
-| **Understand AI spend and measure value in Microsoft 365** | Learningpaths | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/paths/understand-ai-spend-measure-value/) |
-| **Investigate detected threats and plan a response in Microsoft Perception** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/perception-agentic-security-investigate-plan-response/) |
 
 ---
-> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-101.md](./microsoft-learn-2026-12-part-101.md)
+> **Navigation:** Prev: [microsoft-learn-2026-11-part-99.md](./microsoft-learn-2026-11-part-99.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2027-01-part-101.md](./microsoft-learn-2027-01-part-101.md)
 

@@ -2,7 +2,7 @@
 archive_platform: microsoft-learn
 chunk_part: 97 of 101
 date_range: 2026-10-02 to 2026-10-11
-total_entries: 51
+total_entries: 52
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-10-part-97.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Datacenter components** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-data-center-design/) |
+| **Datacenter trends in cloud computing** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-data-centers/) |
 | **Economics of cloud computing** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-cloud-economics/) |
 | **Foundations of cloud computing for developers** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-cloud-computing-overview/) |
 | **Storage and network virtualization** | Modules | 2026-10-11 | [Verify](https://learn.microsoft.com/en-us/training/modules/cmu-storage-network-virtualization/) |
@@ -65,7 +67,6 @@ artifacts: complete, index
 | **Gain visibility into AI workloads with Windows Task Manager** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/ai-workload-visibility/) |
 | **Frontier Firms learning path 2026** | Learningpaths | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/paths/frontier-firms-learning-path-2026/) |
 | **Frontier Firms: Scale AI responsibly and build trust** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/frontier-firms-scale-ai-responsibly-build-trust/) |
-| **Design and manage Active Directory Certificate Services certificate templates** | Modules | 2026-10-02 | [Verify](https://learn.microsoft.com/en-us/training/modules/design-manage-certificate-templates/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-10-part-96.md](./microsoft-learn-2026-10-part-96.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md)

@@ -1,7 +1,7 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 95 of 101
-date_range: 2026-08-19 to 2026-09-26
+date_range: 2026-08-24 to 2026-09-26
 total_entries: 51
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-09-part-95.md
 layer: L2_published
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Surface for Business Accreditation 2026-2027** | Learningpaths | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/surface-for-business-accreditation-2027/) |
 | **Enable productive work from anywhere with Surface Pro for Business, 12-inch (2nd Edition)** | Modules | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-pro-12-inch-2nd-edition-2026-09/) |
 | **Deploy offline root and issuing Active Directory Certificate Services certification authorities** | Modules | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/certificate-services-root-issuing-authority/) |
 | **Support mobile productivity with Surface Laptop for Business 13-inch** | Modules | 2026-09-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-laptop-13-inch-business/) |
@@ -65,7 +66,6 @@ artifacts: complete, index
 | **Read and write files** | Modules | 2026-08-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/read-write-files-python/) |
 | **Write reusable code** | Modules | 2026-08-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/write-reusable-code-python/) |
 | **Organize data with collections** | Modules | 2026-08-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/organize-data-with-collections-python/) |
-| **Advanced Active Directory back up and recovery** | Modules | 2026-08-19 | [Verify](https://learn.microsoft.com/en-us/training/modules/active-directory-backup-recovery/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-08-part-94.md](./microsoft-learn-2026-08-part-94.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-10-part-96.md](./microsoft-learn-2026-10-part-96.md)

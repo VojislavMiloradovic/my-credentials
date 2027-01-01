@@ -14,13 +14,13 @@ Welcome to my portfolio! Here is my live learning history:
 
 **Public Profile:** [Verify Microsoft Learn Profile](https://learn.microsoft.com/en-us/users/vojislavmiloradovic/)
 
-- **Total Experience Points (XP):** 6,457,425
+- **Total Experience Points (XP):** 6,461,125
 - **Current Learning Level:** Level 20
-- **Badges Earned (Profile):** 4,204
+- **Badges Earned (Profile):** 4,205
 - **Trophies Earned (Profile):** 942
 - **Completed Learning Paths (Active Tracker):** 541
-- **Completed Modules (Active Tracker):** 2,907
-- **Completed Individual Units:** 38,462
+- **Completed Modules (Active Tracker):** 2,908
+- **Completed Individual Units:** 38,483
 
 ### Verifiable Applied Skills & Credentials
 - **Enhance Agents With Autonomous Capabilities** (Credential ID: `A2805BBD40427267` | Earned: 2026-10-31T02:40:58+00:00 | Status: Active)
@@ -39,10 +39,12 @@ Welcome to my portfolio! Here is my live learning history:
 - **Create An Ai Agent** (Credential ID: `DC86763A7069ABBF` | Earned: 2026-03-14T11:52:24+00:00 | Status: Active)
 
 ### Recent Achievements & Completed Badges
-Showing latest 10 of 5,146 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2026-12-part-101.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-12-part-101.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
+Showing latest 10 of 5,147 achievements. View full dataset via [Platform Archive Index](./archives/microsoft-learn-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-index.md)), latest slice [Latest Slice](./archives/microsoft-learn-2027-01-part-101.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2027-01-part-101.md)), or [Monolithic Complete File](./archives/microsoft-learn-complete.md).
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Build Copilot UX components with the SharePoint Framework** | Modules | 2027-01-01 | [Verify](https://learn.microsoft.com/en-us/training/modules/sharepoint-spfx-copilot-ux-components/) |
+| **Extend Microsoft SharePoint – Associate** | Learningpaths | 2027-01-01 | [Verify](https://learn.microsoft.com/en-us/training/paths/m365-sharepoint-associate/) |
 | **Create AI-powered images with Cocreator in Paint on a Copilot+ PC** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-images-cocreator-paint/) |
 | **Explore creative workflows with Surface Laptop Ultra** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-laptop-ultra-creative/) |
 | **Explore Copilot Managed Runtime** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-copilot-managed-runtime/) |
@@ -51,8 +53,6 @@ Showing latest 10 of 5,146 achievements. View full dataset via [Platform Archive
 | **Control Copilot costs, model choice, and governance** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/control-copilot-costs-model-choice-governance/) |
 | **Overview of hybrid cryptography** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/overview-hybrid-cryptography/) |
 | **Agent in a day - Online workshop** | Learningpaths | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/paths/agents-online-workshop/) |
-| **Copilot Harness: Agent Builder - Online workshop** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/copilot-harness-agent-builder/) |
-| **Prove agentic workflow value** | Modules | 2026-12-27 | [Verify](https://learn.microsoft.com/en-us/training/modules/prove-agentic-workflow-value/) |
 <!-- MS_LEARN_END -->
 
 ## Google Skills Credentials

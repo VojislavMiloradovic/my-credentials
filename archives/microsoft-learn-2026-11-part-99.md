@@ -1,7 +1,7 @@
 ---
 archive_platform: microsoft-learn
 chunk_part: 99 of 101
-date_range: 2026-10-15 to 2026-11-23
+date_range: 2026-10-31 to 2026-11-23
 total_entries: 53
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/microsoft-learn-2026-11-part-99.md
 layer: L2_published
@@ -15,6 +15,8 @@ artifacts: complete, index
 
 | Achievement Title | Category | Date Earned | Verification Link |
 | :--- | :--- | :--- | :--- |
+| **Understand AI spend and measure value in Microsoft 365** | Learningpaths | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/paths/understand-ai-spend-measure-value/) |
+| **Investigate detected threats and plan a response in Microsoft Perception** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/perception-agentic-security-investigate-plan-response/) |
 | **Analyze AI spend and value with Agent 365 Business Analytics** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/analyze-ai-spend-value-agent-365-business-analytics/) |
 | **Azure virtual machine rightsizing** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-capacity-cost-optimization/) |
 | **Identify Azure virtual machine performance bottlenecks** | Modules | 2026-11-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-virtual-machine-compute-disk-performance/) |
@@ -66,8 +68,6 @@ artifacts: complete, index
 | **Deploy Elastic on Azure virtual machines** | Modules | 2026-10-31 | [Verify](https://learn.microsoft.com/en-us/training/modules/deploy-elastic-azure-virtual-machines/) |
 | **Explore interaction experiences with Surface Mouse (2nd Edition)** | Modules | 2026-10-31 | [Verify](https://learn.microsoft.com/en-us/training/modules/surface-mouse-second-edition/) |
 | **Prepare Azure Local hardware and identity readiness** | Modules | 2026-10-31 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-local-hardware-identity-readiness/) |
-| **Restrict unauthorized code execution with Code Integrity policies on Windows Server** | Modules | 2026-10-23 | [Verify](https://learn.microsoft.com/en-us/training/modules/app-control-windows-server/) |
-| **Extend Dataverse with code and Azure compute** | Learningpaths | 2026-10-15 | [Verify](https://learn.microsoft.com/en-us/training/paths/extend-dataverse-code-azure/) |
 
 ---
 > **Navigation:** Prev: [microsoft-learn-2026-10-part-98.md](./microsoft-learn-2026-10-part-98.md) | [Index](./microsoft-learn-index.md) | Next: [microsoft-learn-2026-12-part-100.md](./microsoft-learn-2026-12-part-100.md)
