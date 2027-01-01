@@ -1,0 +1,137 @@
+name: Acknowledge Sanitized MS Learn Gitleaks Findings
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_sanitized:
+        description: "I confirm the MS Learn pipeline ran and HEAD is already sanitized"
+        required: true
+        default: false
+        type: boolean
+      commit_sha:
+        description: "Optional commit SHA to scan (blank = scan full history)"
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "Preview fingerprints in summary without committing"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: git-push-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-gitleaksignore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify Explicit Confirmation
+        env:
+          CONFIRM_SANITIZED: ${{ inputs.confirm_sanitized }}
+          COMMIT_SHA: ${{ inputs.commit_sha }}
+        run: |
+          set -euo pipefail
+          if [ "${CONFIRM_SANITIZED}" != "true" ]; then
+            echo "❌ Aborted: check confirm_sanitized after verifying the MS Learn sanitizer run succeeded."
+            exit 1
+          fi
+          if [ -n "${COMMIT_SHA}" ] && ! [[ "${COMMIT_SHA}" =~ ^[0-9a-fA-F]{7,40}$ ]]; then
+            echo "❌ Aborted: commit_sha must be a 7-40 character hexadecimal commit SHA."
+            exit 1
+          fi
+
+      - name: Checkout Repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.11'
+
+      - name: Install Gitleaks (SHA256 Verified)
+        run: |
+          set -euo pipefail
+          GITLEAKS_VERSION="8.24.3"
+          GITLEAKS_SHA256="9991e0b2903da4c8f6122b5c3186448b927a5da4deef1fe45271c3793f4ee29c"
+          GITLEAKS_TARBALL="${{ runner.temp }}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -fsSL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz" -o "${GITLEAKS_TARBALL}"
+          echo "${GITLEAKS_SHA256}  ${GITLEAKS_TARBALL}" | sha256sum -c -
+          tar -xzf "${GITLEAKS_TARBALL}" -C "${{ runner.temp }}" gitleaks
+          rm -f "${GITLEAKS_TARBALL}"
+
+      - name: Gate 1 - Verify Working Tree (HEAD) Is Clean
+        run: |
+          set -euo pipefail
+          "${{ runner.temp }}/gitleaks" dir . --config .gitleaks.toml --redact --no-banner --verbose
+
+      - name: Scan Historical Findings and Update .gitleaksignore
+        env:
+          COMMIT_SHA: ${{ inputs.commit_sha }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          REPORT_PATH="${{ runner.temp }}/gitleaks_mslearn_report.json"
+          trap 'rm -f "${REPORT_PATH}"' EXIT
+
+          if [ -n "${COMMIT_SHA}" ]; then
+            FULL_SHA="$(git rev-parse --verify "${COMMIT_SHA}^{commit}")"
+            echo "Scanning single commit: ${FULL_SHA}"
+            "${{ runner.temp }}/gitleaks" detect \
+              --config .gitleaks.toml \
+              --redact \
+              --no-banner \
+              --log-opts="-1 ${FULL_SHA}" \
+              --report-format=json \
+              --report-path="${REPORT_PATH}" \
+              --exit-code=0
+          else
+            echo "Scanning full git history for unignored findings..."
+            "${{ runner.temp }}/gitleaks" detect \
+              --config .gitleaks.toml \
+              --redact \
+              --no-banner \
+              --report-format=json \
+              --report-path="${REPORT_PATH}" \
+              --exit-code=0
+          fi
+
+          EXTRA_ARGS=()
+          if [ "${DRY_RUN}" = "true" ]; then
+            EXTRA_ARGS+=(--dry-run)
+          fi
+
+          python3 scripts/update_gitleaksignore.py \
+            --report "${REPORT_PATH}" \
+            --ignore-file .gitleaksignore \
+            --summary-file "${GITHUB_STEP_SUMMARY}" \
+            "${EXTRA_ARGS[@]}"
+
+      - name: Commit and Push .gitleaksignore
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          if [ "${DRY_RUN}" = "true" ]; then
+            echo "Dry run enabled; skipping commit and push."
+            exit 0
+          fi
+          if git diff --quiet -- .gitleaksignore; then
+            echo "No changes to .gitleaksignore."
+            exit 0
+          fi
+
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add .gitleaksignore
+          git commit -m "chore(security): acknowledge sanitized MS Learn historical gitleaks findings"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
