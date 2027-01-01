@@ -197,6 +197,10 @@ class TestUpdateGitleaksIgnoreWorkflow:
         assert confirm_idx < head_idx < scan_idx < push_idx
         assert "gitleaks" in steps[head_idx]["run"]
         assert "dir ." in steps[head_idx]["run"]
+        scan_script = steps[scan_idx]["run"]
+        assert "LAST_IGNORE_SHA" in scan_script
+        assert "-- data/microsoft-learn.json" in scan_script
+        assert "Scanning full git history" not in scan_script
         for step in steps:
             run_script = step.get("run", "")
             assert "inputs." not in run_script
