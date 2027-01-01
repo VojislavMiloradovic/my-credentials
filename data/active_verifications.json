@@ -311,6 +311,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xamuv-nemam-luhav-gumyt-decaf": {
+    "last_verified_at": "2027-01-01T14:11:37.860131+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xamyr-fyfup-lykub-vudyp-bupim": {
     "last_verified_at": "2026-12-20T20:32:35.081041+00:00",
     "http_status": 200,
@@ -319,6 +325,12 @@
   },
   "https://badger.learning.sap.com/verify/xanom-gofis-bicov-cidym-togad": {
     "last_verified_at": "2026-12-20T20:32:36.083527+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh": {
+    "last_verified_at": "2027-01-01T14:11:38.110703+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -337,6 +349,12 @@
   },
   "https://badger.learning.sap.com/verify/xapuf-nosef-nopek-goful-komam": {
     "last_verified_at": "2026-12-20T20:32:57.246003+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xapyg-bosyv-vemuf-hacet-dogyh": {
+    "last_verified_at": "2027-01-01T14:11:35.605743+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -367,6 +385,12 @@
   },
   "https://badger.learning.sap.com/verify/xaset-byseg-dohag-cohyb-rucuv": {
     "last_verified_at": "2026-12-20T20:32:47.217927+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg": {
+    "last_verified_at": "2027-01-01T14:11:36.857610+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -517,6 +541,12 @@
   },
   "https://badger.learning.sap.com/verify/xeguv-hulyg-tovat-cyder-mugar": {
     "last_verified_at": "2026-12-20T20:33:00.505206+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xehiv-pinut-resid-tadum-fafeh": {
+    "last_verified_at": "2027-01-01T14:11:35.105106+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -749,6 +779,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xetot-ninuh-higyr-herog-nyrik": {
+    "last_verified_at": "2027-01-01T14:11:37.108220+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xetov-dikuc-vykid-tygeh-hanug": {
     "last_verified_at": "2026-12-20T20:33:35.972546+00:00",
     "http_status": 200,
@@ -773,6 +809,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xiban-gicys-muviv-mebap-batyr": {
+    "last_verified_at": "2027-01-01T14:11:34.456465+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xibil-dymim-sirup-magyl-galav": {
     "last_verified_at": "2026-12-20T20:36:04.307527+00:00",
     "http_status": 200,
@@ -787,6 +829,12 @@
   },
   "https://badger.learning.sap.com/verify/xibuh-ponaf-buseh-lavem-rinit": {
     "last_verified_at": "2026-12-20T20:33:10.531186+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xibyv-hubif-cotik-tutal-magyt": {
+    "last_verified_at": "2027-01-01T14:11:37.609457+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -893,6 +941,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg": {
+    "last_verified_at": "2027-01-01T14:11:36.607100+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xikas-bucan-ginun-cavoh-nevyv": {
     "last_verified_at": "2026-12-20T20:32:36.585281+00:00",
     "http_status": 200,
@@ -923,6 +977,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/ximyp-kuhad-sehyc-negyc-mygim": {
+    "last_verified_at": "2027-01-01T14:11:39.113169+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xineh-ralur-pyceb-verat-balyg": {
     "last_verified_at": "2026-12-27T09:48:14.744029+00:00",
     "http_status": 200,
@@ -937,6 +997,12 @@
   },
   "https://badger.learning.sap.com/verify/xipuf-tytos-rykis-tipir-pypuh": {
     "last_verified_at": "2026-12-20T20:33:06.270721+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xirah-gesit-lefuc-nukyr-medid": {
+    "last_verified_at": "2027-01-01T14:11:37.358839+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1061,6 +1127,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xoduf-pikah-gupag-puket-memul": {
+    "last_verified_at": "2027-01-01T14:11:40.115645+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xofac-lesem-vifid-nyhon-cufem": {
     "last_verified_at": "2026-12-20T20:33:11.534118+00:00",
     "http_status": 200,
@@ -1079,6 +1151,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xofyp-redaf-rinur-punuv-denyh": {
+    "last_verified_at": "2027-01-01T14:11:38.862580+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xohec-hirop-nonup-codel-pohah": {
     "last_verified_at": "2026-12-27T09:48:18.002612+00:00",
     "http_status": 200,
@@ -1087,6 +1165,12 @@
   },
   "https://badger.learning.sap.com/verify/xohoc-pegik-cutun-perib-bados": {
     "last_verified_at": "2026-12-20T20:33:17.550871+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik": {
+    "last_verified_at": "2027-01-01T14:11:38.361284+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1469,6 +1553,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xukyc-toval-popyf-pekub-voryn": {
+    "last_verified_at": "2027-01-01T14:11:36.106612+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xulik-lodoc-vynuc-gimof-livit": {
+    "last_verified_at": "2027-01-01T14:11:35.856208+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xulup-garak-rafut-refot-mipyd": {
     "last_verified_at": "2026-12-20T20:32:29.815796+00:00",
     "http_status": 200,
@@ -1483,6 +1579,12 @@
   },
   "https://badger.learning.sap.com/verify/xumus-silym-kyrec-regyh-ladev": {
     "last_verified_at": "2026-12-20T20:35:42.125487+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xunad-nimac-myfid-bahub-recyb": {
+    "last_verified_at": "2027-01-01T14:11:38.611984+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1565,6 +1667,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xutoc-gefet-damon-tulen-gobum": {
+    "last_verified_at": "2027-01-01T14:11:34.706794+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xutup-cafoc-delit-hosut-cepot": {
     "last_verified_at": "2026-12-20T20:36:24.301689+00:00",
     "http_status": 200,
@@ -1621,6 +1729,12 @@
   },
   "https://badger.learning.sap.com/verify/xybof-lofim-huger-pafav-vehag": {
     "last_verified_at": "2026-12-20T20:32:33.576955+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev": {
+    "last_verified_at": "2027-01-01T14:11:36.357013+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1775,6 +1889,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xymub-ruben-pinyf-binut-vekyf": {
+    "last_verified_at": "2027-01-01T14:11:39.865107+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xymyt-lavym-cycul-syver-hupod": {
     "last_verified_at": "2026-12-20T20:32:52.232153+00:00",
     "http_status": 200,
@@ -1807,6 +1927,12 @@
   },
   "https://badger.learning.sap.com/verify/xypuf-lypuh-monev-bifas-terup": {
     "last_verified_at": "2026-12-20T20:33:08.525642+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xyrab-camof-nober-lalal-lesok": {
+    "last_verified_at": "2027-01-01T14:11:39.614420+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -1853,6 +1979,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://badger.learning.sap.com/verify/xytav-gumuh-polis-vapil-dasun": {
+    "last_verified_at": "2027-01-01T14:11:39.363795+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://badger.learning.sap.com/verify/xytik-tylyl-curod-lofof-bomef": {
     "last_verified_at": "2026-12-20T20:33:12.537008+00:00",
     "http_status": 200,
@@ -1873,6 +2005,12 @@
   },
   "https://badger.learning.sap.com/verify/xyvid-lepes-veviv-retet-tedik": {
     "last_verified_at": "2026-12-20T20:32:49.224027+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://badger.learning.sap.com/verify/xyvuv-subus-gicop-nenef-nilam": {
+    "last_verified_at": "2027-01-01T14:11:35.355355+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -2597,6 +2735,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f": {
+    "last_verified_at": "2027-01-01T14:11:36.574200+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/17ac2d09-d354-4716-86f9-dbdff176f2c2": {
     "last_verified_at": "2026-12-27T09:48:09.182326+00:00",
     "http_status": 200,
@@ -2645,6 +2789,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/390949e0-d34e-4deb-b38b-04b710b2a384": {
+    "last_verified_at": "2027-01-01T14:11:34.067463+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/3cb4ab95-d514-4433-8110-f68c9d8b3425": {
+    "last_verified_at": "2027-01-01T14:11:36.323650+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c": {
     "last_verified_at": "2026-12-27T09:48:08.931597+00:00",
     "http_status": 200,
@@ -2669,6 +2825,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa": {
+    "last_verified_at": "2027-01-01T14:11:34.568764+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/51bf438b-cef7-4200-b508-71e33b7cdb16": {
+    "last_verified_at": "2027-01-01T14:11:35.321018+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/53ceab8d-072a-4629-96a1-7ac796be215f": {
     "last_verified_at": "2026-12-20T20:29:28.677383+00:00",
     "http_status": 200,
@@ -2687,8 +2855,20 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/5f0fd87c-8f49-4929-a933-6340090b3d5b": {
+    "last_verified_at": "2027-01-01T14:11:35.070440+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/6cf47461-984f-47a6-979e-ec17f6a94c64": {
     "last_verified_at": "2026-12-27T09:48:11.187951+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/720d6644-c7d9-4623-a71f-ef8bca209f8c": {
+    "last_verified_at": "2027-01-01T14:11:34.318105+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -2711,6 +2891,12 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/890d9589-89a3-43c7-a9d8-bead799464e5": {
+    "last_verified_at": "2027-01-01T14:11:34.819813+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/89edb169-ee40-49d4-b509-86870bc199fb": {
     "last_verified_at": "2026-12-27T09:48:10.435986+00:00",
     "http_status": 200,
@@ -2719,6 +2905,12 @@
   },
   "https://www.credential.net/8e9c1e48-91d6-4b54-9b00-b8aecd06d759": {
     "last_verified_at": "2026-12-20T20:29:01.621311+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/8f337f2e-f2af-468e-bca8-4a001e5017ec": {
+    "last_verified_at": "2027-01-01T14:11:35.571881+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -2749,6 +2941,12 @@
   },
   "https://www.credential.net/a6153528-a0b7-43ff-838a-925dd5273de6": {
     "last_verified_at": "2026-12-20T20:29:28.176265+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/af0b938f-96e9-4d1f-99c3-c87510d0ffd9": {
+    "last_verified_at": "2027-01-01T14:11:33.315743+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -2789,8 +2987,20 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credential.net/c7d838cd-f910-434f-8d4e-b38207782b34": {
+    "last_verified_at": "2027-01-01T14:11:35.822500+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credential.net/c9510d06-c7e0-4fbb-8d13-70202b9314b1": {
     "last_verified_at": "2026-12-27T09:48:09.433096+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/dade23f3-1e43-4de1-b05f-11f4438d7253": {
+    "last_verified_at": "2027-01-01T14:11:36.073089+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -2827,6 +3037,18 @@
   },
   "https://www.credential.net/ea0261e7-ed82-48c3-9f4c-f9bc86c49831": {
     "last_verified_at": "2026-12-27T09:48:09.683741+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/ea790230-7934-4b57-8620-8ce1bc094648": {
+    "last_verified_at": "2027-01-01T14:11:33.816849+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credential.net/ed0eea41-db3e-46bb-8703-a3d97e42150c": {
+    "last_verified_at": "2027-01-01T14:11:33.566149+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
@@ -11171,6 +11393,18 @@
     "alive": true,
     "method": "HEAD"
   },
+  "https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile": {
+    "last_verified_at": "2027-01-01T14:11:35.337371+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/public_url": {
+    "last_verified_at": "2027-01-01T14:11:34.088893+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
   "https://www.credly.com/badges/de2613ac-bbe1-4354-b7c4-1feff6973aee/linked_in_profile": {
     "last_verified_at": "2026-12-20T20:36:07.201768+00:00",
     "http_status": 200,
@@ -11503,6 +11737,18 @@
   },
   "https://www.credly.com/badges/e7564671-e168-49e2-b28b-c2f2da887146/public_url": {
     "last_verified_at": "2026-12-20T20:29:28.048501+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/e7ccb05e-9d5d-48f6-9977-4e4b810a8757/linked_in_profile": {
+    "last_verified_at": "2027-01-01T14:11:34.348366+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
+  },
+  "https://www.credly.com/badges/e7ccb05e-9d5d-48f6-9977-4e4b810a8757/public_url": {
+    "last_verified_at": "2027-01-01T14:11:33.315142+00:00",
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
