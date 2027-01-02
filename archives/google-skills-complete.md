@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 509 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2027-01-01T04:22:13.048410+00:00 -->
+<!-- retrieved_at: 2027-01-02T03:53:53.900741+00:00 -->
 
 ## Verified Records Archive
 
