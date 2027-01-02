@@ -33,6 +33,7 @@ from models.provenance import ProvenanceBase, RetrievalMethod, VerificationStatu
 
 # PipelineBase Integration
 from pipeline_base import PipelineBase
+from text_normalization import normalize_text, normalize_text_list
 
 # ==============================================================================
 
@@ -290,23 +291,25 @@ class AwsBadgeItemModel(ProvenanceBase):
 
         return normalize_date_string(val)
 
+    @field_validator(
+        "title",
+        "name",
+        "issuer",
+        "issuer_name",
+        "type",
+        "verification_type",
+        mode="before",
+    )
+    @classmethod
+    def sanitize_text_fields(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val)
+        return val
+
     @field_validator("skills", mode="before")
     @classmethod
     def sanitize_skills_list(cls, val: Any) -> list[str]:
-
-        if isinstance(val, list):
-            clean = [
-                str(item).strip()
-                for item in val
-                if isinstance(item, str) and item.strip()
-            ]
-
-            return list(dict.fromkeys(clean))
-
-        elif isinstance(val, str) and val.strip():
-            return [val.strip()]
-
-        return []
+        return normalize_text_list(val)
 
     model_config = ConfigDict(
         extra="allow",
@@ -452,8 +455,8 @@ def parse_aws_badges_from_csv(csv_path: str, profile_user: str) -> list[dict]:
             skipped += 1
             continue
 
-        title = row["Title"].strip()
-        badge_type = row.get("Type", "").strip()
+        raw_title = row["Title"].strip()
+        badge_type = normalize_text(row.get("Type", ""))
 
         # Extract Status column for retirement handling
         status = row.get("Status", "").strip()
@@ -478,17 +481,23 @@ def parse_aws_badges_from_csv(csv_path: str, profile_user: str) -> list[dict]:
         # Normalize the date; preserve missing or unparseable dates as null (None)
         normalized_date = normalize_date_string(earned_date)
 
-        b_id = credential_id or generate_badge_id(title, normalized_date or "")
+        # B2: Keep raw_title for ID stability so existing IDs and retired_urls.json
+        # mappings do not churn when invisible vendor watermarks are stripped.
+        b_id = credential_id or generate_badge_id(raw_title, normalized_date or "")
 
-        # Strip [RETIRED] and [RETIRING - ...] prefixes from title for clean display
-        clean_title = title
-        clean_title = clean_title.removeprefix("[RETIRED] ")
-        # Also strip [RETIRING - YYYY-MM-DD] prefix
+        # Normalize display text BEFORE stripping [RETIRED]/[RETIRING] prefixes so
+        # zero-width characters cannot prevent prefix matching.
+        title = normalize_text(raw_title)
+        clean_title = title.removeprefix("[RETIRED] ")
         import re
 
         clean_title = re.sub(
             r"^\[RETIRING\s*-\s*\d{4}-\d{2}-\d{2}\]\s*", "", clean_title
         )
+        clean_title = normalize_text(clean_title)
+        if not clean_title:
+            skipped += 1
+            continue
 
         entry = {
             "id": b_id,
