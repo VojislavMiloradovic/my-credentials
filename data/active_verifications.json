@@ -18586,5 +18586,11 @@
     "http_status": 200,
     "alive": true,
     "method": "HEAD"
+  },
+  "https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30751001": {
+    "last_verified_at": "2027-01-02T09:36:18.076582+00:00",
+    "http_status": 200,
+    "alive": true,
+    "method": "HEAD"
   }
 }
