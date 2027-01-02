@@ -10,7 +10,7 @@ platforms:
         type: "extract_achievements_dedupe_by_id"
       output_records: "achievements"
       retired_handling: "combine_source_and_registry"
-      description: "Deduplicated achievements (one per completed module). Retired status combines source data and registry."
+      description: "Deduplicated achievements (one per completed module) with NFC text normalization and context-aware invisible-character stripping (text_normalization.py). Retired status combines source data and registry."
     L2_published:
       source_layer: "L1_normalized"
       transform:
@@ -53,7 +53,7 @@ platforms:
         - "public_badges"
         - "detailed_learnings"
       retired_handling: "registry_only"
-      description: "Two independent streams: public_badges (milestone badges from RPC, 171) and micro_learnings (codelab activities from MHTML, 805). Unavailable codelab links marked as retired."
+      description: "Two independent streams: public_badges (milestone badges from RPC, 171) and micro_learnings (codelab activities from MHTML, 805), with NFC text normalization and context-aware invisible-character stripping (text_normalization.py). Unavailable codelab links marked as retired."
     L2_published:
       source_layer: "L1_normalized"
       transforms:
@@ -87,7 +87,7 @@ platforms:
       transform:
         type: "parse_csv_combine_retired_flags"
       retired_handling: "combine_source_and_registry"
-      description: "All trainings with unified retired status: source retired flag OR registry match. Both reason and date preserved."
+      description: "All trainings with unified retired status (source retired flag OR registry match), both reason and date preserved, raw title used for ID stability, and normalized display text via text_normalization.py (NFC, context-aware Cf stripping) before retirement prefix cleanup."
     L2_published:
       source_layer: "L1_normalized"
       transform:
@@ -118,7 +118,7 @@ platforms:
         type: "1:1_pass_through"
       output_records: "badges"
       retired_handling: "registry_only"
-      description: "Badges passed through with registry-based retired marking."
+      description: "Badges passed through with NFC text normalization and context-aware invisible-character stripping (text_normalization.py) and registry-based retired marking."
     L2_published:
       source_layer: "L1_normalized"
       transform:
@@ -148,7 +148,7 @@ platforms:
         type: "1:1_pass_through"
       output_records: "credentials"
       retired_handling: "registry_only"
-      description: "Credentials passed through with registry-based retired marking."
+      description: "Credentials passed through with NFC text normalization and context-aware invisible-character stripping (text_normalization.py) and registry-based retired marking."
     L2_published:
       source_layer: "L1_normalized"
       transform:
@@ -178,7 +178,7 @@ platforms:
         type: "1:1_pass_through"
       output_records: "certifications"
       retired_handling: "registry_only"
-      description: "Certifications passed through with registry-based retired marking."
+      description: "Certifications passed through with NFC text normalization and context-aware invisible-character stripping (text_normalization.py) and registry-based retired marking."
     L2_published:
       source_layer: "L1_normalized"
       transform:
