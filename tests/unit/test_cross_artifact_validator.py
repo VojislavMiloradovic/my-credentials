@@ -696,6 +696,9 @@ class TestCrossArtifactValidatorRunAll:
             patch(
                 "cross_artifact_validator.CrossArtifactValidator.validate_latest_record_ordering"
             ),
+            patch(
+                "cross_artifact_validator.CrossArtifactValidator.validate_public_text_hygiene"
+            ),
         ):
             success = self.validator.run_all()
             assert success is True
