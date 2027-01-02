@@ -53,6 +53,13 @@ Platform-specific normalization stored in `for_validation/`:
 - **LinkedIn**: Direct pass-through of exported CSV certifications with registry-based retired marking
 - **Google Developer**: Split into `public_badges` (RPC milestones) + `detailed_learnings` (MHTML codelabs) streams
 
+**Cross-Platform Unicode Text Normalization (`text_normalization.py`):**
+While L0 raw exports in `data/` remain untouched, all L1 pipelines (via Pydantic `@field_validator`s / `normalize_text()` / `normalize_text_list()`) and `generate_jsonld.py` share a single normalization contract before publishing:
+- **Unicode NFC (never NFKC)**: Preserves legitimate symbols (`™`, `®`, non-breaking hyphen `‑`), CJK/non-Latin scripts, accented Latin characters, and emoji variation selectors (`U+FE0F`).
+- **Context-aware `Cf` stripping**: Unconditionally removes BOM (`U+FEFF`), ZWSP (`U+200B`), soft hyphen (`U+00AD`), word joiner (`U+2060`), bidi controls, **any run of 2+ consecutive `Cf` characters** (such as vendor ZWJ/ZWNJ steganographic watermarks), and stray `U+200C`/`U+200D` outside valid emoji ZWJ sequences or Arabic/Persian/Indic/Sinhala orthographic contexts.
+- **Control & whitespace hygiene**: Strips disallowed `Cc` controls (allowing `\n`/`\r`/`\t` only on multiline fields), `Zl`/`Zp` separators, and `U+FFFD`; converts non-ASCII `Zs` spaces (e.g., `U+00A0` NBSP) to ASCII spaces and collapses redundant whitespace on single-line fields.
+- **AWS raw-title ID stability**: `update_aws_skills.py` passes the **raw** CSV `Title` to `generate_badge_id()` so existing AWS IDs and `retired_urls.json` entries stay stable, while normalizing display titles **before** stripping `[RETIRED]` / `[RETIRING - YYYY-MM-DD]` prefixes (fixing cases where invisible characters blocked prefix removal). Note that providers whose IDs hash the normalized title (e.g., `linkedin-certifications`) may rotate an ID when a raw title contained NBSP or redundant spaces.
+
 ### L2_published - Archives & Linked Data
 - **Archive files**: `{platform}-complete.md` (all records), `{platform}-index.md` (summary)
 - **Cross-platform (`generate_jsonld.py`)**: Generated directly from normalized L1 records (`for_validation/*.json`) rather than reconstructed from Markdown archive tables:
@@ -71,7 +78,7 @@ Platform-specific normalization stored in `for_validation/`:
 
 ## Cross-Artifact Validation
 
-The `cross_artifact_validator.py` validates that record counts flow correctly across layers using **manifest-declared transforms** (not hardcoded tolerances), alongside strict L1-to-L2 provenance hash parity, published schema conformance (`feed_schema_valid`), snapshot integrity (`feed_snapshot_integrity`), delta parity (`feed_delta_parity`), and rolling changelog validity (`feed_changelog_valid`).
+The `cross_artifact_validator.py` validates that record counts flow correctly across layers using **manifest-declared transforms** (not hardcoded tolerances), alongside strict L1-to-L2 provenance hash parity, published schema conformance (`feed_schema_valid`), snapshot integrity (`feed_snapshot_integrity`), delta parity (`feed_delta_parity`), rolling changelog validity (`feed_changelog_valid`), and **public text hygiene** (`public_text_hygiene_*` via `validate_public_text_hygiene()`, which scans `credentials.ndjson`, `credentials.jsonld`, `credentials.feed.json`, `llms.txt`, and `llms-full.txt` using the exact same `find_disallowed_invisible_chars()` rules from `text_normalization.py` so normalization and validation cannot drift).
 
 ### Validation Rules (from manifest)
 
@@ -290,7 +297,7 @@ def main():
 ## Machine Feed Contract & Compatibility Policy
 
 - **Versioning (`schemaVersion`)**: Follows `major.minor` semantics (`"2.0"`). Additive optional top-level or credential properties preserve `2.x` compatibility; removing/renaming required fields, changing field types incompatibly, or altering `id`/`sourceRecordId` identity semantics requires a major version bump (`"3.0"`).
-- **Identity & Linking Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier; optional `claimId` links cross-provider observations of the same achievement without auto-merging records.
+- **Identity & Linking Guarantee**: Each item's `id` is globally unique across all platforms and duplicate observations; `sourceRecordId` preserves the untouched provider-native identifier; optional `claimId` links cross-provider observations of the same achievement without auto-merging records. `compute_claim_id()` uses `normalize_claim_key_text()` (NFC + `casefold()`, preserving Unicode alphanumerics and combining marks) so ASCII titles retain exact legacy parity while non-ASCII titles (e.g., CJK, Cyrillic, Arabic, accented Latin) produce distinct claim keys instead of collapsing.
 - **Incremental Polling**: Consumers can inspect `changed`, `snapshotId`, `previousSnapshotId`, `contentHash`, `metadataRefreshedCount`, `retiredIds`, `reinstatedIds`, and `summaryByPlatform` in `credentials.delta.json` (plus `previousContentHash`) or catch up across missed runs via `credentials.changelog.ndjson` before fetching the full `credentials.feed.json`, applying only substantive `added`, `updated` (with `changedFields`), and `removed` entries keyed by `id` while ignoring volatile `retrievedAt`-only refreshes.
 
 ## Version History
@@ -300,3 +307,4 @@ def main():
 - **v1.2** (2026): Added automated pre-promotion JSON Schema validation in `publish_staged.py` (`validate_staged_schemas`) using shared `#/$defs/credentialRecord` and `#/$defs/deltaFeed` definitions, plus semantic delta optimization (`metadataRefreshedCount`, volatile `retrievedAt` suppression, `changedFields`, and `summaryByPlatform`)
 - **v1.3** (2026): Bumped compact feed contract to `schemaVersion: "1.1"` with `previousSnapshotId` on `credentials.feed.json`, optional cross-provider `claimId` linking, explicit `retiredIds`/`reinstatedIds` lifecycle lists in `credentials.delta.json`, and bounded rolling `credentials.changelog.ndjson` (20-snapshot ring buffer)
 - **v2.0** (2026): Breaking provenance contract bump (`schemaVersion: "2.0"`) splitting `verificationStatus: "verified"` into `"assertion_verified"` (fresh HTTP `2xx` probe) vs `"source_verified"` (API/scrape retrieval without fresh passing probe), adding required `assertionCheckStatus` (`alive | stale | dead | unchecked | not_applicable`) plus `assertionCheckedAt` and `assertionHttpStatus`, and adding `404` to `verify_assertions.py` `HEAD -> GET` fallback
+- **v2.1** (2027): Added reusable L1 Unicode text normalization (`text_normalization.py` using NFC + context-aware `Cf` stripping while leaving L0 exports untouched), AWS raw-title ID stability with pre-prefix normalization, Unicode-aware `compute_claim_id()` hashing (`normalize_claim_key_text()`), and strict `validate_public_text_hygiene()` checks in `cross_artifact_validator.py`
