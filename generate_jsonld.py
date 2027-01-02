@@ -23,6 +23,11 @@ from models.provenance import (
     VerificationUrlKind,
     classify_credential_evidence,
 )
+from text_normalization import (
+    normalize_claim_key_text,
+    normalize_text,
+    normalize_text_list,
+)
 from verify_assertions import (
     CACHE_PATH as DEFAULT_ACTIVE_VERIFICATIONS_PATH,
 )
@@ -546,7 +551,8 @@ def _atomic_write_text(filepath: str, content: str) -> None:
 def clean_str(s):
     if not s:
         return ""
-    return re.sub(r"[\*\_`]", "", str(s).replace("\\|", "|")).strip()
+    cleaned = normalize_text(str(s).replace("\\|", "|"))
+    return re.sub(r"[\*\_`]", "", cleaned).strip()
 
 
 def _clean_optional_url(raw: Any, *, platform_key: str = "") -> str | None:
@@ -936,16 +942,14 @@ def _record_to_jsonld(
     # Image, description, skills
     image_url = _clean_optional_url(record.get("image_url"))
     raw_desc = record.get("description")
-    description = str(raw_desc).strip() if isinstance(raw_desc, str) else ""
+    description = (
+        normalize_text(raw_desc, multiline=True) if isinstance(raw_desc, str) else ""
+    )
     if description and description.lower() == title.lower():
         description = ""
 
     raw_skills = record.get("skills")
-    skills = (
-        [str(s).strip() for s in raw_skills if isinstance(s, str) and str(s).strip()]
-        if isinstance(raw_skills, list)
-        else []
-    )
+    skills = normalize_text_list(raw_skills) if isinstance(raw_skills, list) else []
 
     # Stable ID and deterministic content hash
     id_field = get_id_field(platform_key) or "id"
@@ -1420,8 +1424,8 @@ def compute_claim_id(cred: dict[str, Any]) -> str | None:
         issuer = cred["recognizedBy"].get("name")
     title = cred.get("name")
     if isinstance(issuer, str) and isinstance(title, str):
-        norm_issuer = re.sub(r"[^a-z0-9]+", " ", issuer.lower()).strip()
-        norm_title = re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+        norm_issuer = normalize_claim_key_text(issuer)
+        norm_title = normalize_claim_key_text(title)
         if norm_issuer and norm_title:
             digest = hashlib.sha256(f"{norm_issuer}|{norm_title}".encode()).hexdigest()[
                 :16
