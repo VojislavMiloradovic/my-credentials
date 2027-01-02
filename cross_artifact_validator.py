@@ -39,6 +39,7 @@ import jsonschema
 from layer_manifest import LayerManifest, get_artifact_layer_mapping, load_manifest
 from loss_guard import compute_content_hash
 from models.fingerprint_schemas import get_id_field
+from text_normalization import find_disallowed_invisible_chars
 
 # Logging Setup
 logging.basicConfig(
@@ -2758,6 +2759,166 @@ class CrossArtifactValidator:
                 )
             )
 
+    @staticmethod
+    def _scan_record_text_hygiene(
+        records: list[dict[str, Any]],
+    ) -> tuple[int, dict[str, int], list[str]]:
+        """Check public text fields on credential objects for disallowed characters."""
+        affected_records = 0
+        codepoints: dict[str, int] = {}
+        samples: list[str] = []
+
+        for rec in records:
+            if not isinstance(rec, dict):
+                continue
+            rec_issues: list[tuple[str, str]] = []
+            for field_name, multiline in (
+                ("name", False),
+                ("title", False),
+                ("issuer", False),
+                ("description", True),
+            ):
+                val = rec.get(field_name)
+                if isinstance(val, str) and val:
+                    for _, cp, _ in find_disallowed_invisible_chars(
+                        val, multiline=multiline
+                    ):
+                        rec_issues.append((field_name, cp))
+            skills = rec.get("skills")
+            if isinstance(skills, list):
+                for skill in skills:
+                    if isinstance(skill, str) and skill:
+                        for _, cp, _ in find_disallowed_invisible_chars(skill):
+                            rec_issues.append(("skills", cp))
+
+            if rec_issues:
+                affected_records += 1
+                for _, cp in rec_issues:
+                    codepoints[cp] = codepoints.get(cp, 0) + 1
+                if len(samples) < 5:
+                    rec_id = rec.get("id") or rec.get("identifier") or "?"
+                    fields = sorted({f for f, _ in rec_issues})
+                    samples.append(f"{rec_id} ({','.join(fields)})")
+
+        return affected_records, codepoints, samples
+
+    def validate_public_text_hygiene(self) -> None:
+        """Fail validation if published artifacts contain disallowed invisible chars."""
+        severity = "error" if (self.strict and not self.warn_mode) else "warning"
+
+        # Structured artifacts
+        json_targets: list[tuple[str, list[dict[str, Any]]]] = []
+        ndjson_content = self._read_file_safe("credentials.ndjson")
+        if ndjson_content is not None:
+            ndjson_records = []
+            for line in ndjson_content.splitlines():
+                if not line.strip():
+                    continue
+                try:
+                    ndjson_records.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+            json_targets.append(("credentials.ndjson", ndjson_records))
+
+        jsonld_content = self._read_file_safe("credentials.jsonld")
+        if jsonld_content is not None:
+            try:
+                doc = json.loads(jsonld_content)
+                creds = doc.get("hasCredential") or doc.get("@graph") or []
+                if isinstance(creds, list):
+                    json_targets.append(("credentials.jsonld", creds))
+            except json.JSONDecodeError:
+                pass
+
+        feed_content = self._read_file_safe("credentials.feed.json")
+        if feed_content is not None:
+            try:
+                doc = json.loads(feed_content)
+                creds = doc.get("credentials") or []
+                if isinstance(creds, list):
+                    json_targets.append(("credentials.feed.json", creds))
+            except json.JSONDecodeError:
+                pass
+
+        for label, records in json_targets:
+            affected, codepoints, samples = self._scan_record_text_hygiene(records)
+            if affected == 0:
+                self.add_result(
+                    ValidationResult(
+                        check_name=f"public_text_hygiene_{label}",
+                        passed=True,
+                        message=(
+                            f"{label} contains no disallowed invisible/control "
+                            "characters in public text fields"
+                        ),
+                        severity=severity,
+                    )
+                )
+            else:
+                top_cps = ", ".join(
+                    f"{cp}x{cnt}"
+                    for cp, cnt in sorted(
+                        codepoints.items(), key=lambda item: item[1], reverse=True
+                    )[:5]
+                )
+                sample_str = ", ".join(samples)
+                self.add_result(
+                    ValidationResult(
+                        check_name=f"public_text_hygiene_{label}",
+                        passed=False,
+                        expected=0,
+                        actual=affected,
+                        message=(
+                            f"{label} has {affected} record(s) with disallowed "
+                            f"invisible/control characters ({top_cps}); "
+                            f"samples: {sample_str}"
+                        ),
+                        severity=severity,
+                    )
+                )
+
+        # Plain-text LLM artifacts
+        for txt_label in ("llms.txt", "llms-full.txt"):
+            txt_content = self._read_file_safe(txt_label)
+            if txt_content is None:
+                continue
+            issues = find_disallowed_invisible_chars(txt_content, multiline=True)
+            if not issues:
+                self.add_result(
+                    ValidationResult(
+                        check_name=f"public_text_hygiene_{txt_label}",
+                        passed=True,
+                        message=(
+                            f"{txt_label} contains no disallowed invisible/control "
+                            "characters"
+                        ),
+                        severity=severity,
+                    )
+                )
+            else:
+                cp_counts: dict[str, int] = {}
+                for _, cp, _ in issues:
+                    cp_counts[cp] = cp_counts.get(cp, 0) + 1
+                top_cps = ", ".join(
+                    f"{cp}x{cnt}"
+                    for cp, cnt in sorted(
+                        cp_counts.items(), key=lambda item: item[1], reverse=True
+                    )[:5]
+                )
+                self.add_result(
+                    ValidationResult(
+                        check_name=f"public_text_hygiene_{txt_label}",
+                        passed=False,
+                        expected=0,
+                        actual=len(issues),
+                        message=(
+                            f"{txt_label} contains {len(issues)} disallowed "
+                            f"invisible/control character(s) ({top_cps})"
+                        ),
+                        severity=severity,
+                    )
+                )
+
     def run_all(self) -> bool:
         """Run all validation checks."""
         logger.info("=" * 60)
@@ -2774,6 +2935,7 @@ class CrossArtifactValidator:
         self.validate_cross_artifact_consistency()
         self.validate_platform_coverage()
         self.validate_latest_record_ordering()
+        self.validate_public_text_hygiene()
 
         # Summary
         logger.info("=" * 60)
