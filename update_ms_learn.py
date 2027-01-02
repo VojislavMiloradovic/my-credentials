@@ -32,6 +32,7 @@ except ImportError:
 
 # PipelineBase Integration
 from pipeline_base import PipelineBase
+from text_normalization import normalize_text
 
 # Archive Integration Helper
 try:
@@ -227,12 +228,20 @@ class MSAchievementModel(ProvenanceBase):
     def validate_granted_on(cls, val: Any) -> str:
         return clean_iso_date(val)
 
+    @field_validator("title", mode="before")
+    @classmethod
+    def sanitize_title(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val)
+        return val
+
     @field_validator("category", mode="before")
     @classmethod
     def validate_category(cls, val: Any) -> str:
         if not val or not isinstance(val, str):
             return "module"
-        return val.strip()
+        cleaned = normalize_text(val)
+        return cleaned or "module"
 
     model_config = ConfigDict(
         json_encoders={
