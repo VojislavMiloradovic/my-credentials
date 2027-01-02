@@ -22,6 +22,7 @@ from pydantic import ConfigDict, Field, ValidationError, field_validator
 
 from models.provenance import ProvenanceBase, RetrievalMethod, VerificationStatus
 from pipeline_base import PipelineBase
+from text_normalization import normalize_text
 
 # Archive Integration Helper
 try:
@@ -236,6 +237,13 @@ class LinkedInCertModel(ProvenanceBase):
     retrieval_method: RetrievalMethod = Field(
         default=RetrievalMethod.EXPORT, description="How retrieved"
     )
+
+    @field_validator("name", "authority", mode="before")
+    @classmethod
+    def sanitize_text_fields(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val)
+        return val
 
     @field_validator("issued", mode="before")
     @classmethod
