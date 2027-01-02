@@ -1115,6 +1115,7 @@ class TestCrossArtifactValidatorRunAllIntegration:
             patch.object(self.validator, "validate_cross_artifact_consistency"),
             patch.object(self.validator, "validate_platform_coverage"),
             patch.object(self.validator, "validate_latest_record_ordering"),
+            patch.object(self.validator, "validate_public_text_hygiene"),
         ):
             success = self.validator.run_all()
             assert success is False
@@ -1143,6 +1144,7 @@ class TestCrossArtifactValidatorRunAllIntegration:
             patch.object(self.validator, "validate_cross_artifact_consistency"),
             patch.object(self.validator, "validate_platform_coverage"),
             patch.object(self.validator, "validate_latest_record_ordering"),
+            patch.object(self.validator, "validate_public_text_hygiene"),
         ):
             success = self.validator.run_all()
             assert success is True
@@ -1459,6 +1461,7 @@ class TestCrossArtifactValidatorEdgeCases:
             patch.object(validator, "validate_cross_artifact_consistency"),
             patch.object(validator, "validate_platform_coverage"),
             patch.object(validator, "validate_latest_record_ordering"),
+            patch.object(validator, "validate_public_text_hygiene"),
         ):
             success = validator.run_all()
             # Should succeed with warnings only
