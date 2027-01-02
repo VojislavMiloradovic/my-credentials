@@ -52,6 +52,7 @@ def _seed_mini_repo(root: Path) -> None:
         "verify_assertions.py",
         "archiver.py",
         "pipeline_base.py",
+        "text_normalization.py",
     ):
         src = repo_root / fname
         (root / fname).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
