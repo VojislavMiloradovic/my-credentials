@@ -23,6 +23,7 @@ from models.provenance import ProvenanceBase, RetrievalMethod, VerificationStatu
 
 # PipelineBase Integration
 from pipeline_base import PipelineBase
+from text_normalization import normalize_text, normalize_text_list
 
 # Playwright for JS-rendered dates
 try:
@@ -213,19 +214,25 @@ class GoogleBadgeItemModel(ProvenanceBase):
     def validate_and_coerce_dates(cls, val: Any) -> str | None:
         return normalize_date_string(val)
 
+    @field_validator(
+        "title",
+        "name",
+        "issuer",
+        "issuer_name",
+        "type",
+        "verification_type",
+        mode="before",
+    )
+    @classmethod
+    def sanitize_text_fields(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val)
+        return val
+
     @field_validator("skills", mode="before")
     @classmethod
     def sanitize_skills_list(cls, val: Any) -> list[str]:
-        if isinstance(val, list):
-            clean = [
-                str(item).strip()
-                for item in val
-                if isinstance(item, str) and item.strip()
-            ]
-            return list(dict.fromkeys(clean))
-        elif isinstance(val, str) and val.strip():
-            return [val.strip()]
-        return []
+        return normalize_text_list(val)
 
     model_config = ConfigDict(
         json_encoders={
