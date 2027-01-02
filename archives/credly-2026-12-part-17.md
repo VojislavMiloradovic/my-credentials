@@ -15,15 +15,15 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-12-28 | [Knowledge Badge -  Databricks Data Privacy](https://www.credential.net/8f337f2e-f2af-468e-bca8-4a001e5017ec) | Databricks Academy | Credly External Badge |
+| 2026-12-28 | [Knowledge Badge - Databricks Data Privacy](https://www.credential.net/8f337f2e-f2af-468e-bca8-4a001e5017ec) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Databricks Performance Optimization](https://www.credential.net/c7d838cd-f910-434f-8d4e-b38207782b34) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Deploy Workloads with Lakeflow Jobs](https://www.credential.net/dade23f3-1e43-4de1-b05f-11f4438d7253) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - DevOps Essentials for Data Engineering](https://www.credential.net/3cb4ab95-d514-4433-8110-f68c9d8b3425) | Databricks Academy | Credly External Badge |
 | 2026-12-27 | [Networking Devices and Initial Configuration](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/public_url) | Cisco | Credly Verified Badge |
-| 2026-12-27 | [Knowledge Badge -  Data Ingestion with Lakeflow Connect](https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f) | Databricks Academy | Credly External Badge |
+| 2026-12-27 | [Knowledge Badge - Data Ingestion with Lakeflow Connect](https://www.credential.net/17332a07-7b78-42e0-8af4-10ab75f4444f) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Agent Evaluation on Databricks](https://www.credential.net/1adb7f4e-7c7e-42c1-b332-e0bb839f4be8) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks](https://www.credential.net/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) | Databricks Academy | Credly External Badge |
-| 2026-12-25 | [Knowledge Badge -  Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
+| 2026-12-25 | [Knowledge Badge - Developing Applications with Apache Spark™](https://www.credential.net/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Introduction to Apache Spark](https://www.credential.net/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Introduction to Python for Data Science and Data Engineering](https://www.credential.net/21eb3e86-cb7f-463e-a583-ee75cebf68f0) | Databricks Academy | Credly External Badge |
 | 2026-12-25 | [Knowledge Badge - Stream Processing and Analysis with Apache Spark™](https://www.credential.net/4066248f-e98a-4fd7-922d-d60131d3783c) | Databricks Academy | Credly External Badge |
@@ -42,14 +42,14 @@ artifacts: complete, index
 | 2026-12-20 | [Knowledge Badge - Get Started with AI Agents on Databricks](https://www.credential.net/40b2e09f-af87-41d6-bfe3-4d675b87ed73) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks Apps](https://www.credential.net/dfdd3984-6f37-4375-b99f-948dd7d451cd) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks: End to End](https://www.credential.net/8e9c1e48-91d6-4b54-9b00-b8aecd06d759) | Databricks Academy | Credly External Badge |
-| 2026-12-20 | [Knowledge Badge -  Get Started with Databricks for Data Engineering](https://www.credential.net/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Data Engineering](https://www.credential.net/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Data Warehousing](https://www.credential.net/e6e18123-d312-451f-b627-93920ec14921) | Databricks Academy | Credly External Badge |
-| 2026-12-20 | [Knowledge Badge -   Get Started with Databricks for Generative AI](https://www.credential.net/b7950c00-b888-4e85-8216-736cc75c8d38) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Generative AI](https://www.credential.net/b7950c00-b888-4e85-8216-736cc75c8d38) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Databricks for Machine Learning](https://www.credential.net/b09dd6bb-0133-42d2-9428-128ecb3daba8) | Databricks Academy | Credly External Badge |
-| 2026-12-20 | [Knowledge Badge -  Get Started with Databricks Platform Administration](https://www.credential.net/263215bb-c10d-4ad6-850c-3ee0a00e7498) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with Databricks Platform Administration](https://www.credential.net/263215bb-c10d-4ad6-850c-3ee0a00e7498) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Data Governance on Databricks](https://www.credential.net/9a0e7d26-37a2-4638-9a59-ab2060b293eb) | Databricks Academy | Credly External Badge |
 | 2026-12-20 | [Knowledge Badge - Get Started with Lakebase](https://www.credential.net/f55df850-8026-4638-a5f0-b4d2c18b7461) | Databricks Academy | Credly External Badge |
-| 2026-12-20 | [Knowledge Badge -  Get Started with SQL Analytics and BI on Databricks](https://www.credential.net/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) | Databricks Academy | Credly External Badge |
+| 2026-12-20 | [Knowledge Badge - Get Started with SQL Analytics and BI on Databricks](https://www.credential.net/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) | Databricks Academy | Credly External Badge |
 | 2026-12-18 | [Use Machine Learning APIs on Google Cloud Skill Badge](https://www.credly.com/badges/6b9b99cc-2308-4c88-ad11-af8e07877a91/public_url) | Google Cloud | Credly Verified Badge |
 | 2026-12-13 | [chDB Professional](https://www.credly.com/badges/102e2c4d-9a58-4ed5-a019-bd6635d59eb3/public_url) | ClickHouse | Credly Verified Badge |
 | 2026-12-12 | [ClickHouse Database Associate](https://www.credly.com/badges/9ef07b0f-a88b-49a5-b010-4a1cf3e29564/public_url) | ClickHouse | Credly Verified Badge |

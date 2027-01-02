@@ -24,7 +24,7 @@ artifacts: complete, index
 | 2026-12-29 | [Academy Accreditation - Data Governance Fundamentals](https://www.credential.net/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa) | Databricks Academy | Credly External Badge |
 | 2026-12-29 | [Knowledge Badge - Automated Deployment with Declarative Automation Bundles](https://www.credential.net/890d9589-89a3-43c7-a9d8-bead799464e5) | Databricks Academy | Credly External Badge |
 | 2026-12-28 | [Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines](https://www.credential.net/5f0fd87c-8f49-4929-a933-6340090b3d5b) | Databricks Academy | Credly External Badge |
-| 2026-12-28 | [Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines](https://www.credential.net/51bf438b-cef7-4200-b508-71e33b7cdb16) | Databricks Academy | Credly External Badge |
+| 2026-12-28 | [Knowledge Badge - Build Data Pipelines with Apache Spark Declarative Pipelines](https://www.credential.net/51bf438b-cef7-4200-b508-71e33b7cdb16) | Databricks Academy | Credly External Badge |
 
 ---
 > **Navigation:** Prev: [credly-2026-12-part-17.md](./credly-2026-12-part-17.md) | [Index](./credly-index.md) | Next: None
