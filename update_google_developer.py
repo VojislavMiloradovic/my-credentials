@@ -37,6 +37,7 @@ except ImportError:
 
 # PipelineBase Integration
 from pipeline_base import PipelineBase
+from text_normalization import normalize_text
 
 # ==============================================================================
 # MODULE-LEVEL CONSTANTS (for backward compatibility with tests)
@@ -337,6 +338,20 @@ class GoogleDeveloperBadgeModel(ProvenanceBase):
             datetime: lambda v: v.isoformat() if v else None,
         }
     }
+
+    @field_validator("title", mode="before")
+    @classmethod
+    def sanitize_title(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val)
+        return val
+
+    @field_validator("description", mode="before")
+    @classmethod
+    def sanitize_description(cls, val: Any) -> Any:
+        if isinstance(val, str):
+            return normalize_text(val, multiline=True)
+        return val
 
     @field_validator("date", mode="before")
     @classmethod
