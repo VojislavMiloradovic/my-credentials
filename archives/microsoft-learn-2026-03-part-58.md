@@ -24,7 +24,7 @@ artifacts: complete, index
 | **Set up put-away templates in Dynamics 365 Business Central** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/put-away-templates/) |
 | **Monitor your generative AI application** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/monitor-generative-ai-app/) |
 | **Get started and use functionality in Microsoft Dynamics 365 Human Resources** | Learningpaths | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/paths/get-started-use-human-resources/) |
-| **Set up and use Employee self service and Manager self service  in Dynamics 365 Human Resources** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/set-up-use-self-service/) |
+| **Set up and use Employee self service and Manager self service in Dynamics 365 Human Resources** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/set-up-use-self-service/) |
 | **Advanced project planning and task scheduling capabilities in Dynamics 365 Project Operations** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/advanced-project-planning-task-scheduling/) |
 | **Work with the costing sheet in Dynamics 365 Supply Chain Management** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-costing-sheet-dyn365-supply-chain-mgmt/) |
 | **Outbound warehouse operations using Dynamics 365 Supply Chain Management** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/outbound-operations-supply-chain-management/) |
@@ -58,7 +58,7 @@ artifacts: complete, index
 | **Understand the basics of Microsoft Dev Box** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/understand-basics-microsoft-dev-box/) |
 | **Create AI Builder prompts using your own Dataverse data** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/ai-builder-grounded-prompts/) |
 | **Examine Windows 365** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/examine-windows-365/) |
-| **Time entries and modern approvals  infrastructure in Dynamics 365 Project Operations** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/time-entries-modern-approvals/) |
+| **Time entries and modern approvals infrastructure in Dynamics 365 Project Operations** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/time-entries-modern-approvals/) |
 | **Configure warehouse management in Dynamics 365 Supply Chain Management** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/configure-warehouse-management-dyn365-supply-chain-mgmt/) |
 | **Use events and triggers in Dynamics 365 Business Central** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/events-triggers/) |
 | **Get started with discrete manufacturing in Dynamics 365 Supply Chain Management** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-discrete-manufacturing-dyn365-supply-chain-mgmt/) |

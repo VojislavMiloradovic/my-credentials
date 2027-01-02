@@ -64,7 +64,7 @@ artifacts: complete, index
 | **Guided project - Work with variable data in C#** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/guided-project-work-variable-data-c-sharp/) |
 | **Run pipelines in Azure Machine Learning** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/run-pipelines-azure-machine-learning/) |
 | **Build flows to manage user information** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-user-information/) |
-| **Management, troubleshooting, and support for Intune for Education (Partner Success Series)  ** | Modules | 2025-12-04 | N/A |
+| **Management, troubleshooting, and support for Intune for Education (Partner Success Series)** | Modules | 2025-12-04 | N/A |
 | **Explore Azure Database for MySQL - Flexible Server features that support mission-critical workloads** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-azure-database-for-mysql-features-that-support-mission-critical-workloads/) |
 | **Choose a deployment scenario for HoloLens device management** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/choose-deployment-strategy-hololens/) |
 

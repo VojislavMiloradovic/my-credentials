@@ -6,7 +6,7 @@ This document represents a unified, verifiable list of all 5147 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2027-01-01T14:17:40.740673+00:00 -->
+<!-- retrieved_at: 2027-01-02T08:25:29.632990+00:00 -->
 
 ## Verified Records Archive
 
@@ -606,7 +606,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Work with Text Analytics for health API** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-health-text-analytics/) |
 | **Migrate voice services from Skype for Business Server to Teams** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/migrate-voice-services-from-skype-for-business-server-to-teams/) |
 | **Automate Deployment of SAP on Azure** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/automate-deployment-of-sap-azure/) |
-| **Ensure business continuity and implement disaster recovery for SAP solutions on Azure​** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/ensure-business-continuity-implement-disaster-recovery/) |
+| **Ensure business continuity and implement disaster recovery for SAP solutions on Azure** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/ensure-business-continuity-implement-disaster-recovery/) |
 | **Implement disaster recovery for SAP workloads in Azure** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-disaster-recovery-for-sap-workloads-azure/) |
 | **Overview of Azure Stack Hub** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/overview-of-azure-stack-hub/) |
 | **Datacenter integration for Azure Stack Hub** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/datacenter-integration-azure-stack-hub/) |
@@ -1560,7 +1560,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Challenge Project - Dynamics 365 Customer Service** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/challenge-project-d365-customer-service/) |
 | **Put away items in the warehouse in Dynamics 365 Business Central** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/put-items-away/) |
 | **Manage inbound serial and lot numbers in Dynamics 365 Business Central** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-inbound-serial-lot-numbers/) |
-| **Performance testing, benchmarking, and optimization in Dynamics 365  Intelligent Order Management** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/performance-testing-intelligent-order-management/) |
+| **Performance testing, benchmarking, and optimization in Dynamics 365 Intelligent Order Management** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/performance-testing-intelligent-order-management/) |
 | **Manage resource lifecycles with deployment stacks** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-resource-lifecycles-deployment-stacks/) |
 | **Design emission calculations** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/sustainability-emissions-calculation/) |
 | **Set up a sustainability solution using Microsoft Sustainability Manager** | Learningpaths | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/paths/create-sustainability-solution/) |
@@ -2165,7 +2165,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Set up put-away templates in Dynamics 365 Business Central** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/put-away-templates/) |
 | **Monitor your generative AI application** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/monitor-generative-ai-app/) |
 | **Get started and use functionality in Microsoft Dynamics 365 Human Resources** | Learningpaths | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/paths/get-started-use-human-resources/) |
-| **Set up and use Employee self service and Manager self service  in Dynamics 365 Human Resources** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/set-up-use-self-service/) |
+| **Set up and use Employee self service and Manager self service in Dynamics 365 Human Resources** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/set-up-use-self-service/) |
 | **Advanced project planning and task scheduling capabilities in Dynamics 365 Project Operations** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/advanced-project-planning-task-scheduling/) |
 | **Work with the costing sheet in Dynamics 365 Supply Chain Management** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-costing-sheet-dyn365-supply-chain-mgmt/) |
 | **Outbound warehouse operations using Dynamics 365 Supply Chain Management** | Modules | 2026-03-12 | [Verify](https://learn.microsoft.com/en-us/training/modules/outbound-operations-supply-chain-management/) |
@@ -2199,7 +2199,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Understand the basics of Microsoft Dev Box** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/understand-basics-microsoft-dev-box/) |
 | **Create AI Builder prompts using your own Dataverse data** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/ai-builder-grounded-prompts/) |
 | **Examine Windows 365** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/examine-windows-365/) |
-| **Time entries and modern approvals  infrastructure in Dynamics 365 Project Operations** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/time-entries-modern-approvals/) |
+| **Time entries and modern approvals infrastructure in Dynamics 365 Project Operations** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/time-entries-modern-approvals/) |
 | **Configure warehouse management in Dynamics 365 Supply Chain Management** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/configure-warehouse-management-dyn365-supply-chain-mgmt/) |
 | **Use events and triggers in Dynamics 365 Business Central** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/events-triggers/) |
 | **Get started with discrete manufacturing in Dynamics 365 Supply Chain Management** | Modules | 2026-03-10 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-discrete-manufacturing-dyn365-supply-chain-mgmt/) |
@@ -2916,7 +2916,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Introduction to Dataverse for developers** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/introduction-dataverse-developers/) |
 | **Automate your workflow with GitHub Actions Part 2 of 2** | Learningpaths | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/paths/github-actions-2/) |
 | **Create and publish custom GitHub actions** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/create-custom-github-actions/) |
-| **Examine Microsoft  Secure Score** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/examine-microsoft-secure-score/) |
+| **Examine Microsoft Secure Score** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/examine-microsoft-secure-score/) |
 | **Discover AI for leaders in finance** | Learningpaths | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/paths/discover-microsoft-ai-leaders-financial-industry/) |
 | **Define a Microsoft AI strategy to create business value in finance** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/define-microsoft-ai-strategy-finance/) |
 | **Use Power Apps Instrumentation with Application Insights** | Modules | 2026-02-09 | [Verify](https://learn.microsoft.com/en-us/training/modules/instrumentation-app-insights/) |
@@ -3227,7 +3227,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Architect a data platform in Azure** | Learningpaths | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/architect-data-platform/) |
 | **Develop solutions that use Azure Cosmos DB** | Learningpaths | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/az-204-develop-solutions-that-use-azure-cosmos-db/) |
 | **Explore Azure Cosmos DB** | Modules | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-azure-cosmos-db/) |
-| **Guided project -  Create a DevOps Assistant with the Semantic Kernel SDK** | Modules | 2026-01-26 | N/A |
+| **Guided project - Create a DevOps Assistant with the Semantic Kernel SDK** | Modules | 2026-01-26 | N/A |
 | **Migrate ASP.NET Apps to Azure** | Learningpaths | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/migrate-dotnet-apps-azure/) |
 | **Migrate application workloads and data to Azure** | Learningpaths | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/migrate-application-workloads-data-azure/) |
 | **Migrate SQL Server workloads to Azure SQL Database** | Modules | 2026-01-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/migrate-sql-workloads-azure-sql-databases/) |
@@ -3503,7 +3503,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Manage secrets in Java applications - Zero Trust and Zero Secrets** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-secrets-java-applications-zero-trust/) |
 | **Describe the purpose and use of source control** | Learningpaths | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/paths/describe-purpose-use-source-control/) |
 | **Explain how a source control system helps manage files** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/explain-control-system-helps-manage-files/) |
-| **Guided Project –  Use GitHub to manage file updates** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/guided-project-github-manage-file-updates/) |
+| **Guided Project – Use GitHub to manage file updates** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/guided-project-github-manage-file-updates/) |
 | **Implement generative AI guardrails in Azure AI Foundry** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/moderate-content-detect-harm-azure-ai-content-safety-studio/) |
 | **Operationalize AI responsibly with Azure AI Foundry** | Learningpaths | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/paths/operationalize-ai-responsibly/) |
 | **Measure and mitigate risks for a generative AI app in Azure AI Foundry** | Modules | 2026-01-14 | [Verify](https://learn.microsoft.com/en-us/training/modules/measure-mitigate-risks-azure-ai-studio/) |
@@ -3989,7 +3989,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Explore computers** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-computers/) |
 | **Discover the basics of computing** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/discover-basics-computing/) |
 | **Explore security** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-security/) |
-| **Purchase Azure savings plan for compute ** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-savings-plan-for-compute/) |
+| **Purchase Azure savings plan for compute** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/azure-savings-plan-for-compute/) |
 | **Control Azure spending and manage bills with Microsoft Cost Management + Billing** | Learningpaths | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/paths/control-spending-manage-bills/) |
 | **Configure and manage costs as a Microsoft partner by using Microsoft Cost Management** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-costs-partner-cost-management/) |
 | **Optimize Azure costs with data analysis in Power BI** | Modules | 2025-12-26 | [Verify](https://learn.microsoft.com/en-us/training/modules/optimize-costs-data-analysis-powerbi/) |
@@ -4054,7 +4054,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Describe Dynamics 365 Supply Chain Management core capabilities** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/identify-general-capabilities-of-microsoft-dynamics/) |
 | **Introduction to Microsoft Dynamics 365 Supply Chain Management** | Learningpaths | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-dynamics-365-supply-chain-management/) |
 | **Enhance nonprofit volunteer management with Microsoft Copilot** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/enhance-nonprofit-volunteer-management-microsoft-copilot/) |
-| **Create a Dataverse table for the machine ordering app  - Online workshop** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/dataverse-lab-manual-online-workshop/) |
+| **Create a Dataverse table for the machine ordering app - Online workshop** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/dataverse-lab-manual-online-workshop/) |
 | **Create a model-driven Power Apps app for machine ordering - Online Workshop** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/power-apps-model-driven-apps-online-workshop/) |
 | **Introduction to Azure Bot Service and Bot Framework Composer** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/intro-to-bot-service-bot-framework-composer/) |
 | **Document and test your Power Apps application** | Modules | 2025-12-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/document-test-powerapps-app/) |
@@ -4633,7 +4633,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Guided project - Work with variable data in C#** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/guided-project-work-variable-data-c-sharp/) |
 | **Run pipelines in Azure Machine Learning** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/run-pipelines-azure-machine-learning/) |
 | **Build flows to manage user information** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-user-information/) |
-| **Management, troubleshooting, and support for Intune for Education (Partner Success Series)  ** | Modules | 2025-12-04 | N/A |
+| **Management, troubleshooting, and support for Intune for Education (Partner Success Series)** | Modules | 2025-12-04 | N/A |
 | **Explore Azure Database for MySQL - Flexible Server features that support mission-critical workloads** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/explore-azure-database-for-mysql-features-that-support-mission-critical-workloads/) |
 | **Choose a deployment scenario for HoloLens device management** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/choose-deployment-strategy-hololens/) |
 | **Microsoft for Healthcare training environment preparation** | Modules | 2025-12-04 | [Verify](https://learn.microsoft.com/en-us/training/modules/training-environment-preparation-healthcare/) |
@@ -4834,7 +4834,7 @@ This document represents a unified, verifiable list of all 5147 records.
 | **Describe the business value of extending business solutions by using Microsoft Power Platform** | Modules | 2025-11-25 | [Verify](https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/) |
 | **Create readable code with conventions, whitespace, and comments in C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-readable-code/) |
 | **Add decision logic to your code using `if`, `else`, and `else if` statements in C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-if-elseif-else/) |
-| **Accessibility: Build the foundation for inclusive learning ** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/accessibility-build-foundation-inclusive-learning/) |
+| **Accessibility: Build the foundation for inclusive learning** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/accessibility-build-foundation-inclusive-learning/) |
 | **Call methods from the .NET Class Library using C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-call-methods/) |
 | **Get started with OneNote for education** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-with-onenote/) |
 | **Introduction to Microsoft security solutions** | Learningpaths | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-security-solutions/) |

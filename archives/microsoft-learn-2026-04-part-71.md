@@ -48,7 +48,7 @@ artifacts: complete, index
 | **Challenge Project - Dynamics 365 Customer Service** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/challenge-project-d365-customer-service/) |
 | **Put away items in the warehouse in Dynamics 365 Business Central** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/put-items-away/) |
 | **Manage inbound serial and lot numbers in Dynamics 365 Business Central** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-inbound-serial-lot-numbers/) |
-| **Performance testing, benchmarking, and optimization in Dynamics 365  Intelligent Order Management** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/performance-testing-intelligent-order-management/) |
+| **Performance testing, benchmarking, and optimization in Dynamics 365 Intelligent Order Management** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/performance-testing-intelligent-order-management/) |
 | **Manage resource lifecycles with deployment stacks** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/manage-resource-lifecycles-deployment-stacks/) |
 | **Design emission calculations** | Modules | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/sustainability-emissions-calculation/) |
 | **Set up a sustainability solution using Microsoft Sustainability Manager** | Learningpaths | 2026-04-24 | [Verify](https://learn.microsoft.com/en-us/training/paths/create-sustainability-solution/) |

@@ -58,7 +58,7 @@ artifacts: complete, index
 | **Describe the business value of extending business solutions by using Microsoft Power Platform** | Modules | 2025-11-25 | [Verify](https://learn.microsoft.com/en-us/training/modules/describe-business-value-extend-business-solutions-microsoft-power-platform/) |
 | **Create readable code with conventions, whitespace, and comments in C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-readable-code/) |
 | **Add decision logic to your code using `if`, `else`, and `else if` statements in C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-if-elseif-else/) |
-| **Accessibility: Build the foundation for inclusive learning ** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/accessibility-build-foundation-inclusive-learning/) |
+| **Accessibility: Build the foundation for inclusive learning** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/accessibility-build-foundation-inclusive-learning/) |
 | **Call methods from the .NET Class Library using C#** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/csharp-call-methods/) |
 | **Get started with OneNote for education** | Modules | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/modules/get-started-with-onenote/) |
 | **Introduction to Microsoft security solutions** | Learningpaths | 2025-11-24 | [Verify](https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-security-solutions/) |

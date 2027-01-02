@@ -45,7 +45,7 @@ artifacts: complete, index
 | **Work with Text Analytics for health API** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/work-health-text-analytics/) |
 | **Migrate voice services from Skype for Business Server to Teams** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/migrate-voice-services-from-skype-for-business-server-to-teams/) |
 | **Automate Deployment of SAP on Azure** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/automate-deployment-of-sap-azure/) |
-| **Ensure business continuity and implement disaster recovery for SAP solutions on Azure​** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/ensure-business-continuity-implement-disaster-recovery/) |
+| **Ensure business continuity and implement disaster recovery for SAP solutions on Azure** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/ensure-business-continuity-implement-disaster-recovery/) |
 | **Implement disaster recovery for SAP workloads in Azure** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/implement-disaster-recovery-for-sap-workloads-azure/) |
 | **Overview of Azure Stack Hub** | Learningpaths | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/paths/overview-of-azure-stack-hub/) |
 | **Datacenter integration for Azure Stack Hub** | Modules | 2026-07-08 | [Verify](https://learn.microsoft.com/en-us/training/modules/datacenter-integration-azure-stack-hub/) |
