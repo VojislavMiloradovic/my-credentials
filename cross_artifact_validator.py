@@ -2846,6 +2846,7 @@ class CrossArtifactValidator:
                 self.add_result(
                     ValidationResult(
                         check_name=f"public_text_hygiene_{label}",
+                        platform=None,
                         passed=True,
                         message=(
                             f"{label} contains no disallowed invisible/control "
@@ -2865,6 +2866,7 @@ class CrossArtifactValidator:
                 self.add_result(
                     ValidationResult(
                         check_name=f"public_text_hygiene_{label}",
+                        platform=None,
                         passed=False,
                         expected=0,
                         actual=affected,
@@ -2887,6 +2889,7 @@ class CrossArtifactValidator:
                 self.add_result(
                     ValidationResult(
                         check_name=f"public_text_hygiene_{txt_label}",
+                        platform=None,
                         passed=True,
                         message=(
                             f"{txt_label} contains no disallowed invisible/control "
@@ -2908,6 +2911,7 @@ class CrossArtifactValidator:
                 self.add_result(
                     ValidationResult(
                         check_name=f"public_text_hygiene_{txt_label}",
+                        platform=None,
                         passed=False,
                         expected=0,
                         actual=len(issues),
