@@ -54,7 +54,9 @@ tests/
 │   ├── test_sanitize_gdev_mhtml.py
 │   ├── test_sanitize_ms_export.py
 │   ├── test_staged_publication.py
+│   ├── test_text_normalization.py
 │   ├── test_transactional_publication.py
+│   ├── test_update_gitleaksignore.py
 │   ├── test_validate_manifest.py
 │   ├── test_validation_summary.py
 │   ├── test_verify_assertions.py
@@ -271,12 +273,12 @@ uv run pytest tests/integration/test_provider_contracts.py -k "loss_guard" -v
 # Test baseline migration (simulates schema version bump)
 # 1. Create a baseline with old schema version
 # 2. Run pipeline - should auto-regenerate baseline with new schema version
-# 3. Verify new baseline has fingerprint_schema_version: 2
+# 3. Verify new baseline has fingerprint_schema_version: 3
 
 # Manual test:
 # 1. Edit for_validation/google-developer-baseline.json, change fingerprint_schema_version to 1
 # 2. Run: uv run python update_google_developer.py
-# 3. Verify new baseline has fingerprint_schema_version: 2 and regenerated
+# 3. Verify new baseline has fingerprint_schema_version: 3 and regenerated
 ```
 
 ### Verifying Schema-Driven Hashing
@@ -463,10 +465,27 @@ uv run python verify_assertions.py --limit 10 --dry-run
 ## Testing Staged Fail-Closed Publication & L1-First Feeds
 
 - `tests/integration/test_jsonld_generation.py` & `tests/integration/test_llms_generation.py` verify L1-first generation from `for_validation/*.json`, preservation of `sourceRecordId`, optional cross-provider `claimId`, deterministic `sourceHash`, full ISO-8601 timestamps, retirement metadata, compact `credentials.feed.json` (`schemaVersion: "2.0"`, `previousSnapshotId`, `assertionCheckStatus`), `credentials.ndjson`, shared `#/$defs/credentialRecord` & `#/$defs/deltaFeed` schema validation, semantic `credentials.delta.json` (`changedFields`, `summaryByPlatform`, `retiredIds`, `reinstatedIds`, `retrievedAt` noise suppression), bounded rolling `credentials.changelog.ndjson`, and discovery references in `llms.txt` / `llms-full.txt`.
-- `tests/unit/test_staged_publication.py` verifies `PipelineBase._enrich_record_list_provenance`, `publish_staged.py` stage isolation, `validate_staged_schemas` pre-promotion checks, fail-closed abort before live mutation, atomic promotion with rollback, and `cross_artifact_validator.py` L1-to-JSON-LD `sourceHash` & machine-feed parity checks.
+- `tests/unit/test_staged_publication.py` verifies `PipelineBase._enrich_record_list_provenance`, `publish_staged.py` stage isolation, `validate_staged_schemas` pre-promotion checks, fail-closed abort before live mutation, atomic promotion with rollback, and `cross_artifact_validator.py` L1-to-JSON-LD `sourceHash` & machine-feed parity checks. Its `_seed_mini_repo()` helper copies an explicit list of root Python modules, so new shared root modules (such as `text_normalization.py`) must be listed there as well.
 
 ```bash
 # Run transactional, staged publication, L1 feed, and workflow security tests
 uv run pytest tests/unit/test_staged_publication.py tests/unit/test_transactional_publication.py tests/unit/test_workflow_security.py -v
 uv run pytest tests/integration/test_jsonld_generation.py tests/integration/test_llms_generation.py -v
 ```
+
+## Testing Unicode Text Normalization & Hygiene
+
+`tests/unit/test_text_normalization.py` covers `text_normalization.py`, Unicode-aware `claimId` generation, AWS raw-title ID stability, and `cross_artifact_validator.py`'s `validate_public_text_hygiene()` checks:
+
+| Test Class | Coverage |
+|---|---|
+| `TestTextNormalization` | NFC preservation (`™`, `®`, `‑`, CJK, accents, emoji `U+FE0F`), context-aware `Cf` stripping (ZWSP, BOM, bidi, multi-char ZWJ/ZWNJ runs, valid emoji ZWJ and Persian/Indic ZWNJ), `Cc`/`Zl`/`Zp`/`U+FFFD` removal, and `Zs`/whitespace collapsing |
+| `TestUnicodeClaimId` | `normalize_claim_key_text()` and `compute_claim_id()` ASCII legacy parity plus distinct keys for non-ASCII scripts (e.g., Simplified Chinese AWS titles) |
+| `TestAwsCsvOptionB2` | Keeps raw CSV title for `generate_badge_id()` stability while normalizing display titles before stripping `[RETIRED]` / `[RETIRING - YYYY-MM-DD]` prefixes |
+| `TestValidatorTextHygiene` | `public_text_hygiene_*` checks detect disallowed invisible/control characters in `credentials.ndjson`, `credentials.jsonld`, `credentials.feed.json`, `llms.txt`, and `llms-full.txt` while passing clean Unicode artifacts |
+
+```bash
+# Run Unicode text normalization and hygiene unit tests
+uv run pytest tests/unit/test_text_normalization.py -v
+```
+
