@@ -1,9 +1,9 @@
 ---
 archive_platform: Google Skills Credentials
 chunk_part: 11 of 11
-date_range: 2026-12-15 to 2026-12-19
-total_entries: 25
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-11.md
+date_range: 2026-12-15 to 2027-01-02
+total_entries: 26
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2027-01-part-11.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
@@ -15,6 +15,7 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2027-01-02 | [Apply AI Agents in Business Workflows](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30751001) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Streaming ML, Containers, and Observability](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Templates, Deployment, and Job Updates](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Secure your Agents with Gemini Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699) | Google Cloud | Google Skill Badge |

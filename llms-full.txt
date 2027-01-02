@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2027-01-02 08:30 UTC
+> **Last Generated:** 2027-01-02 09:34 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -70,27 +70,28 @@ Showing latest 10 of 5,147 achievements. View full dataset via [Platform Archive
 
 **Public Profile:** [Verify Google Skills Profile](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b)
 
-**Total Portfolio Credentials:** 509
-**Total Verified Skills Mapped:** 508
+**Total Portfolio Credentials:** 510
+**Total Verified Skills Mapped:** 509
 
 #### Google Skills Learning Statistics
 
 | Metric | Count |
 | :--- | :---: |
-| **Check** | 2,969 |
+| **Check** | 3,058 |
 | **Classroom** | 0 |
-| **Course** | 453 |
+| **Course** | 520 |
 | **Game** | 18 |
-| **Lab** | 418 |
-| **Lesson** | 5,114 |
+| **Lab** | 433 |
+| **Lesson** | 5,300 |
 | **Path** | 18 |
 
 #### Latest Earned Credentials
 
-Showing latest 10 of 509 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2026-12-part-11.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2026-12-part-11.md)), or [Monolithic File](./archives/google-skills-complete.md).
+Showing latest 10 of 510 credentials. View full dataset via [Platform Archive Index](./archives/google-skills-index.md) ([Raw Index](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-index.md)), latest slice [Latest Slice](./archives/google-skills-2027-01-part-11.md) ([Raw](https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/google-skills-2027-01-part-11.md)), or [Monolithic File](./archives/google-skills-complete.md).
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2027-01-02 | [Apply AI Agents in Business Workflows](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30751001) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Streaming ML, Containers, and Observability](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Templates, Deployment, and Job Updates](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Secure your Agents with Gemini Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699) | Google Cloud | Google Skill Badge |
@@ -100,7 +101,6 @@ Showing latest 10 of 509 credentials. View full dataset via [Platform Archive In
 | 2026-12-18 | [AI Boost Bootcamp: How to Use Gemini for HR 201](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442122) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Hill Climb Generative and Agentic Systems](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442098) | Google Cloud | Google Skill Badge |
 | 2026-12-18 | [Gemini Notebook: Query Regulations and Policies](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442048) | Google Cloud | Google Skill Badge |
-| 2026-12-18 | [Gemini Notebook: Prepare for Client Meetings](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30442031) | Google Cloud | Google Skill Badge |
 <!-- GOOGLE_SKILLS_END -->
 
 ## Amazon Web Services Credentials
@@ -4402,18 +4402,19 @@ This document represents a unified, verifiable list of all 1859 records.
 
 # Complete Google Skills Credentials Archive
 
-This document represents a unified, verifiable list of all 509 records.
+This document represents a unified, verifiable list of all 510 records.
 
 <!-- layer: L2_published -->
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2027-01-02T03:53:53.900741+00:00 -->
+<!-- retrieved_at: 2027-01-02T09:34:14.610292+00:00 -->
 
 ## Verified Records Archive
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2027-01-02 | [Apply AI Agents in Business Workflows](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30751001) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Streaming ML, Containers, and Observability](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456947) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Dataflow: Templates, Deployment, and Job Updates](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456838) | Google Cloud | Google Skill Badge |
 | 2026-12-19 | [Secure your Agents with Gemini Platform](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/30456699) | Google Cloud | Google Skill Badge |

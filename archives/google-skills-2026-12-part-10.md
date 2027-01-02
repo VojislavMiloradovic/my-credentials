@@ -11,7 +11,7 @@ artifacts: complete, index
 
 # Google Skills Credentials -- Part 10
 
-> **Navigation:** Prev: [google-skills-2026-11-part-09.md](./google-skills-2026-11-part-09.md) | [Index](./google-skills-index.md) | Next: [google-skills-2026-12-part-11.md](./google-skills-2026-12-part-11.md) | [Complete Archive](./google-skills-complete.md)
+> **Navigation:** Prev: [google-skills-2026-11-part-09.md](./google-skills-2026-11-part-09.md) | [Index](./google-skills-index.md) | Next: [google-skills-2027-01-part-11.md](./google-skills-2027-01-part-11.md) | [Complete Archive](./google-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
@@ -64,5 +64,5 @@ artifacts: complete, index
 | 2026-11-17 | [Accelerate Agent Development with Antigravity and Agents CLI](https://www.skills.google/public_profiles/2011cb91-6066-4d7f-bbec-644b1530829b/badges/29712979) | Google Cloud | Google Skill Badge |
 
 ---
-> **Navigation:** Prev: [google-skills-2026-11-part-09.md](./google-skills-2026-11-part-09.md) | [Index](./google-skills-index.md) | Next: [google-skills-2026-12-part-11.md](./google-skills-2026-12-part-11.md)
+> **Navigation:** Prev: [google-skills-2026-11-part-09.md](./google-skills-2026-11-part-09.md) | [Index](./google-skills-index.md) | Next: [google-skills-2027-01-part-11.md](./google-skills-2027-01-part-11.md)
 
