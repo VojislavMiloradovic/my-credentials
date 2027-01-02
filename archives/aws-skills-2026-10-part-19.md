@@ -1,29 +1,22 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 24 of 34
-date_range: 2026-10-05 to 2026-10-10
-total_entries: 41
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-24.md
+chunk_part: 19 of 25
+date_range: 2026-10-02 to 2026-10-10
+total_entries: 52
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-10-part-19.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
 ---
 
-# AWS Skill Builder Credentials -- Part 24
+# AWS Skill Builder Credentials -- Part 19
 
-> **Navigation:** Prev: [aws-skills-2026-10-part-23.md](./aws-skills-2026-10-part-23.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-25.md](./aws-skills-2026-10-part-25.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-10-part-18.md](./aws-skills-2026-10-part-18.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-20.md](./aws-skills-2026-10-part-20.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
-| 2026-10-10 | [How Agentic AI Is Transforming Game Infrastructure Management](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [How Amazon Achieved Full Stack Observability Across 400 Offices with Amazon OpenSearch Serverless](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [Integrating Amazon Bedrock AgentCore with Slack](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [Low-latency, high-throughput SQS event processing with AWS Lambda provisioned mode](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [Migrate from Amazon Nova 1 to Amazon Nova 2 on Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [Modernizing SAP Workloads on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-10 | [Multi-tenant LLM analytics with row-level security: How we built a secure agent on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-10 | [Object detection with Amazon Nova 2 Lite](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-10-05 | [[RETIRED]‍‌‍‌‍‍‍‌‌ AWS‌‍‍‌ Free‌‍‍‌‍ Tier:‌‌‌‍‍‌‍ Introduction‍‍‍‍‌ to‌ Offerings‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‌‌‍‌‌‌‍‍‍‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‌‌‍‍‌‍‌‌‌‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‌‌‌‌‍‌‌‌‌‌‌‌‍‍‍‍‌‌‌‌‍‍‍‌‍‌‍‍‌‍‌‌‍‍‌‍‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‌‍‌‍‍‌‌‍‌‌‌‍‍‍‌‍‍‍‍‍‌‍‌‍‌‌‌‌‍‍‌‌‍‌‌‍‌‌‌‍‍‌‍‌‌‌‍‌‍‍‌‌‍‍‌‌‍‌‍‌‍‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‍‍‍‍‌‌‍‌‌‌‍‍‌‌‌‍‍‌‍‌‌‌‌‍‍‍‍‌‌‍‍‌‍‌‌‌‌‍‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‌‌‍‌‍‍‍‌‍‍‍‌‍‍‌‍‍‍‍‍‍‍‍‌‌‌‍‌‍‌‍‌‍‌‌‍‌‌‍‌‍‍‍‌‍‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‍‌‍‌‍‍‍‍‌‌‍‌‌‍‌‍‍‌‍‌‌‌‍‌‍‍‍‍‌‌‍‍‍‌‌‌‍‍‍‌‍‌‌‌‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‌‌‍‌‍‍‍‍‌‍‍‌‌‌‌‍‌‌‍‍‌‍‌‍‌‌‌‌‍‍‌‌‌‍‍‍‍‌‌‍‍‌‌‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-10-05)* |
+| 2026-10-05 | [AWS Free Tier: Introduction to Offerings](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-10-05)* |
 | 2026-10-05 | [Amazon Connect Outbound Communication Foundations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-05 | [Amazon Quick for marketing: From scattered data to strategic action](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-05 | [Amazon Quick for Sales Professionals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -56,7 +49,25 @@ artifacts: complete, index
 | 2026-10-05 | [Introduction to Publisher Domain](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-05 | [Introduction to SaaS Pricing and Packaging](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-10-05 | [Mastering the AWS Marketplace for Independent Software Vendors (ISV)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-05 | [Mastering the AWS Marketplace for System Integrators (SI)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Amazon Nova 2: Understanding Models](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Amazon SageMaker Unified Studio Foundations for Data Analytics - Digital](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Choosing your AWS identity service](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Introduction to Amazon EC2 P6e-GB300 UltraServers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Introduction to Amazon Nova Forge](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Introduction to AWS Security Agent (Tech Preview)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Introduction to Managed PostgreSQL offerings on AWS](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Monitor Java applications using Amazon CloudWatch Application Signals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [PostgreSQL for Amazon Aurora and RDS (Core) Learning Plan - Introduction](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [PostgreSQL Security](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Production Operations for Amazon ECS and Amazon EKS: Beyond Deployment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Production-grade AI agents for financial compliance: Lessons from Stripe](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Protect Your Web-facing Workloads with AWS Security Services](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Quiz - Agentic AI Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Quiz - Generative AI Fundamentals](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [re:Invent 2025 Amazon Connect New Feature Releases](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-10-02 | [Real-time voice agents with Stream Vision Agents and Amazon Nova 2 Sonic](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-10-part-23.md](./aws-skills-2026-10-part-23.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-25.md](./aws-skills-2026-10-part-25.md)
+> **Navigation:** Prev: [aws-skills-2026-10-part-18.md](./aws-skills-2026-10-part-18.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-10-part-20.md](./aws-skills-2026-10-part-20.md)
 

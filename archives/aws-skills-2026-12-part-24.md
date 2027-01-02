@@ -1,20 +1,32 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 30 of 34
-date_range: 2026-11-15 to 2026-11-26
-total_entries: 46
-raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-11-part-30.md
+chunk_part: 24 of 25
+date_range: 2026-11-15 to 2026-12-27
+total_entries: 48
+raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-12-part-24.md
 layer: L2_published
 transform: 1:1_pass_through
 artifacts: complete, index
 ---
 
-# AWS Skill Builder Credentials -- Part 30
+# AWS Skill Builder Credentials -- Part 24
 
-> **Navigation:** Prev: [aws-skills-2026-11-part-29.md](./aws-skills-2026-11-part-29.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-31.md](./aws-skills-2026-12-part-31.md) | [Complete Archive](./aws-skills-complete.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-23.md](./aws-skills-2026-11-part-23.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2027-01-part-25.md](./aws-skills-2027-01-part-25.md) | [Complete Archive](./aws-skills-complete.md)
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-12-27 | [Getting Started with Amazon Ergo on Amazon Bedrock](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Getting Started with AWS Deadline Cloud](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Getting Started with AWS Lambda Customer-Managed Runtimes](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Getting Started with Elastic Load Balancing for Envoy](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to Amazon Connect Customer Predictive Intent](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to Amazon Connect Customer Testing and Simulation](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to AWS Systems Manager Cloud Extensions](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to Shared Kiro Crew](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to Automatic Cataloging of Amazon SageMaker AI Assets in AWS Glue Data Catalog and AWS Context](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Introduction to Amazon S3 Tables Managed Migration](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-12-27 | [Managing Certificates Across Your AWS Organization with ACM Plans](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-11-26 | [Amazon WorkSpaces Operations at Scale Knowledge Badge Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS Assessment |
 | 2026-11-26 | [AWS Mainframe Modernization Foundations - Knowledge Badge Readiness Path](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Learning plan |
 | 2026-11-26 | [Create streaming video with captions, subtitles, and audio tracks using AWS AI services](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-23 | [Architecting SASE solutions using AWS Local Zones](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -51,17 +63,7 @@ artifacts: complete, index
 | 2026-11-22 | [Running multi-day AZ evacuation drills with ARC Zonal Shift](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-15 | [AWS for Media & Entertainment Content Production Concepts and Roles](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-11-15 | [AWS for Media & Entertainment Content Production Learning Plan Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-11-15 | [AWS for Media & Entertainment Content Production Storage Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified AI Business Strategist (AIB-C01 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified AI Practitioner  (AIF-C01 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Cloud Practitioner (CLF-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified CloudOps Engineer - Associate (SOA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Data Engineer - Associate (DEA-C01 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Developer - Associate (DVA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Machine Learning Engineer - Associate (MLA-C02 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Solutions Architect - Associate (SAA-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
-| 2026-11-15 | [Exam Prep Overview: AWS Certified Solutions Architect - Professional (SAP-C03 - English)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Certification Exam Preparation |
 
 ---
-> **Navigation:** Prev: [aws-skills-2026-11-part-29.md](./aws-skills-2026-11-part-29.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2026-12-part-31.md](./aws-skills-2026-12-part-31.md)
+> **Navigation:** Prev: [aws-skills-2026-11-part-23.md](./aws-skills-2026-11-part-23.md) | [Index](./aws-skills-index.md) | Next: [aws-skills-2027-01-part-25.md](./aws-skills-2027-01-part-25.md)
 

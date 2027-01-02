@@ -1,8 +1,8 @@
 ---
 archive_platform: AWS Skill Builder Credentials
-chunk_part: 1 of 34
-date_range: null to 2026-01-12
-total_entries: 32
+chunk_part: 1 of 25
+date_range: null to 2026-01-29
+total_entries: 55
 raw_url: https://raw.githubusercontent.com/VojislavMiloradovic/my-credentials/main/archives/aws-skills-2026-01-part-01.md
 layer: L2_published
 transform: 1:1_pass_through
@@ -15,6 +15,29 @@ artifacts: complete, index
 
 | Date Earned | Credential Name | Issuer | Verification Type |
 | :---: | :--- | :--- | :---: |
+| 2026-01-29 | [How Orchestration Works with AI Agents](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-01-29)* |
+| 2026-01-28 | [Cloud for Small Business Owners](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-27 | [Amazon RDS Service Primer](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-26 | [AWS Storage Services - Portfolio Introduction](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-25 | [AWS Block Storage Services Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-25 | [Introduction to AWS Identity and Access Management (IAM)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-24 | [Amazon FSx Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-24 | [Cloud for Risk and Compliance Executives](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-23 | [Amazon Security Lake Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-22 | [Amazon Bedrock Getting Started](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-21 | [AWS SimuLearn: Cloud First Steps](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-01-20 | [AWS Foundations: Getting Started with the AWS Cloud Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-19 | [Building a Generative AI-Ready Organization](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-18 | [AWS Compute Services Overview](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-18 | [AWS SimuLearn: File Systems in the Cloud](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-01-17 | [Amazon Q Introduction](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-01-17)* |
+| 2026-01-17 | [Introduction to the AWS Cloud Adoption Framework (CAF)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-17 | [The Cloud Architect Role in the AWS Cloud](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-16 | [AWS SimuLearn: Cloud Computing Essentials](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | AWS SimuLearn |
+| 2026-01-16 | [Introduction to Containers](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-15 | [Planning a Generative AI Project](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-14 | [Exploring Artificial Intelligence Use Cases and Applications](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| 2026-01-13 | [Responsible Artificial Intelligence Practices](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-01-12 | [Generative AI for Executives](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | 2026-01-11 | [AWS Command Line Interface (CLI) Basics](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired, 2026-01-11)* |
 | 2026-01-11 | [Introduction to Machine Learning: Art of the Possible](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
@@ -24,8 +47,8 @@ artifacts: complete, index
 | 2026-01-06 | [Job Roles in the Cloud](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | null | [CloudEndure Migration Training - Technical](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired)* |
 | null | [Selling in AWS Marketplace (Technical)](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course [WARN] *Content retired (platform-flagged: Source CSV Status=Retired)* |
-| null | [[RETIRING‌‌‌‍‌‍‌‌‍ -‍‌‌‍ 2027-01-14]‌‌‍‍‌‍‌‍ Blu‍‍‍ Age‌‌‍‌ L3‍‌‍‍‍ AS/400‌‌‌‍‍‍‌‍‍ Assessment‌‌‍‌‌‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‌‌‌‍‌‍‌‍‌‍‍‌‌‍‍‌‌‍‍‍‍‌‌‍‍‌‍‌‍‍‌‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‌‍‍‌‍‍‌‍‍‌‌‌‌‍‍‍‍‍‌‍‍‌‌‌‍‍‌‌‍‌‌‍‍‍‍‌‍‌‍‌‍‌‌‍‍‍‌‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‌‍‍‌‍‍‍‌‌‍‌‌‌‍‌‍‌‍‌‍‍‌‌‍‍‌‌‍‍‍‍‌‌‍‍‌‍‌‍‍‌‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‌‌‍‌‌‌‍‍‌‌‌‌‍‍‌‍‌‌‌‍‌‌‌‍‍‌‍‍‌‌‍‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‌‍‍‍‌‍‍‍‍‍‌‍‌‍‌‍‍‌‌‌‍‍‌‍‍‌‍‌‍‌‌‌‌‍‍‌‍‍‌‍‌‌‌‍‍‌‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‍‌‍‍‍‍‌‍‍‍‌‌‍‌‌‌‌‌‌‌‌‍‌‍‍‍‍‍‌‌‌‍‌‌‍‌‍‍‍‍‌‍‍‌‌‌‍‍‌‍‌‍‍‌‌‍‍‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‌‌‍‌‍‍‍‌‌‌‌‌‍‍‍‌‍‌‍‌‌‌‌‍‌‍‍‍‍‌‌‌‌‌‍‍‌‍‍‍‍‌‌‍‍‍](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
-| null | [[RETIRING‍‍‍‌‌‌‌ -‍‍‌‌ 2027-01-14]‌‍‍‍‍‍‌‍‌ Blu‍‍‌‌ Age‌‍‍ Level‍‌‍‍ 3‍‌‍‍ (L3)‍‌‌‌‌‍‌ Assessment‍‍‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‍‌‌‌‌‌‌‌‍‌‍‌‍‍‍‌‌‌‌‍‌‍‍‍‍‍‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‌‌‍‌‌‌‍‍‍‍‍‌‍‌‍‍‌‍‍‌‍‌‌‌‍‍‌‍‌‌‍‌‍‌‌‌‍‍‍‍‌‍‍‌‌‍‍‍‍‍‌‍‍‍‌‍‍‌‍‌‍‍‌‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‌‍‍‌‌‍‍‌‌‍‌‍‍‌‍‍‍‌‌‌‍‍‌‌‌‌‌‌‌‍‌‍‌‍‍‍‌‌‌‌‍‌‍‍‍‍‍‍‍‌‍‍‌‌‌‍‍‍‍‌‌‍‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‍‌‍‍‍‍‌‍‌‌‌‍‍‍‍‌‍‍‌‍‌‌‍‍‌‍‌‍‍‍‍‍‍‍‍‍‌‌‌‍‍‍‍‍‍‌‌‍‍‍‍‌‍‍‌‌‍‌‍‌‍‌‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‌‌‍‍‌‍‌‍‍‍‍‌‍‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‍‌‌‍‌‌‌‍‌‌‍‍‌‌‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‍‌‍‍‌‍‌‍‌‌‌‍‍‍‍‌‌‍‌‌‌‌‍‍‍‌‍‌‌‍‌‌‍‍‍‌‍‍‍‍‍‌‍‌‌‌‍‍‌‍‌‍‌‍‌‍‌‍‍‌‌‌‌‍‌‌‍‍‌‌‍‍‌‌‌‌‌‌‌‌‍‌‍‌‍‌‌‍‌‌‌‍‍‍‍‌‍‍‍‍‍‌‍‍‌‍‌‌‍‍‌‌‌‌‌‍‍‍‍‍‌‍‌‌‍‍‌‍‌‌‌‍‌‌‍‍‍‍‌‌‍‌](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| null | [Blu Age L3 AS/400 Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
+| null | [Blu Age Level 3 (L3) Assessment](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | null | [AWS Agentic AI Demonstrated](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Microcredential |
 | null | [AWS AI Business Strategist - AI Governance Structures and Regulatory Compliance](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
 | null | [AWS AI Business Strategist - AI Solution Types and Enterprise Considerations](https://skillsprofile.skillbuilder.aws/user/vojislavmiloradovic) | Amazon Web Services | Digital course |
