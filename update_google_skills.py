@@ -62,12 +62,12 @@ HEADERS = {
 
 # Optional internal learning statistics manually editable by user
 INTERNAL_STATS = {
-    "Course": 453,
-    "Check": 2969,
+    "Course": 520,
+    "Check": 3058,
     "Classroom": 0,
     "Game": 18,
-    "Lab": 418,
-    "Lesson": 5114,
+    "Lab": 433,
+    "Lesson": 5300,
     "Path": 18,
 }
 
