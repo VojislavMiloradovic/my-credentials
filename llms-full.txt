@@ -2,7 +2,7 @@
   VOJISLAV MILORADOVIC - CONSOLIDATED CREDENTIALS ARCHIVE (llms-full.txt)
 ========================================================================
 
-> **Last Generated:** 2027-01-02 08:28 UTC
+> **Last Generated:** 2027-01-02 08:30 UTC
 
 --- BEGIN FILE: README.md ---
 
@@ -4940,7 +4940,7 @@ This document represents a unified, verifiable list of all 2431 records.
 <!-- transform: 1:1_pass_through -->
 <!-- artifacts: complete, index -->
 
-<!-- retrieved_at: 2027-01-01T14:51:24.143597+00:00 -->
+<!-- retrieved_at: 2027-01-02T08:30:01.391704+00:00 -->
 
 ## Verified Records Archive
 
@@ -5104,20 +5104,20 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-12 | **Knowledge Badge - Get Started with AI Agents on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/40b2e09f-af87-41d6-bfe3-4d675b87ed73) |
 | 2026-12 | **Knowledge Badge - Get Started with Data Governance on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/9a0e7d26-37a2-4638-9a59-ab2060b293eb) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks Apps** | Databricks | [Verify Record](https://credentials.databricks.com/dfdd3984-6f37-4375-b99f-948dd7d451cd) |
-| 2026-12 | **Knowledge Badge -  Get Started with Databricks for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) |
+| 2026-12 | **Knowledge Badge - Get Started with Databricks for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks for Data Warehousing** | Databricks | [Verify Record](https://credentials.databricks.com/e6e18123-d312-451f-b627-93920ec14921) |
-| 2026-12 | **Knowledge Badge -   Get Started with Databricks for Generative AI** | Databricks | [Verify Record](https://credentials.databricks.com/b7950c00-b888-4e85-8216-736cc75c8d38) |
+| 2026-12 | **Knowledge Badge - Get Started with Databricks for Generative AI** | Databricks | [Verify Record](https://credentials.databricks.com/b7950c00-b888-4e85-8216-736cc75c8d38) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks for Machine Learning** | Databricks | [Verify Record](https://credentials.databricks.com/b09dd6bb-0133-42d2-9428-128ecb3daba8) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks: End to End** | Databricks | [Verify Record](https://credentials.databricks.com/8e9c1e48-91d6-4b54-9b00-b8aecd06d759) |
 | 2026-12 | **Knowledge Badge - Get Started with Lakebase** | Databricks | [Verify Record](https://credentials.databricks.com/f55df850-8026-4638-a5f0-b4d2c18b7461) |
-| 2026-12 | **Knowledge Badge -  Get Started with SQL Analytics and BI on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) |
+| 2026-12 | **Knowledge Badge - Get Started with SQL Analytics and BI on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) |
 | 2026-12 | **Implementing SAP S/4HANA Cloud Public Edition, Sales Configuration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhud-kagum-bacaf-cahyl-sekit) |
 | 2026-12 | **Introduction to SAP Integration Suite, managed gateway for spend management and SAP Business Network** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xosos-vutin-bofar-mopur-hamin) |
 | 2026-12 | **Configuring Global Settings for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepos-colol-dakon-tilan-godub) |
 | 2026-12 | **Deep-dive into SAP Integration Suite Managed Gateway for Spend Management and SAP Business Network - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xofed-bocyb-pigic-fyton-kufyv) |
-| 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course  Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
+| 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
 | 2026-12 | **Content-based Routing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavas-ralol-cimek-dygeb-caler) |
-| 2026-12 | **Configuring General Settings  AddOn for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyp-gybyp-bobuh-mukut-kamem) |
+| 2026-12 | **Configuring General Settings AddOn for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyp-gybyp-bobuh-mukut-kamem) |
 | 2026-12 | **Configure SAP Ariba Procurement Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucol-pesob-nycos-notet-fuhin) |
 | 2026-12 | **Configure SAP Ariba Sourcing Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabyc-tuseg-furor-cofep-hogat) |
 | 2026-12 | **Configure Supplier Lifecycle and Performance (SLP) Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xatof-detes-limus-pumyb-sofac) |
@@ -5155,7 +5155,7 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-12 | **Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) |
 | 2026-12 | **Knowledge Badge - Introduction to Python for Data Science and Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/21eb3e86-cb7f-463e-a583-ee75cebf68f0) |
 | 2026-12 | **Knowledge Badge - Introduction to Apache Spark** | Databricks | [Verify Record](https://credentials.databricks.com/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) |
-| 2026-12 | **Knowledge Badge -  Developing Applications with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) |
+| 2026-12 | **Knowledge Badge - Developing Applications with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) |
 | 2026-12 | **Knowledge Badge - Stream Processing and Analysis with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/4066248f-e98a-4fd7-922d-d60131d3783c) |
 | 2026-12 | **Knowledge Badge - AI/BI for Data Analysts** | Databricks | [Verify Record](https://credentials.databricks.com/73239568-bf08-47c2-b1b9-e79153e4569c) |
 | 2026-12 | **Discovering SAP Ariba Supplier Management - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitel-tunib-bisur-cemab-rocek) |
@@ -5169,7 +5169,7 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-12 | **Creating R Visualizations in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudip-bylad-sugon-rygah-cegah) |
 | 2026-12 | **Creating and Working with Custom Widgets in SAP Analytics Cloud Stories** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xotuv-tuhuv-hobib-lalat-vulet) |
 | 2026-12 | **Networking Devices and Initial Configuration** | Cisco | [Verify Record](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile) |
-| 2026-12 | **Knowledge Badge -  Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
+| 2026-12 | **Knowledge Badge - Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
 | 2026-12 | **SAP S/4HANA EHS - Environment Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev) |
 | 2026-12 | **SAP Ariba Supplier Management: Configuration and Administration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg) |
 | 2026-12 | **Getting Started with Basic Configuration in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg) |
@@ -5180,10 +5180,10 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh) |
 | 2026-12 | **Working with Payment Manager for Virtual Card Payments SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik) |
 | 2026-12 | **Knowledge Badge - Deploy Workloads with Lakeflow Jobs** | Databricks | [Verify Record](https://credentials.databricks.com/dade23f3-1e43-4de1-b05f-11f4438d7253) |
-| 2026-12 | **Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
+| 2026-12 | **Knowledge Badge - Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
 | 2026-12 | **Knowledge Badge - DevOps Essentials for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/3cb4ab95-d514-4433-8110-f68c9d8b3425) |
 | 2026-12 | **Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/5f0fd87c-8f49-4929-a933-6340090b3d5b) |
-| 2026-12 | **Knowledge Badge -  Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
+| 2026-12 | **Knowledge Badge - Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
 | 2026-12 | **Knowledge Badge - Databricks Performance Optimization** | Databricks | [Verify Record](https://credentials.databricks.com/c7d838cd-f910-434f-8d4e-b38207782b34) |
 | 2026-12 | **Knowledge Badge - Automated Deployment with Declarative Automation Bundles** | Databricks | [Verify Record](https://credentials.databricks.com/890d9589-89a3-43c7-a9d8-bead799464e5) |
 | 2026-12 | **Academy Accreditation - Data Governance Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa) |
@@ -5391,7 +5391,7 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-11 | **Explaining Project Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig) |
 | 2026-11 | **Managing Clean Core for SAP Cloud ERP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeris-civop-selog-legab-nevun) |
 | 2026-11 | **Get Started with Google AdMob** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) |
-| 2026-11 | **Discovering  Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
+| 2026-11 | **Discovering Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
 | 2026-11 | **Positioning Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolir-luloh-nunan-comyb-kidug) |
 | 2026-11 | **Exploring Fundamentals of SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal) |
 | 2026-11 | **Managing Projects and Resources in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xihab-pusup-micih-socup-tufoh) |
@@ -5532,7 +5532,7 @@ This document represents a unified, verifiable list of all 2431 records.
 | 2026-10 | **Applying SAP Data Services Transformation Techniques** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabar-nyguc-mynup-nyser-dofut) |
 | 2026-10 | **Using SAP Data Services Advanced Techniques** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetyf-favur-ripar-lugat-tudeg) |
 | 2026-10 | **Exploring SAP Data Services** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xalef-kareb-meton-rivod-dupec) |
-| 2026-10 | **Introducing the Implementation Process of SAP Engagement Cloud, Enterprise Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvev-babed-guvep-hanob-sylyd) |
+| 2026-10 | **Introducing the Implementation Process of SAP Engagement Cloud, Enterprise Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvev-babed-guvep-hanob-sylyd) |
 | 2026-10 | **Developing a Universe: Fundamental Concepts of SAP BusinessObjects Information Design Tool** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeban-cuvik-bidic-tefof-nitit) |
 | 2026-10 | **Developing a Universe: Advanced Concepts of SAP BusinessObjects Information Design Tool** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xakad-vymir-cukym-rifum-daged) |
 | 2026-10 | **Converting a UNV Universe to UNX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetov-dikuc-vykid-tygeh-hanug) |

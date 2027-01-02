@@ -17,7 +17,7 @@ artifacts: complete, index
 | :---: | :--- | :--- | :--- |
 | 2026-12 | **Knowledge Badge - DevOps Essentials for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/3cb4ab95-d514-4433-8110-f68c9d8b3425) |
 | 2026-12 | **Knowledge Badge - Advanced Techniques with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/5f0fd87c-8f49-4929-a933-6340090b3d5b) |
-| 2026-12 | **Knowledge Badge -  Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
+| 2026-12 | **Knowledge Badge - Databricks Data Privacy** | Databricks | [Verify Record](https://credentials.databricks.com/8f337f2e-f2af-468e-bca8-4a001e5017ec) |
 | 2026-12 | **Knowledge Badge - Databricks Performance Optimization** | Databricks | [Verify Record](https://credentials.databricks.com/c7d838cd-f910-434f-8d4e-b38207782b34) |
 | 2026-12 | **Knowledge Badge - Automated Deployment with Declarative Automation Bundles** | Databricks | [Verify Record](https://credentials.databricks.com/890d9589-89a3-43c7-a9d8-bead799464e5) |
 | 2026-12 | **Academy Accreditation - Data Governance Fundamentals** | Databricks | [Verify Record](https://credentials.databricks.com/49b1eb8a-8a23-4d7a-91ec-05179a67e7aa) |

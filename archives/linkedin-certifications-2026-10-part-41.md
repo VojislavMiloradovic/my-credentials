@@ -55,7 +55,7 @@ artifacts: complete, index
 | 2026-10 | **Applying SAP Data Services Transformation Techniques** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabar-nyguc-mynup-nyser-dofut) |
 | 2026-10 | **Using SAP Data Services Advanced Techniques** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetyf-favur-ripar-lugat-tudeg) |
 | 2026-10 | **Exploring SAP Data Services** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xalef-kareb-meton-rivod-dupec) |
-| 2026-10 | **Introducing the Implementation Process of SAP Engagement Cloud, Enterprise Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvev-babed-guvep-hanob-sylyd) |
+| 2026-10 | **Introducing the Implementation Process of SAP Engagement Cloud, Enterprise Edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xyvev-babed-guvep-hanob-sylyd) |
 | 2026-10 | **Developing a Universe: Fundamental Concepts of SAP BusinessObjects Information Design Tool** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeban-cuvik-bidic-tefof-nitit) |
 | 2026-10 | **Developing a Universe: Advanced Concepts of SAP BusinessObjects Information Design Tool** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xakad-vymir-cukym-rifum-daged) |
 | 2026-10 | **Converting a UNV Universe to UNX** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xetov-dikuc-vykid-tygeh-hanug) |

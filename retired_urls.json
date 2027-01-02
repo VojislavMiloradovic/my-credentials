@@ -15,6 +15,34 @@
       "url": "https://www.linkedin.com/learning/certificates/ae6b4ab2f3e25673ea0b882f5443d748f91855994ac4f6204d2b824e14bc51f4",
       "reason": "Course retired by LinkedIn Learning",
       "retired_at": "2026-08-01"
+    },
+    {
+      "id": "linkedin-017c76ee1cc52649",
+      "match_type": "id",
+      "reason": "Auto-retired: removed from source data on 2027-01-02",
+      "retired_at": "2027-01-02",
+      "title": "linkedin-017c76ee1cc52649"
+    },
+    {
+      "id": "linkedin-4be333e41ba63a9e",
+      "match_type": "id",
+      "reason": "Auto-retired: removed from source data on 2027-01-02",
+      "retired_at": "2027-01-02",
+      "title": "linkedin-4be333e41ba63a9e"
+    },
+    {
+      "id": "linkedin-ca780c2937675cd1",
+      "match_type": "id",
+      "reason": "Auto-retired: removed from source data on 2027-01-02",
+      "retired_at": "2027-01-02",
+      "title": "linkedin-ca780c2937675cd1"
+    },
+    {
+      "id": "linkedin-ec715bb211fc9e3d",
+      "match_type": "id",
+      "reason": "Auto-retired: removed from source data on 2027-01-02",
+      "retired_at": "2027-01-02",
+      "title": "linkedin-ec715bb211fc9e3d"
     }
   ],
   "google-skills": [],

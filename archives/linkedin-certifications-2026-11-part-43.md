@@ -20,7 +20,7 @@ artifacts: complete, index
 | 2026-11 | **Explaining Project Controlling** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xokav-gocus-gupyb-lopeh-lasig) |
 | 2026-11 | **Managing Clean Core for SAP Cloud ERP** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xeris-civop-selog-legab-nevun) |
 | 2026-11 | **Get Started with Google AdMob** | Google Digital Academy (Skillshop) | [Verify Record](https://skillshop.credential.net/a3f1f86c-1d54-4f89-8831-ed38c9874aa2) |
-| 2026-11 | **Discovering  Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
+| 2026-11 | **Discovering Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xutob-badaf-kacul-donuk-bukav) |
 | 2026-11 | **Positioning Business Transformation Management Solutions** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolir-luloh-nunan-comyb-kidug) |
 | 2026-11 | **Exploring Fundamentals of SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xykip-vafap-muhef-falaf-fanal) |
 | 2026-11 | **Managing Projects and Resources in SAP S/4HANA Cloud Public Edition, Professional Services - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xihab-pusup-micih-socup-tufoh) |

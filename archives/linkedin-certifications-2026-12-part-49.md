@@ -40,20 +40,20 @@ artifacts: complete, index
 | 2026-12 | **Knowledge Badge - Get Started with AI Agents on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/40b2e09f-af87-41d6-bfe3-4d675b87ed73) |
 | 2026-12 | **Knowledge Badge - Get Started with Data Governance on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/9a0e7d26-37a2-4638-9a59-ab2060b293eb) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks Apps** | Databricks | [Verify Record](https://credentials.databricks.com/dfdd3984-6f37-4375-b99f-948dd7d451cd) |
-| 2026-12 | **Knowledge Badge -  Get Started with Databricks for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) |
+| 2026-12 | **Knowledge Badge - Get Started with Databricks for Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/074f1864-4a79-4b4d-912f-bdb88ca2a5ca) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks for Data Warehousing** | Databricks | [Verify Record](https://credentials.databricks.com/e6e18123-d312-451f-b627-93920ec14921) |
-| 2026-12 | **Knowledge Badge -   Get Started with Databricks for Generative AI** | Databricks | [Verify Record](https://credentials.databricks.com/b7950c00-b888-4e85-8216-736cc75c8d38) |
+| 2026-12 | **Knowledge Badge - Get Started with Databricks for Generative AI** | Databricks | [Verify Record](https://credentials.databricks.com/b7950c00-b888-4e85-8216-736cc75c8d38) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks for Machine Learning** | Databricks | [Verify Record](https://credentials.databricks.com/b09dd6bb-0133-42d2-9428-128ecb3daba8) |
 | 2026-12 | **Knowledge Badge - Get Started with Databricks: End to End** | Databricks | [Verify Record](https://credentials.databricks.com/8e9c1e48-91d6-4b54-9b00-b8aecd06d759) |
 | 2026-12 | **Knowledge Badge - Get Started with Lakebase** | Databricks | [Verify Record](https://credentials.databricks.com/f55df850-8026-4638-a5f0-b4d2c18b7461) |
-| 2026-12 | **Knowledge Badge -  Get Started with SQL Analytics and BI on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) |
+| 2026-12 | **Knowledge Badge - Get Started with SQL Analytics and BI on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/5d05ebfe-4541-4a4a-aeef-08c29d7df95b) |
 | 2026-12 | **Implementing SAP S/4HANA Cloud Public Edition, Sales Configuration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xuhud-kagum-bacaf-cahyl-sekit) |
 | 2026-12 | **Introduction to SAP Integration Suite, managed gateway for spend management and SAP Business Network** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xosos-vutin-bofar-mopur-hamin) |
 | 2026-12 | **Configuring Global Settings for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xepos-colol-dakon-tilan-godub) |
 | 2026-12 | **Deep-dive into SAP Integration Suite Managed Gateway for Spend Management and SAP Business Network - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xofed-bocyb-pigic-fyton-kufyv) |
-| 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course  Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
+| 2026-12 | **SAP Integration Suite, Managed Gateway - Managing Customization using the Mapping Tool - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xigaf-cemar-marep-binek-licuk) |
 | 2026-12 | **Content-based Routing - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xavas-ralol-cimek-dygeb-caler) |
-| 2026-12 | **Configuring General Settings  AddOn for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyp-gybyp-bobuh-mukut-kamem) |
+| 2026-12 | **Configuring General Settings AddOn for Managed Gateway for Spend** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xolyp-gybyp-bobuh-mukut-kamem) |
 | 2026-12 | **Configure SAP Ariba Procurement Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xucol-pesob-nycos-notet-fuhin) |
 | 2026-12 | **Configure SAP Ariba Sourcing Master Data Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xabyc-tuseg-furor-cofep-hogat) |
 | 2026-12 | **Configure Supplier Lifecycle and Performance (SLP) Integration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xatof-detes-limus-pumyb-sofac) |

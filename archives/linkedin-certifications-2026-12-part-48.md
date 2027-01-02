@@ -42,7 +42,7 @@ artifacts: complete, index
 | 2026-12 | **Knowledge Badge - Deploying and Monitoring Agent Applications on Databricks** | Databricks | [Verify Record](https://credentials.databricks.com/8f7aa011-16a8-4a9c-b700-8bf32d03d59f) |
 | 2026-12 | **Knowledge Badge - Introduction to Python for Data Science and Data Engineering** | Databricks | [Verify Record](https://credentials.databricks.com/21eb3e86-cb7f-463e-a583-ee75cebf68f0) |
 | 2026-12 | **Knowledge Badge - Introduction to Apache Spark** | Databricks | [Verify Record](https://credentials.databricks.com/5b7600ca-dfb0-42b6-9a2d-02a6a1fad91b) |
-| 2026-12 | **Knowledge Badge -  Developing Applications with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) |
+| 2026-12 | **Knowledge Badge - Developing Applications with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/efde1cc2-bea4-41b9-bbf4-c26f4b0b93e6) |
 | 2026-12 | **Knowledge Badge - Stream Processing and Analysis with Apache Spark™** | Databricks | [Verify Record](https://credentials.databricks.com/4066248f-e98a-4fd7-922d-d60131d3783c) |
 | 2026-12 | **Knowledge Badge - AI/BI for Data Analysts** | Databricks | [Verify Record](https://credentials.databricks.com/73239568-bf08-47c2-b1b9-e79153e4569c) |
 | 2026-12 | **Discovering SAP Ariba Supplier Management - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xitel-tunib-bisur-cemab-rocek) |
@@ -56,7 +56,7 @@ artifacts: complete, index
 | 2026-12 | **Creating R Visualizations in SAP Analytics Cloud - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xudip-bylad-sugon-rygah-cegah) |
 | 2026-12 | **Creating and Working with Custom Widgets in SAP Analytics Cloud Stories** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xotuv-tuhuv-hobib-lalat-vulet) |
 | 2026-12 | **Networking Devices and Initial Configuration** | Cisco | [Verify Record](https://www.credly.com/badges/dded9075-d448-4d35-b79d-68ee477254fc/linked_in_profile) |
-| 2026-12 | **Knowledge Badge -  Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
+| 2026-12 | **Knowledge Badge - Data Ingestion with Lakeflow Connect** | Databricks | [Verify Record](https://credentials.databricks.com/17332a07-7b78-42e0-8af4-10ab75f4444f) |
 | 2026-12 | **SAP S/4HANA EHS - Environment Management** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xybuf-lacem-nofin-fipot-ninev) |
 | 2026-12 | **SAP Ariba Supplier Management: Configuration and Administration - Course Completion** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xiheg-pibyl-tamer-lupod-cyhyg) |
 | 2026-12 | **Getting Started with Basic Configuration in Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xasir-magok-mulol-sukek-makeg) |
@@ -67,7 +67,7 @@ artifacts: complete, index
 | 2026-12 | **Working with Invoice Provider ACH for SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xanor-kolib-vimyp-tehen-keveh) |
 | 2026-12 | **Working with Payment Manager for Virtual Card Payments SAP Concur Invoice, standard edition** | SAP | [Verify Record](https://badger.learning.sap.com/verify/xohur-cusuc-difos-pagip-guhik) |
 | 2026-12 | **Knowledge Badge - Deploy Workloads with Lakeflow Jobs** | Databricks | [Verify Record](https://credentials.databricks.com/dade23f3-1e43-4de1-b05f-11f4438d7253) |
-| 2026-12 | **Knowledge Badge -  Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
+| 2026-12 | **Knowledge Badge - Build Data Pipelines with Apache Spark Declarative Pipelines** | Databricks | [Verify Record](https://credentials.databricks.com/51bf438b-cef7-4200-b508-71e33b7cdb16) |
 
 ---
 > **Navigation:** Prev: [linkedin-certifications-2026-12-part-47.md](./linkedin-certifications-2026-12-part-47.md) | [Index](./linkedin-certifications-index.md) | Next: [linkedin-certifications-2026-12-part-49.md](./linkedin-certifications-2026-12-part-49.md)
